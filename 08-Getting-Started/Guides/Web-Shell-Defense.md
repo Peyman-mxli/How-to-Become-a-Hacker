@@ -1,0 +1,7 @@
+# Web shell defense
+
+A web shell is an unauthorized command-capable server-side script in typical incident-response usage. HTTP GET/POST can carry input to server-side code; PHP, JSP and ASP are different technologies. If untrusted input reaches OS command execution, the process runs with its service account privileges. A file upload weakness or unsafe file write can permit unwanted scripts under executable web directories. Apache, Nginx, IIS and XAMPP have configuration-dependent document roots. HTTP request/response interaction is not necessarily a persistent terminal. A script on disk may survive a reboot but is not immune to WAF, EDR, permissions or integrity checks.
+
+Defensive design: allowlist accepted upload types, verify actual content, generate server-side filenames, store uploads outside executable webroots, prohibit script execution, enforce authentication and authorization, and never interpolate request input into shell commands. Prefer fixed application functions. Monitor web process child processes, unexpected files and anomalous requests; preserve evidence and follow incident-response procedures. For UniTrack and ProTrack-MX, apply these controls to uploads, QR-related assets and backend APIs without exposing secrets. No application changes performed.
+
+References: https://attack.mitre.org/techniques/T1505/003/ ; https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html ; https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html
