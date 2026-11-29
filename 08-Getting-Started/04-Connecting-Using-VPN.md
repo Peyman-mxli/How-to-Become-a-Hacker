@@ -91,7 +91,7 @@ Source dated Thu Dec 10 18:42:41 2020. Do not install obsolete versions to repro
 | R=[212992->212992] | Receive buffer before and after |
 | S=[212992->212992] | Send buffer before and after |
 | UDP link local: (not bound) | No explicitly bound fixed local endpoint at this stage |
-| <SNIP> | Omitted portion of source log |
+| `<SNIP>` | Omitted portion of source log |
 | Initialization Sequence Completed | Initialization succeeded; reachability not yet proven |
 Build capabilities do not mean enabled; compression support is not recommendation. HMAC is keyed integrity/authentication, not encryption; AEAD provides encryption/authentication; OpenSSL implements cryptography. Initialization success is first confirmation, not proof of service reachability. Verification: process -> auth/negotiation -> initialization -> interface/routes -> assigned service only if needed.
 
@@ -104,7 +104,7 @@ ip -br addr
 ip addr show dev tun0
 ip link show dev tun0
 ```
--br brief; addr addresses; link interface state; show displays; dev selects interface. No install net-tools necessary. Historical source shows IPv4 10.10.x.2 (masked) and 255.255.254.0, IPv6 global-scope example and fe80 link-local with /64, not live values.
+-br brief; addr addresses; link interface state; show displays; dev selects interface. No install net-tools necessary. Historical source shows IPv4 10.10.x.2 (masked) and 255.255.254.0, IPv6 global-scope and link-local examples with /64 (the historical source uses dead:beef:1::2000 and fe80::d82f:301a:a94a:8723), not live values. The exact 2020 remote VPN endpoint is not supplied.
 | Field | Meaning |
 | --- | --- |
 | tun0 | Virtual tunnel interface |
@@ -120,9 +120,9 @@ ip link show dev tun0
 | destination | Reported point-to-point peer/destination field |
 | inet6 | IPv6 address |
 | prefixlen 64 | 64-bit IPv6 prefix |
-| scopeid 0x0 <global> | Global scope, not proof of public reachability |
+| `scopeid 0x0 <global>` | Global scope, not proof of public reachability |
 | fe80:: | Link-local prefix |
-| scopeid 0x20 <link> | Link-local scope |
+| `scopeid 0x20 <link>` | Link-local scope |
 | unspec | Unspecified link-layer address representation |
 | txqueuelen | Transmit queue length |
 Zero-filled unspec is not normal Ethernet MAC; TUN handles IP. Reported destination field not proof of distinct gateway identity. MTU actual configuration varies; do not change blindly.
