@@ -2,7 +2,7 @@
 
 **Provider:** Hack The Box Academy
 
-**Status:** In progress — 3/23 lessons documented; platform completion pending.
+**Status:** In progress — 4/23 lessons documented; platform completion pending.
 
 **Official course:** https://academy.hackthebox.com/course/preview/getting-started
 
@@ -16,7 +16,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 3 checkpoint — November 29, 2026:** Staying Organized fully documented from learner-supplied material: EPT/IPT, client/host directory organization, Bash and PowerShell workspace creation, all seven note-taking tools, Markdown, knowledge base, cheat sheets, UTC activity logs, evidence hashes/traceability, private/public separation, Git review, generic findings database and report templates, project applications. Five new guides (17 in Module 08), three reusable templates, nine original SVG panels (39 in Module 08) and two offline interactive references (seven in Module 08). Portfolio: 115 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced to Section 3 without separate Section 2 completion evidence. Section 3 +10 displayed, no mandatory questions or installations; no local commands or lab execution performed. Original visuals are conceptual recreations and third-party interfaces are linked rather than copied. Files read back from main; browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 4.
 
-Next: Section 4 — Connecting Using VPN. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 4 checkpoint — November 29, 2026:** Connecting Using VPN fully documented: corporate and lab architecture, encapsulation, split/full tunnels, client and browser TLS VPN, privacy/trust, OpenVPN profile and historical 2020 log fields, TUN/TAP and interface flags, /23 arithmetic, complete historical routing table and longest-prefix selection, Windows/WSL2 diagnostics, untrusted lab hardening and troubleshooting. Five new guides (22 in Module 08), 15 new framed SVG panels (54 in Module 08), four offline views including an additional manual verification checklist (11 in Module 08). Portfolio: 116 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced to Section 4 without separate Section 3 completion evidence. Section 4 +10 displayed, no mandatory questions or installation; no VPN connection, commands, target tests or configuration changes executed. Historical addresses are instructional, no private profile or credentials stored. External graphic linked, original visuals recreated. Files read back from main; browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 5.
+
+Next: Section 5 — Common Terms. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -24,7 +26,8 @@ Next: Section 4 — Connecting Using VPN. Follow [the study workflow](../STUDY-W
 | --- | --- | --- |
 | 01 — Infosec Overview | Documented; learner advanced, completion not separately confirmed | [Complete lesson](01-Infosec-Overview.md) |
 | 02 — Getting Started with a Pentest Distro | Documented; learner advanced, completion not separately confirmed | [Complete lesson](02-Getting-Started-with-a-Pentest-Distro.md) |
-| 03 — Staying Organized | Documented; HTB completion pending | [Complete lesson](03-Staying-Organized.md) |
+| 03 — Staying Organized | Documented; learner advanced, completion not separately confirmed | [Complete lesson](03-Staying-Organized.md) |
+| 04 — Connecting Using VPN | Documented; HTB completion pending | [Complete lesson](04-Connecting-Using-VPN.md) |
 
 ## Supplemental guides
 
@@ -48,6 +51,12 @@ Next: Section 4 — Connecting Using VPN. Follow [the study workflow](../STUDY-W
 - [Safe public documentation](Guides/Safe-Public-Documentation.md)
 - [Findings databases and reports](Guides/Findings-Databases-and-Reports.md)
 
+- [OpenVPN profiles and lab connections](Guides/OpenVPN-Profiles-and-Lab-Connections.md)
+- [TUN, TAP and VPN routing](Guides/TUN-TAP-and-VPN-Routing.md)
+- [VPN privacy and trust](Guides/VPN-Privacy-and-Trust.md)
+- [Windows and WSL2 VPN diagnostics](Guides/Windows-WSL2-VPN-Diagnostics.md)
+- [HTB VPN security and troubleshooting](Guides/HTB-VPN-Security-and-Troubleshooting.md)
+
 ## Reusable templates
 
 - [Assessment workspace, activity log and evidence register](Templates/03-Assessment-Workspace.md)
@@ -62,3 +71,5 @@ Next: Section 4 — Connecting Using VPN. Follow [the study workflow](../STUDY-W
 Section 2: [15 framed panels](Assets/02-Pentest-Distro.svg) and [three offline demonstrations](Assets/02-Pentest-Distro-Interactive.html). Total: 30 panels and five interactive demonstrations. Browser testing not independently performed.
 
 Section 3: [9 framed panels](Assets/03-Staying-Organized.svg) and [two offline references](Assets/03-Staying-Organized-Interactive.html). Module total: 39 panels and seven offline views.
+
+Section 4: [15 framed panels](Assets/04-Connecting-Using-VPN.svg) and [four offline views](Assets/04-VPN-Interactive.html). Module total: 54 panels and 11 offline views.
