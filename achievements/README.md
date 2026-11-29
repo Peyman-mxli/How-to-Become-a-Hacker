@@ -17,4 +17,6 @@
 
 | 2026-11-27 | JavaScript Deobfuscation, sections 1–11 | Completed — HTB completion share preview confirmed |
 
+| 2026-11-29 | Introduction to Networking — 21/21 supplied sections documented | Documentation milestone; HTB completion/badge pending learner confirmation |
+
 Module completion badges are not professional certifications. No certification or bug bounty award is claimed here.
