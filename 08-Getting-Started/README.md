@@ -2,7 +2,7 @@
 
 **Provider:** Hack The Box Academy
 
-**Status:** In progress — 2/23 lessons documented; platform completion pending.
+**Status:** In progress — 3/23 lessons documented; platform completion pending.
 
 **Official course:** https://academy.hackthebox.com/course/preview/getting-started
 
@@ -14,14 +14,17 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 2 checkpoint — November 29, 2026:** Getting Started with a Pentest Distro fully documented from learner-supplied material: Parrot/Kali/Ubuntu/Debian, professional environments and assume-breach scope, native/dual-boot/VM choices, Type 1/2 hypervisors and licensing, host diagnostics and sizing, ISO/OVA integrity and deployment, virtual networking, WSL2, Pwnbox, Docker/VM targets and Academy VPN, clean assessment lifecycle and isolated home labs. Seven new technical guides (12 in Module 08), 15 new framed SVG panels (30 in Module 08) and three offline interactive demonstrations (five in Module 08). Portfolio: 114 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced to Section 2 without separate Section 1 completion evidence. Section 2 +10 displayed; no mandatory question or installation, Pwnbox familiarization invited but not launched. No actual diagnostic commands, configuration changes, VPN or target launch performed. Original graphics are conceptual recreations; external screenshots are linked, not copied. Files read back from main; browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 3.
 
-Next: Section 3 — Staying Organized. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 3 checkpoint — November 29, 2026:** Staying Organized fully documented from learner-supplied material: EPT/IPT, client/host directory organization, Bash and PowerShell workspace creation, all seven note-taking tools, Markdown, knowledge base, cheat sheets, UTC activity logs, evidence hashes/traceability, private/public separation, Git review, generic findings database and report templates, project applications. Five new guides (17 in Module 08), three reusable templates, nine original SVG panels (39 in Module 08) and two offline interactive references (seven in Module 08). Portfolio: 115 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced to Section 3 without separate Section 2 completion evidence. Section 3 +10 displayed, no mandatory questions or installations; no local commands or lab execution performed. Original visuals are conceptual recreations and third-party interfaces are linked rather than copied. Files read back from main; browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 4.
+
+Next: Section 4 — Connecting Using VPN. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
 | Section | Status | Notes |
 | --- | --- | --- |
 | 01 — Infosec Overview | Documented; learner advanced, completion not separately confirmed | [Complete lesson](01-Infosec-Overview.md) |
-| 02 — Getting Started with a Pentest Distro | Documented; HTB completion pending | [Complete lesson](02-Getting-Started-with-a-Pentest-Distro.md) |
+| 02 — Getting Started with a Pentest Distro | Documented; learner advanced, completion not separately confirmed | [Complete lesson](02-Getting-Started-with-a-Pentest-Distro.md) |
+| 03 — Staying Organized | Documented; HTB completion pending | [Complete lesson](03-Staying-Organized.md) |
 
 ## Supplemental guides
 
@@ -39,9 +42,23 @@ Next: Section 3 — Staying Organized. Follow [the study workflow](../STUDY-WORK
 - [Pwnbox, Docker and Academy connectivity](Guides/Pwnbox-Docker-and-Academy-Connectivity.md)
 - [Clean assessment VM lifecycle](Guides/Clean-Assessment-VM-Lifecycle.md)
 
+- [Assessment workspace organization](Guides/Assessment-Workspace-Organization.md)
+- [Markdown and knowledge base](Guides/Markdown-and-Knowledge-Base.md)
+- [Activity logs and evidence](Guides/Activity-Logs-and-Evidence.md)
+- [Safe public documentation](Guides/Safe-Public-Documentation.md)
+- [Findings databases and reports](Guides/Findings-Databases-and-Reports.md)
+
+## Reusable templates
+
+- [Assessment workspace, activity log and evidence register](Templates/03-Assessment-Workspace.md)
+- [Assessment report](Templates/03-Assessment-Report.md)
+- [Generic findings CSV](Templates/03-Generic-Findings.csv)
+
 ## Original visuals and interactive companions
 
 [Visual library](Assets/README.md) — [15 framed panels](Assets/01-Infosec-Overview.svg) and [two offline demonstrations](Assets/01-Infosec-Interactive.html). Download the HTML and open locally. Original recreations rather than exact chat UI exports; browser functionality not independently tested.
 
 
 Section 2: [15 framed panels](Assets/02-Pentest-Distro.svg) and [three offline demonstrations](Assets/02-Pentest-Distro-Interactive.html). Total: 30 panels and five interactive demonstrations. Browser testing not independently performed.
+
+Section 3: [9 framed panels](Assets/03-Staying-Organized.svg) and [two offline references](Assets/03-Staying-Organized-Interactive.html). Module total: 39 panels and seven offline views.
