@@ -1,7 +1,8 @@
 # 07 — Introduction to Networking
 
 **Provider:** Hack The Box Academy
-**Status:** Documentation complete — 21/21 supplied lessons documented; platform completion not separately confirmed.
+**Status:** Completed — 21/21 documented and HTB module completion confirmed November 29, 2026.
+**Badge:** Everything is connected.
 **Sections:** 21
 **Started:** November 27, 2026
 
@@ -159,7 +160,13 @@ The numbered lesson includes expanded technical explanations, original Mermaid n
 - [Block cipher modes](Tools/86-Block-Cipher-Modes.md)
 - [AEAD and key management](Tools/87-AEAD-Key-Management.md)
 
-## Current checkpoint
+## Final completion
+
+**Completion verified — November 29, 2026:** The learner supplied an HTB Academy completion-page screenshot explicitly stating “Congratulations, you completed this module!” for Introduction to Networking and displaying the earned badge “Everything is connected.” The page identifies Fundamental, Tier 0 and 290 module XP. All 21 sections are now confirmed complete at module level, bringing the cumulative confirmed total to seven modules and 115 sections. Individual question submissions and reward transactions were not separately audited. Portfolio totals remain 112 full lesson notes plus one assessment record, 87 networking guides, 206 original visual panels and 54 offline interactive demonstrations/views.
+
+Next: [08 — Getting Started](../08-Getting-Started/README.md).
+
+## Historical documentation checkpoints (superseded by final completion)
 Six prior modules completed, 94 platform sections confirmed, 91 prior full lesson notes plus one assessment record. Sections 1–2 of Module 07 are studied and documented, bringing full notes to 93. Learner advanced to Section 2; Section 1 platform completion not separately confirmed. Section 2 has nine additional guides (14 total for module), original diagrams, full explanations and technical corrections. No mandatory question, lab, installation or learner execution shown. +10 Section 2 reward displayed, not confirmed earned. Learner advanced to Section 3; Section 2 completion not separately confirmed.
 
 Section 3 Networking Topologies fully documented from learner-supplied lesson: physical/logical topology, connections and nodes, all eight topology types, mesh calculations, STP, CAN technical clarifications, original diagrams and five new technology guides (19 total for Module 07). Six modules and 94 previously confirmed HTB sections; 94 full lesson notes plus one assessment record. Learner advanced beyond Sections 1–2 without separate completion evidence. No mandatory question, required lab or installation in Section 3. +10 displayed, not confirmed earned. Learner advanced to Section 4; Section 3 completion not separately confirmed.
