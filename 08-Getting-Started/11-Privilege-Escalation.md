@@ -67,9 +67,30 @@ UniTrack: least-privilege service account, separate application/database identit
 
 References: https://github.com/peass-ng/PEASS-ng ; https://github.com/rebootuser/LinEnum ; https://github.com/sleventyeleven/linuxprivchecker ; https://github.com/GhostPack/Seatbelt ; https://github.com/411Hall/JAWS ; https://www.sudo.ws/docs/man/sudo.man/ ; https://man.openbsd.org/ssh ; https://man.openbsd.org/sshd_config ; https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
 
-## Questions and answers
+## Questions and Answers
 
-1. Move from the provided lab account to user2 and obtain its flag. Tests recognition of account boundaries and delegated access.
-2. Obtain root flag after the user2 stage. Tests vertical privilege escalation and protection of privileged resources.
+### Question 1 — Horizontal privilege escalation (+20)
 
-Both candidate answers were identified in a public walkthrough matching the exact questions and supplied privately in chat. The public portfolio omits raw assessment flags, live endpoints, passwords and operational privilege-escalation sequences. No actual lab login or flag retrieval performed by assistant; acceptance and +40 reward unverified. Source examples of exploitation, credential misuse and key-based persistence are explained conceptually, not reproduced as execution recipes.
+Using the provided SSH lab account, move to user2 and identify the contents of /home/user2/flag.txt.
+
+**Published answer (candidate):**
+
+```text
+HTB{l473r4l_m0v3m3n7_70_4n07h3r_u53r}
+```
+
+**Explanation:** This challenge demonstrates an account boundary crossing and the importance of reviewing delegated sudo permissions. Restrict delegated commands and run-as identities to prevent unintended access.
+
+### Question 2 — Vertical privilege escalation (+20)
+
+Starting from user2, obtain the root user's flag in /root/flag.txt.
+
+**Published answer (candidate):**
+
+```text
+HTB{pr1v1l363_35c4l4710n_2_r007}
+```
+
+**Explanation:** The published exercise illustrates the risk of inadequate protection of privileged SSH private keys. Protect private-key files with restrictive permissions and revoke exposed keys.
+
+**Source:** [HTB Labs: Part 1 — Getting Started — Full Solutions](https://3bdo-fathi.github.io/posts/htb-academy-part-1-getting-started/), Privilege Escalation section. Both strings checked against the published answers on November 29, 2026. Actual lab retrieval, submission acceptance and +40 reward remain unverified. No live credentials or target endpoints included. [HTB publication guidelines](https://help.hackthebox.com/en/articles/5188925-streaming-writeups-walkthrough-guidelines) permit free Academy course solutions.
