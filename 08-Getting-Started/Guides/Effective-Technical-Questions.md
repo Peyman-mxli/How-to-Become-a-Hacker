@@ -1,0 +1,3 @@
+# Effective technical questions
+
+Provide the current stage, prior attempts, exact failure, attempted remedies and requested help. Include expected and observed behavior, environment and sanitized evidence. Avoid broad requests and prohibited spoilers. Example (illustrative): I am studying HTB Academy using Ubuntu 24.04 under WSL2 on Windows 11. OpenVPN reports successful initialization, but my assigned training machine is unreachable. I have checked the tunnel interface and routing table. Could someone help me determine which connectivity setting I should investigate next? Before sharing logs, remove credentials, tokens, VPN profiles, live endpoints and unrelated personal data. Use the same structure for owned software projects and authorized bug reports.
