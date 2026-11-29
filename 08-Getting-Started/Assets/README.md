@@ -21,6 +21,7 @@
 | [17 — Nibbles: Initial Foothold](../17-Nibbles-Initial-Foothold.md) | [5 framed panels](17-Nibbles-Initial-Foothold.svg) | [Evidence explorer](17-Nibbles-Initial-Foothold-Interactive.html) (1 view) |
 | [18 — Nibbles: Privilege Escalation](../18-Nibbles-Privilege-Escalation.md) | [5 framed panels](18-Nibbles-Privilege-Escalation.svg) | [Policy explorer](18-Nibbles-Privilege-Escalation-Interactive.html) (1 view) |
 | [19 — Nibbles: Alternate User Method — Metasploit](../19-Nibbles-Alternate-User-Method-Metasploit.md) | [5 framed panels](19-Nibbles-Metasploit.svg) | [Terminology explorer](19-Nibbles-Metasploit-Interactive.html) (1 view) |
+| [20 — Common Pitfalls](../20-Common-Pitfalls.md) | [6 framed panels](20-Common-Pitfalls.svg) | [Troubleshooting companion](20-Common-Pitfalls-Interactive.html) (2 views) |
 
 Panels: Information security domains; CIA triad; File integrity verification; How security risk develops; Five risk management steps; Risk matrix (illustrative); Accept risk; Avoid risk; Mitigate risk; Transfer risk; Red, blue and purple collaboration; Penetration testing lifecycle; Tester knowledge levels; UniTrack security architecture; NIST CSF 2.0 functions. Original recreations of every chat diagram concept, not pixel-identical exports. The four risk treatment illustrations are counted separately. Download HTML and open locally; no external libraries/network calls. Static formula, states and interpretation appear in the lesson. File read-back does not prove browser rendering or interactive testing.
 
@@ -59,3 +60,5 @@ Section 17: upload security, application and OS identity, error handling, eviden
 Section 18: archive inspection, privilege boundaries, integrity, evidence and remediation. Module total 155 panels, 33 views.
 
 Section 19: framework architecture, configuration categories, session comparison, verification and cleanup. Module total 160 panels, 34 views.
+
+Section 20: VPN, connectivity, proxy, SSH keypair and troubleshooting. Module total 166 panels, 36 views.
