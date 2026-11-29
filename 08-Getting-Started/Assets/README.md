@@ -3,5 +3,8 @@
 | Section | Original static panels | Offline interactive views |
 | --- | --- | --- |
 | [01 — Infosec Overview](../01-Infosec-Overview.md) | [15 framed panels](01-Infosec-Overview.svg) | [CIA simulator and risk matrix](01-Infosec-Interactive.html) (2 views) |
+| [02 — Getting Started with a Pentest Distro](../02-Getting-Started-with-a-Pentest-Distro.md) | [15 framed panels](02-Pentest-Distro.svg) | [RAM planner, network explorer and HTB connectivity selector](02-Pentest-Distro-Interactive.html) (3 views) |
 
 Panels: Information security domains; CIA triad; File integrity verification; How security risk develops; Five risk management steps; Risk matrix (illustrative); Accept risk; Avoid risk; Mitigate risk; Transfer risk; Red, blue and purple collaboration; Penetration testing lifecycle; Tester knowledge levels; UniTrack security architecture; NIST CSF 2.0 functions. Original recreations of every chat diagram concept, not pixel-identical exports. The four risk treatment illustrations are counted separately. Download HTML and open locally; no external libraries/network calls. Static formula, states and interpretation appear in the lesson. File read-back does not prove browser rendering or interactive testing.
+
+Section 2 panels: Linux distribution architecture; native, dual boot and virtualization; multiple VMs; Type 1 and Type 2 hypervisors; RAM planning; ISO vs OVA; OVA contents; virtual networking modes; WSL2 vs dedicated VM; Pwnbox architecture; containers vs virtual machines; HTB connectivity; clean assessment lifecycle; isolated home lab; distro comparison. Original conceptual graphics, with external screenshot source references in the lesson. Module total: 30 framed panels and five offline views in two HTML files.
