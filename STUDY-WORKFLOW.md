@@ -2,7 +2,15 @@
 
 This is the English-only continuity guide for the independent HTB Academy study portfolio. The root README and each module README are the authoritative progress records. Read them before resuming; the checkpoint below is a snapshot, not a substitute for current status.
 
-## Active checkpoint — November 27, 2026
+## Active checkpoint — November 29, 2026
+
+**Completion verified — November 29, 2026:** The learner supplied an HTB Academy completion-page screenshot explicitly stating “Congratulations, you completed this module!” for Introduction to Networking and displaying the earned badge “Everything is connected.” The page identifies Fundamental, Tier 0 and 290 module XP. All 21 sections are now confirmed complete at module level, bringing the cumulative confirmed total to seven modules and 115 sections. Individual question submissions and reward transactions were not separately audited. Portfolio totals remain 112 full lesson notes plus one assessment record, 87 networking guides, 206 original visual panels and 54 offline interactive demonstrations/views.
+
+Next module: [08 — Getting Started](08-Getting-Started/README.md), awaiting Section 1, Infosec Overview. No Module 08 lesson or platform credit claimed yet.
+
+Continue with English-only lessons, original explanations and examples, separate technical guides, framed SVG visuals and offline interactive HTML companions. Use `08-Getting-Started/` for new lessons. Commit to main, read back every changed file, and distinguish documentation from verified platform completion. No decorative icons, optional quizzes, unnecessary installations or restricted public assessment answers.
+
+## Historical checkpoint — Module 07 (November 27–29, 2026)
 
 - Current module: [07 — Introduction to Networking](07-Introduction-to-Networking/README.md), 21 sections. Section 1 Networking Overview fully documented from learner-supplied material, with five technology guides. No mandatory question or lab; +10 reward displayed, completion pending. Six completed modules, 94 confirmed platform sections, 92 full lesson notes plus one assessment record. Next: learner selects Mark Complete & Next and supplies next section. No installation or execution claimed. Official course: https://academy.hackthebox.com/course/preview/introduction-to-networking.
 - Section 2 continuation: Network Types fully studied and documented; nine additional technology guides and technical corrections committed. Sections 1–2 documented; 93 full lesson notes plus one assessment record, six completed modules and 94 previously confirmed platform sections. Section 1 advancement observed without separate completion evidence; Section 2 +10 reward displayed, no mandatory question or lab. Await Mark Complete & Next and Section 3. No tools installed or tests executed.
@@ -70,7 +78,7 @@ Documentation quality requirement reaffirmed by the learner on November 27, 2026
 
 - Read the current repository and module indexes before writing.
 - Create one numbered English Markdown file per section, following the existing naming style (for example, 03-Linux-Fundamentals/30-Shortcuts.md).
-- For the current module, use 07-Introduction-to-Networking/ and update its README after each lesson.
+- For the current module, use 08-Getting-Started/ and update its README after each lesson.
 - Include title, concepts, command/parameter explanations where relevant, additional original examples, security considerations, relevant official references, practice and verification status.
 - Document standalone required questions and their underlying concepts as well as full lessons, using independent examples and excluding restricted assessment answers. Link supplemental notes in the module index, and merge them into the numbered lesson when its full content is supplied.
 - Add links to the module README and update the root README progress/checkpoint after every lesson. Record verified achievements in achievements/README.md only when evidence is supplied.
