@@ -46,7 +46,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 18 checkpoint — November 29, 2026:** Nibbles Privilege Escalation documented: archive inspection, monitoring script, LinEnum, delegated sudo policy, protected ownership and root identity evidence. Two new guides (81 in Module 08), five framed panels (155 total), one offline policy view (33 total). Portfolio: 130 full lesson notes plus one assessment record. Required answer corroborated by two published sources and included in Questions and Answers; live retrieval and submission acceptance unverified. Next Section 19.
 
-Current: Section 18 — Nibbles: Privilege Escalation documented; next Section 19 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 19 checkpoint — November 29, 2026:** Nibbles Alternate User Method — Metasploit documented: framework architecture, historical module metadata, option terminology, command shell versus Meterpreter, evidence, cleanup and manual/framework comparison. Two new guides (83 in Module 08), five framed panels (160 total), one offline terminology view (34 total). Portfolio: 131 full lesson notes plus one assessment record. No mandatory questions; optional practice not performed. Next Section 20.
+
+Current: Section 19 — Nibbles: Alternate User Method — Metasploit documented; next Section 20 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -70,6 +72,7 @@ Current: Section 18 — Nibbles: Privilege Escalation documented; next Section 1
 | 16 — Nibbles: Web Footprinting | Study documented; answer DONE | [Lesson](16-Nibbles-Web-Footprinting.md) |
 | 17 — Nibbles: Initial Foothold | Study documented; published answer candidate | [Lesson](17-Nibbles-Initial-Foothold.md) |
 | 18 — Nibbles: Privilege Escalation | Study documented; published answer corroborated | [Lesson](18-Nibbles-Privilege-Escalation.md) |
+| 19 — Nibbles: Alternate User Method — Metasploit | Study documented; no mandatory question | [Lesson](19-Nibbles-Alternate-User-Method-Metasploit.md) |
 
 ## Supplemental guides
 
@@ -200,3 +203,7 @@ Section 17: [5 framed panels](Assets/17-Nibbles-Initial-Foothold.svg), [offline 
 Section 18 guides: [Privileged script ownership and sudo](Guides/Privileged-Script-Ownership-and-Sudo.md), [Linux enumeration and archive evidence](Guides/Linux-Enumeration-and-Archive-Evidence.md).
 
 Section 18: [5 framed panels](Assets/18-Nibbles-Privilege-Escalation.svg), [offline policy explorer](Assets/18-Nibbles-Privilege-Escalation-Interactive.html). Module total 155 panels, 33 views.
+
+Section 19 guides: [Module terminology](Guides/Metasploit-Module-Terminology.md), [Manual and framework-assisted assessment](Guides/Manual-and-Framework-Assisted-Assessment.md).
+
+Section 19: [5 framed panels](Assets/19-Nibbles-Metasploit.svg), [offline terminology explorer](Assets/19-Nibbles-Metasploit-Interactive.html). Module total 160 panels, 34 views.
