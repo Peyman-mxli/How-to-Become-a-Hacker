@@ -1,6 +1,6 @@
 # 07 — Service Scanning
 
-Source: learner-supplied HTB Getting Started Section 7/23. Original explanations and technical clarifications. +10 lesson reward and three required +20 questions displayed. Source target not spawned, Pwnbox offline; no current IP or actual results supplied. Questions pending; no scan, authentication, file download or installation by assistant. Previous Section 6 optional banner retrieved from learner evidence; submission acceptance not separately supplied. Scope: assigned training target only; public notes redact credentials, exact flags and temporary endpoints.
+Source: learner-supplied HTB Getting Started Section 7/23. Original explanations and technical clarifications. +10 lesson reward and three required +20 questions displayed. Source initially showed target not spawned and Pwnbox offline. Learner subsequently completed all three lab tasks; verified evidence below. No scan, authentication, file download or installation by assistant. Previous Section 6 optional banner retrieved from learner evidence; submission acceptance not separately supplied. Scope: assigned training target only; public notes redact credentials, exact flags and temporary endpoints.
 
 ![Original service scanning atlas](Assets/07-Service-Scanning.svg)
 
@@ -100,13 +100,19 @@ For UniTrack and ProTrack-MX, inventory expected exposed services only in approv
 - [Onesixtyone reference](Guides/Onesixtyone-Reference.md)
 - [Netcat and banner grabbing](Guides/Netcat-and-Banner-Grabbing.md)
 
+### Verified learner lab evidence — November 29, 2026
+
+The learner used Ubuntu WSL2 from PowerShell. Initial Nmap discovery returned host seems down; local `ip -br addr` showed only lo and eth0, and `ip route get` selected the WSL gateway. A retry with -Pn reported filtered, no version. Learner launched OpenVPN with the existing Academy profile in a separate terminal; Initialization Sequence Completed and subsequent route via tun0 established the intended lab path. Targeted `nmap -sV -p 8080` then reported an open HTTP service and application identity without a numeric release (7.43 seconds). The subsequent full TCP version scan `nmap -sV -p-` completed in 44.86 seconds, 7 open and 65,528 closed TCP ports. It identified Telnet on a non-default port. Exact exercise answers and live target omitted from public repository. Other observed services: FTP vsftpd 3.0.3, SSH OpenSSH 8.2p1 Ubuntu package, HTTP Apache 2.4.41, Samba 4.6.2 on 139/445. These are observed identification strings, not vulnerability validation.
+
+SMBClient installed in learner environment; share listing with `-N -L` returned print$, users and IPC$, with SMB1 disabled. Learner authenticated with course-provided bob credentials (password omitted), listed authorized users share and located flag directory. Ctrl+C exited SMBClient; running cd flag in Bash failed because the remote directory was not local. Reconnected and ran cd flag, ls, get flag.txt, exit; downloaded 33-byte file then `cat flag.txt` returned the exercise token. Token omitted. All three answer values verified from learner terminal evidence; platform acceptance, lesson completion and XP award not separately confirmed. No assistant-run network activity.
+
 ## Questions and Answers (always last)
 Prerequisite: spawn assigned lab target, connect via Academy VPN in dedicated VM or Pwnbox; Windows WSL2 used previously for CLI study but check actual route. Check installed nmap and smbclient first. If absent install trusted Ubuntu packages when needed. Use only current assigned IP.
-1. What version does Nmap display for the service on TCP 8080? Use targeted version detection on actual assigned host; capture VERSION column. Answer pending.
-2. Identify non-default Telnet port. Scan assigned host TCP ports and identify actual service, not port convention. Answer pending.
-3. List SMB shares; connect as bob using course-provided credentials; navigate requested flag directory and retrieve flag.txt. Use only authorized account, prompt for password; exact flag pending, never publish in repository. 
+1. What version does Nmap display for the service on TCP 8080? Use targeted version detection on actual assigned host; capture VERSION column. Answer verified from learner output; exact exercise answer omitted.
+2. Identify non-default Telnet port. Scan assigned host TCP ports and identify actual service, not port convention. Answer verified from learner output; exact exercise answer omitted.
+3. List SMB shares; connect as bob using course-provided credentials; navigate requested flag directory and retrieve flag.txt. Use only authorized account, prompt for password; exact flag retrieved and verified, never publish in repository. 
 
-### Reproducible authorized lab workflow (pending evidence)
+### Reproducible authorized lab workflow
 From PowerShell enter `wsl -d Ubuntu` for an existing WSL distribution, or use the dedicated VM/Pwnbox as appropriate. Check `command -v nmap` and `command -v smbclient`; only install missing tools through trusted Ubuntu packages if required. Spawn the actual Academy target first, then enter its current IP with `read -rp 'Assigned HTB IP: ' TARGET`. Verify actual lab routing (`ip route get "$TARGET"`); use Academy VPN or Pwnbox if private target inaccessible. No old endpoint reuse. Question 1: `nmap -sV -p 8080 "$TARGET"`; read VERSION field. Question 2: `nmap -sV -p- "$TARGET"`; locate telnet service row. Question 3: `smbclient -N -L "$TARGET"` to list if guest listing permitted, otherwise `smbclient -L "$TARGET" -U bob` with authorized course-provided password at prompt. Choose actual file share using `read -rp 'Authorized share name: ' SHARE`, then `smbclient "//$TARGET/$SHARE" -U bob`. Inside session `ls`, `cd flag`, `ls`, `get flag.txt`, `exit`; from local terminal `cat flag.txt`. Work in private disposable directory, avoid existing file collision; only retrieve the explicitly requested training flag. Keep exact answer and credential out of public GitHub. If access denied or route missing, stop and review actual error. All commands are instructions for learner, not execution evidence.
 
-No answer invented. Await actual target and learner terminal output. Do not mark questions accepted without evidence.
+All three answers verified from actual learner output; acceptance not separately confirmed.
