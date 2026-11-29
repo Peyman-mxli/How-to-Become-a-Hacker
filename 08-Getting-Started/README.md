@@ -48,7 +48,7 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 19 checkpoint — November 29, 2026:** Nibbles Alternate User Method — Metasploit documented: framework architecture, historical module metadata, option terminology, command shell versus Meterpreter, evidence, cleanup and manual/framework comparison. Two new guides (83 in Module 08), five framed panels (160 total), one offline terminology view (34 total). Portfolio: 131 full lesson notes plus one assessment record. No mandatory questions; optional practice not performed. Next Section 20.
 
-Current: Section 19 — Nibbles: Alternate User Method — Metasploit documented; next Section 20 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+Current: Section 20 — Common Pitfalls documented; next Section 21 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -73,6 +73,7 @@ Current: Section 19 — Nibbles: Alternate User Method — Metasploit documented
 | 17 — Nibbles: Initial Foothold | Study documented; published answer candidate | [Lesson](17-Nibbles-Initial-Foothold.md) |
 | 18 — Nibbles: Privilege Escalation | Study documented; published answer corroborated | [Lesson](18-Nibbles-Privilege-Escalation.md) |
 | 19 — Nibbles: Alternate User Method — Metasploit | Study documented; no mandatory question | [Lesson](19-Nibbles-Alternate-User-Method-Metasploit.md) |
+| 20 — Common Pitfalls | Study documented; no mandatory question | [Lesson](20-Common-Pitfalls.md) |
 
 ## Supplemental guides
 
@@ -207,3 +208,9 @@ Section 18: [5 framed panels](Assets/18-Nibbles-Privilege-Escalation.svg), [offl
 Section 19 guides: [Module terminology](Guides/Metasploit-Module-Terminology.md), [Manual and framework-assisted assessment](Guides/Manual-and-Framework-Assisted-Assessment.md).
 
 Section 19: [5 framed panels](Assets/19-Nibbles-Metasploit.svg), [offline terminology explorer](Assets/19-Nibbles-Metasploit-Interactive.html). Module total 160 panels, 34 views.
+
+**Module 08 Section 20 checkpoint — November 29, 2026:** Common Pitfalls documented: VPN, WSL2, proxy troubleshooting and SSH key lifecycle. 132 lesson notes, 86 guides, 166 framed panels and 36 offline views. No mandatory questions; next Section 21.
+
+Section 20 guides: [VPN and WSL2](Guides/VPN-and-WSL2-Troubleshooting.md), [Burp and Firefox](Guides/Burp-and-Firefox-Proxy-Troubleshooting.md), [SSH key lifecycle](Guides/SSH-Key-Lifecycle-and-Troubleshooting.md).
+
+Section 20: [6 framed panels](Assets/20-Common-Pitfalls.svg), [offline companion](Assets/20-Common-Pitfalls-Interactive.html).
