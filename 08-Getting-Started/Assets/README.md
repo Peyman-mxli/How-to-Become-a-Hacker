@@ -13,6 +13,7 @@
 | [09 — Public Exploits](../09-Public-Exploits.md) | [8 framed panels](09-Public-Exploits.svg) | [Evidence explorer](09-Public-Exploits-Interactive.html) (1 view) |
 | [10 — Types of Shells](../10-Types-of-Shells.md) | [5 framed panels](10-Types-of-Shells.svg) | [Shell comparison](10-Types-of-Shells-Interactive.html) (1 view) |
 | [11 — Privilege Escalation](../11-Privilege-Escalation.md) | [6 framed panels](11-Privilege-Escalation.svg) | [Risk explorer](11-Privilege-Escalation-Interactive.html) (1 view) |
+| [12 — Transferring Files](../12-Transferring-Files.md) | [6 framed panels](12-Transferring-Files.svg) | [Transfer companion](12-Transferring-Files-Interactive.html) (2 views) |
 
 Panels: Information security domains; CIA triad; File integrity verification; How security risk develops; Five risk management steps; Risk matrix (illustrative); Accept risk; Avoid risk; Mitigate risk; Transfer risk; Red, blue and purple collaboration; Penetration testing lifecycle; Tester knowledge levels; UniTrack security architecture; NIST CSF 2.0 functions. Original recreations of every chat diagram concept, not pixel-identical exports. The four risk treatment illustrations are counted separately. Download HTML and open locally; no external libraries/network calls. Static formula, states and interpretation appear in the lesson. File read-back does not prove browser rendering or interactive testing.
 
@@ -35,3 +36,5 @@ Section 9: research lifecycle, CVE vs EDB-ID, SearchSploit, Metasploit, endpoint
 Section 10: shell architecture, reverse, bind, web and PTY. Module total 110 panels, 22 views. Browser not independently tested.
 
 Section 11: privilege boundaries, enumeration evidence, delegated permissions, scheduled task security, credentials and SSH keys. Module total 116 panels, 23 views. Browser not independently tested.
+
+Section 12: transfer architecture, HTTP, SCP, Base64, integrity and secure application storage. Module total 122 panels, 25 views. Browser not independently tested.
