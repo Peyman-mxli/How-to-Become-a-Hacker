@@ -14,6 +14,8 @@ Original English educational assets supplement the complete numbered lessons. Th
 
 [IPv6 interactive companion (Section 12, 2 demonstrations)](12-IPv6-Addresses-Interactive.html)
 
+[Terminology explorer (Section 13, 2 interactive reference views)](13-Networking-Key-Terminology-Interactive.html)
+
 | Lesson | Original visual atlas | Panels |
 |---|---|---:|
 | [01 Networking Overview](../01-Networking-Overview.md) | [SVG atlas](01-Networking-Overview-Visual-Atlas.svg) | 10 |
@@ -28,7 +30,8 @@ Original English educational assets supplement the complete numbered lessons. Th
 | [10 Subnetting](../10-Subnetting.md) | [SVG atlas](10-Subnetting-Visual-Atlas.svg) | 8 |
 | [11 MAC Addresses](../11-MAC-Addresses.md) | [SVG atlas](11-MAC-Addresses-Visual-Atlas.svg) | 8 |
 | [12 IPv6 Addresses](../12-IPv6-Addresses.md) | [SVG atlas](12-IPv6-Addresses-Visual-Atlas.svg) | 8 |
-| Total | 12 original atlases | 122 |
+| [13 Networking Key Terminology](../13-Networking-Key-Terminology.md) | [SVG atlas](13-Networking-Key-Terminology-Visual-Atlas.svg) | 10 |
+| Total | 13 original atlases | 132 |
 
 [Standalone UniTrack TCP/IP architecture](07-UniTrack-Communication-Architecture.svg)
 
