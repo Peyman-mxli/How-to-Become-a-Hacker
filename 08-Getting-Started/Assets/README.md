@@ -24,6 +24,7 @@
 | [20 — Common Pitfalls](../20-Common-Pitfalls.md) | [6 framed panels](20-Common-Pitfalls.svg) | [Troubleshooting companion](20-Common-Pitfalls-Interactive.html) (2 views) |
 | [21 — Getting Help](../21-Getting-Help.md) | [5 framed panels](21-Getting-Help.svg) | [Support companion](21-Getting-Help-Interactive.html) (2 views) |
 | [22 — Next Steps](../22-Next-Steps.md) | [5 framed panels](22-Next-Steps.svg) | [Milestone tracker](22-Next-Steps-Interactive.html) (1 view) |
+| [23 — Knowledge Check](../23-Knowledge-Check.md) | [5 framed panels](23-Knowledge-Check.svg) | [Evidence tracker](23-Knowledge-Check-Interactive.html) (1 view) |
 
 Panels: Information security domains; CIA triad; File integrity verification; How security risk develops; Five risk management steps; Risk matrix (illustrative); Accept risk; Avoid risk; Mitigate risk; Transfer risk; Red, blue and purple collaboration; Penetration testing lifecycle; Tester knowledge levels; UniTrack security architecture; NIST CSF 2.0 functions. Original recreations of every chat diagram concept, not pixel-identical exports. The four risk treatment illustrations are counted separately. Download HTML and open locally; no external libraries/network calls. Static formula, states and interpretation appear in the lesson. File read-back does not prove browser rendering or interactive testing.
 
@@ -68,3 +69,5 @@ Section 20: VPN, connectivity, proxy, SSH keypair and troubleshooting. Module to
 Section 21: support channels, question structure, evidence handling, helping peers and technical escalation. Module total 171 panels, 38 views.
 
 Section 22: progressive practice, learning cycle, free-first planning, giving back and portfolio evidence. Module total 176 panels, 39 views.
+
+Section 23: scope, enumeration, access boundaries, evidence validation and reporting. Module total 181 panels, 40 views.
