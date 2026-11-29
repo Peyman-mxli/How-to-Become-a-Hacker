@@ -1,7 +1,7 @@
 # 07 — Introduction to Networking
 
 **Provider:** Hack The Box Academy
-**Status:** In progress — 13/21 supplied lessons documented; platform completion not separately confirmed.
+**Status:** In progress — 14/21 supplied lessons documented; platform completion not separately confirmed.
 **Sections:** 21
 **Started:** November 27, 2026
 
@@ -31,6 +31,8 @@
 12. [IPv6 Addresses](12-IPv6-Addresses.md) — addressing, compression, prefixes, dual stack and SLAAC; three guides, eight visual panels and two offline demonstrations.
 
 13. [Networking Key Terminology](13-Networking-Key-Terminology.md) — all 44 supplied terms, four technical guides, ten visual panels and two offline reference views.
+
+14. [Common Protocols](14-Common-Protocols.md) — corrected service identifiers, TCP/UDP, ICMP and VoIP; four guides, eight panels, four offline views.
 
 The numbered lesson includes expanded technical explanations, original Mermaid network diagrams, worked subnet calculations, command output interpretation, security policy matrices, project architecture and official references.
 
@@ -102,6 +104,11 @@ The numbered lesson includes expanded technical explanations, original Mermaid n
 - [Switching, routing and redundancy](Tools/53-Routing-Switching-Redundancy.md)
 - [Web, messaging and industrial technology](Tools/54-Web-Messaging-Industrial-Terminology.md)
 
+- [TCP and UDP transport](Tools/55-TCP-UDP-Transport.md)
+- [Common service identifiers](Tools/56-Common-Service-Identifiers.md)
+- [ICMP, TTL and traceroute](Tools/57-ICMP-TTL-Traceroute.md)
+- [VoIP and SIP](Tools/58-VoIP-SIP.md)
+
 ## Current checkpoint
 Six prior modules completed, 94 platform sections confirmed, 91 prior full lesson notes plus one assessment record. Sections 1–2 of Module 07 are studied and documented, bringing full notes to 93. Learner advanced to Section 2; Section 1 platform completion not separately confirmed. Section 2 has nine additional guides (14 total for module), original diagrams, full explanations and technical corrections. No mandatory question, lab, installation or learner execution shown. +10 Section 2 reward displayed, not confirmed earned. Learner advanced to Section 3; Section 2 completion not separately confirmed.
 
@@ -125,7 +132,9 @@ Section 11 MAC Addresses fully documented: hexadecimal/binary representation, IE
 
 Section 12 IPv6 Addresses supplied excerpt fully documented: 128-bit addressing, dual stack, address types, hexadecimal, RFC 5952 notation, prefix allocation, SLAAC, DHCPv6, interface identifiers and defensive considerations. Three new technical guides (50 total in Module 07), eight SVG panels and two offline demonstrations (122 panels across twelve atlases, 24 demonstrations across six HTML files). Six completed modules, 94 previously confirmed HTB sections, 103 full lesson notes plus one assessment record. Learner advanced beyond Section 11 without separate completion evidence. No mandatory questions in supplied excerpt; platform status not confirmed. No live network operations or installation; browser rendering/functionality not independently tested. Learner advanced to Section 13; Section 12 completion not separately confirmed.
 
-Section 13 Networking Key Terminology supplied excerpt fully documented: all 44 terms grouped into seven categories, conventional port/protocol identifiers, security corrections, examples, diagnostic commands and project architecture. Four new technical guides (54 total in Module 07), ten SVG panels and two offline reference views (132 panels across thirteen atlases, 26 interactive demonstrations/views across seven HTML files). Six completed modules, 94 previously confirmed HTB sections, 104 lesson notes plus one assessment record. Learner advanced beyond Section 12 without separate completion evidence. No mandatory questions in supplied excerpt; platform completion not confirmed. No live tests or installations; browser rendering/functionality not independently tested. Await remaining Section 13 material/questions or Section 14. Official source: https://academy.hackthebox.com/course/preview/introduction-to-networking. Follow [study workflow](../STUDY-WORKFLOW.md).
+Section 13 Networking Key Terminology supplied excerpt fully documented: all 44 terms grouped into seven categories, conventional port/protocol identifiers, security corrections, examples, diagnostic commands and project architecture. Four new technical guides (54 total in Module 07), ten SVG panels and two offline reference views (132 panels across thirteen atlases, 26 interactive demonstrations/views across seven HTML files). Six completed modules, 94 previously confirmed HTB sections, 104 lesson notes plus one assessment record. Learner advanced beyond Section 12 without separate completion evidence. No mandatory questions in supplied excerpt; platform completion not confirmed. No live tests or installations; browser rendering/functionality not independently tested. Learner advanced to Section 14; previous completion not separately confirmed.
+
+Section 14 Common Protocols fully documented: TCP and UDP, handshake/flags, all 65 source service-table rows (54 consolidated entries), corrected transport identifiers, ICMPv4/v6, TTL and traceroute, VoIP/SIP methods and defensive disclosure review. Four new technical guides (58 total in Module 07), eight SVG panels and four offline views (140 panels across fourteen atlases, 30 interactive demonstrations/views across eight HTML files). Six completed modules, 94 previously confirmed HTB sections, 105 lesson notes plus one assessment record. Learner advanced beyond Section 13 without separate completion evidence. No mandatory questions; +10 displayed, not confirmed earned. No installation or live network operations; browser functionality not independently tested. Await Mark Complete & Next and Section 15. Official source: https://academy.hackthebox.com/course/preview/introduction-to-networking. Follow [study workflow](../STUDY-WORKFLOW.md).
 
 ## Visual coverage audit — November 27, 2026
 
@@ -133,4 +142,4 @@ Sections 1–7 of this module were read back and reviewed for visual coverage. T
 
 ## Complete visual learning library
 
-[Open original visual library](Assets/README.md): thirteen standalone SVG atlases with 132 panels, plus seven offline HTML companions containing 26 interactive demonstrations/views. Each numbered lesson embeds its atlas; the existing Mermaid diagrams, detailed explanations and separate technical guides are preserved. These are original recreations, not exact exports of chat UI or external photos.
+[Open original visual library](Assets/README.md): fourteen standalone SVG atlases with 140 panels, plus eight offline HTML companions containing 30 interactive demonstrations/views. Each numbered lesson embeds its atlas; the existing Mermaid diagrams, detailed explanations and separate technical guides are preserved. These are original recreations, not exact exports of chat UI or external photos.
