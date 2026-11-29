@@ -32,7 +32,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 11 checkpoint — November 29, 2026:** Privilege Escalation documented: privilege boundaries, Linux and Windows enumeration tools, kernel/software patch review, sudo/SUID/SGID/token privileges, scheduled tasks, exposed credentials, SSH key protection and project applications. Three new guides (62 in Module 08), six framed panels (116 in Module 08), one offline risk explorer (23 views). Portfolio: 123 full lesson notes plus one assessment record; seven prior modules and 115 platform sections confirmed. Learner advanced from Section 10. Two required +20 questions; both candidate flags found in matching public walkthrough and supplied in chat, not independently retrieved or accepted. No live connection, exploitation or installation. Both published flag strings checked against the cited walkthrough and added to the lesson's final Questions and Answers section; live credentials and restricted material remain excluded. Operational sequences described conceptually. Browser rendering/functionality not independently tested. Await submission and Section 12.
 
-Current: Section 11 — Privilege Escalation documented; candidate answers found, next Section 12 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 12 checkpoint — November 29, 2026:** Transferring Files documented: Python HTTP server, wget/curl, authenticated SCP, Base64 encoding and file format/hash verification; original harmless local examples, security guidance and project applications. Four new guides (66 in Module 08), six framed panels (122 in Module 08), two offline interactive views (25 in Module 08). Portfolio: 124 full lesson notes plus one assessment record; seven prior modules and 115 platform sections confirmed. Learner advanced from Section 11; prior answer acceptance not independently verified. No mandatory question or required lab; no installation, actual transfer or project changes. Browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 13.
+
+Current: Section 12 — Transferring Files documented; next Section 13 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -49,6 +51,7 @@ Current: Section 11 — Privilege Escalation documented; candidate answers found
 | 09 — Public Exploits | Study complete; platform acceptance unverified | [Lesson](09-Public-Exploits.md) |
 | 10 — Types of Shells | Study documented; no mandatory question | [Lesson](10-Types-of-Shells.md) |
 | 11 — Privilege Escalation | Study documented; two candidate answers found | [Lesson](11-Privilege-Escalation.md) |
+| 12 — Transferring Files | Study documented; no mandatory question | [Lesson](12-Transferring-Files.md) |
 
 ## Supplemental guides
 
@@ -151,3 +154,7 @@ Section 10: [5 framed panels](Assets/10-Types-of-Shells.svg), [offline shell com
 Section 11 guides: [Privilege boundaries and sudo](Guides/Privilege-Boundaries-and-Sudo.md), [Kernel and scheduled tasks](Guides/Kernel-and-Scheduled-Task-Security.md), [Credential and SSH key security](Guides/Credential-and-SSH-Key-Security.md).
 
 Section 11: [6 framed panels](Assets/11-Privilege-Escalation.svg), [offline risk explorer](Assets/11-Privilege-Escalation-Interactive.html). Module total 116 panels, 23 views.
+
+Section 12 guides: [HTTP transfer](Guides/HTTP-File-Transfer.md), [SCP](Guides/SCP-Secure-File-Copy.md), [Base64](Guides/Base64-File-Encoding.md), [Integrity](Guides/File-Transfer-Integrity.md).
+
+Section 12: [6 framed panels](Assets/12-Transferring-Files.svg), [offline transfer companion](Assets/12-Transferring-Files-Interactive.html). Module total 122 panels, 25 views.
