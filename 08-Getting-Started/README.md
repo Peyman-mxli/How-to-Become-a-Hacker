@@ -38,7 +38,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 14 checkpoint — November 29, 2026:** Navigating HTB documented: profile, rankings, tracks, machines, challenges, Fortress, Endgame, Pro Labs and Battlegrounds. Three new guides (72 in Module 08), six framed panels (134 total), one offline selector (28 views). Portfolio: 126 full lesson notes plus one assessment record. No mandatory questions or lab. Historical platform rules labeled as such; current access and browser functionality not verified. Next Section 15.
 
-Current: Section 14 — Navigating HTB documented; next Section 15 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 15 checkpoint — November 29, 2026:** Nibbles Enumeration documented: black-, grey- and white-box assessments, historical service inventory, Nmap options, output formats, NSE, banners and evidence handling. Two new guides (74 in Module 08), five framed panels (139 total), one offline comparison (29 views). Portfolio: 127 full lesson notes plus one assessment record. Required answer 2.4.18 corroborated by three published walkthroughs and included in Questions and Answers. Current lab not scanned and platform acceptance unverified. Next Section 16.
+
+Current: Section 15 — Nibbles: Enumeration documented; next Section 16 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -58,6 +60,7 @@ Current: Section 14 — Navigating HTB documented; next Section 15 after learner
 | 12 — Transferring Files | Study documented; no mandatory question | [Lesson](12-Transferring-Files.md) |
 | 13 — Starting Out | Study documented; no mandatory question | [Lesson](13-Starting-Out.md) |
 | 14 — Navigating HTB | Study documented; no mandatory question | [Lesson](14-Navigating-HTB.md) |
+| 15 — Nibbles: Enumeration | Study documented; published answer corroborated | [Lesson](15-Nibbles-Enumeration.md) |
 
 ## Supplemental guides
 
@@ -172,3 +175,7 @@ Section 13: [6 framed panels](Assets/13-Starting-Out.svg), [offline learning com
 Section 14 guides: [Profile and rankings](Guides/HTB-Profile-and-Rankings.md), [Tracks and lab selection](Guides/HTB-Tracks-and-Lab-Selection.md), [Advanced training formats](Guides/HTB-Advanced-Training-Formats.md).
 
 Section 14: [6 framed panels](Assets/14-Navigating-HTB.svg), [offline navigation companion](Assets/14-Navigating-HTB-Interactive.html). Module total 134 panels, 28 views.
+
+Section 15 guides: [Assessment approaches](Guides/Penetration-Test-Assessment-Approaches.md), [Nmap evidence](Guides/Nmap-Enumeration-and-Evidence.md).
+
+Section 15: [5 framed panels](Assets/15-Nibbles-Enumeration.svg), [offline evidence companion](Assets/15-Nibbles-Enumeration-Interactive.html). Module total 139 panels, 29 views.
