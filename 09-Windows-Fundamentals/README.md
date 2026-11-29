@@ -7,8 +7,13 @@ Fundamental | 15 sections | Started November 29, 2026.
 | Section | Status |
 |---|---|
 | [01 — Introduction to Windows](01-Introduction-to-Windows.md) | Documented; four mandatory answers located; platform acceptance pending |
-| 02–15 | Not started; use supplied actual lesson titles |
+| [02 — Operating System Structure](02-Operating-System-Structure.md) | Documented; mandatory answer corroborated, platform acceptance pending |
+| 03–15 | Not started; use supplied actual lesson titles |
 
 Section 1: two technical guides ([WMI/CIM](Tools/01-WMI-CIM.md), [RDP clients](Tools/02-RDP-Clients.md)), eight original framed panels ([SVG](Assets/01-Windows-Architecture.svg)), three offline interactive views ([HTML](Assets/01-Windows-Interactive.html)). Historical questions verified; workstation answers corroborated but not live verified; older build variant recorded. +80 question points displayed, not confirmed earned. No installations, live network activity or project changes. Next: submit answers, verify assigned lab if necessary, Mark Complete & Next and supply Section 2. Module 08 study documentation complete; platform completion remains pending evidence.
 
 Public answers are limited to eligible free training. No live target addresses, passwords or restricted assessment content.
+
+**Module 09 Section 2 checkpoint — November 29, 2026:** Operating System Structure documented from learner-supplied material: Windows volumes and paths, all supplied directory entries, profiles and AppData, x64/WOW64 and DLL search clarification, component store, root listing and historical VMware tree, CMD and PowerShell examples, custom folder evidence and defensive project applications. Two new guides (four in Module 09), eight new framed panels (16 total), three offline interactive views (six total). Portfolio 137 full lesson notes plus one assessment record. Learner advanced to Section 2; Section 1 acceptance not separately confirmed. One required +20 question, exact published flag corroborated by five sources and saved in eligible public lesson; no live retrieval, acceptance or XP confirmed. Temporary IP/password excluded. No installation or project changes. Files read back from main; browser functionality not independently tested. Next: submit, Mark Complete & Next and provide Section 3. Module 08 documentation complete; platform completion pending evidence.
+
+Section 2: [directory guide](Guides/Windows-Directory-Structure.md), [command guide](Tools/03-Directory-Enumeration.md), [eight panels](Assets/02-Directory-Structure.svg), [three interactive views](Assets/02-Directory-Interactive.html).
