@@ -42,7 +42,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 16 checkpoint — November 29, 2026:** Nibbles Web Footprinting documented: HTTP metadata, WhatWeb, HTML source, resource discovery, status codes, application version evidence, XML configuration exposure, authentication security and remediation. Three new guides (77 in Module 08), six framed panels (145 total), two offline comparison views (31 total). Portfolio: 128 full lesson notes plus one assessment record. Required answer DONE explicitly supplied in the lesson and included in Questions and Answers. Submission acceptance unverified. Next Section 17.
 
-Current: Section 16 — Nibbles: Web Footprinting documented; next Section 17 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 17 checkpoint — November 29, 2026:** Nibbles Initial Foothold documented: administrative functionality, secure uploads, validation failures, execution identity, terminal concepts and historical evidence. Two new guides (79 in Module 08), five framed panels (150 total), one offline evidence view (32 total). Portfolio: 129 full lesson notes plus one assessment record. Required answer candidate from published walkthrough included in Questions and Answers. Actual lab retrieval and submission acceptance unverified. Next Section 18.
+
+Current: Section 17 — Nibbles: Initial Foothold documented; next Section 18 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -64,6 +66,7 @@ Current: Section 16 — Nibbles: Web Footprinting documented; next Section 17 af
 | 14 — Navigating HTB | Study documented; no mandatory question | [Lesson](14-Navigating-HTB.md) |
 | 15 — Nibbles: Enumeration | Study documented; published answer corroborated | [Lesson](15-Nibbles-Enumeration.md) |
 | 16 — Nibbles: Web Footprinting | Study documented; answer DONE | [Lesson](16-Nibbles-Web-Footprinting.md) |
+| 17 — Nibbles: Initial Foothold | Study documented; published answer candidate | [Lesson](17-Nibbles-Initial-Foothold.md) |
 
 ## Supplemental guides
 
@@ -186,3 +189,7 @@ Section 15: [5 framed panels](Assets/15-Nibbles-Enumeration.svg), [offline evide
 Section 16 guides: [Web technology fingerprinting](Guides/Web-Technology-Fingerprinting.md), [HTTP resource exposure](Guides/HTTP-Resource-Exposure.md), [XML and authentication security](Guides/XML-and-Authentication-Security.md).
 
 Section 16: [6 framed panels](Assets/16-Nibbles-Web-Footprinting.svg), [offline evidence explorer](Assets/16-Nibbles-Web-Footprinting-Interactive.html). Module total 145 panels, 31 views.
+
+Section 17 guides: [Secure image upload](Guides/Secure-Image-Upload-and-Storage.md), [Execution identity and terminal concepts](Guides/Execution-Identity-and-Terminal-Concepts.md).
+
+Section 17: [5 framed panels](Assets/17-Nibbles-Initial-Foothold.svg), [offline evidence explorer](Assets/17-Nibbles-Initial-Foothold-Interactive.html). Module total 150 panels, 32 views.
