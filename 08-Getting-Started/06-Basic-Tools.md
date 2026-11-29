@@ -1,6 +1,6 @@
 # 06 — Basic Tools
 
-Source: learner-supplied HTB Getting Started Section 6/23. Independent explanations, original examples and supplemental technical references. +10 displayed; no mandatory questions. Optional Exercise 1 +20 requests assigned server banner; skipped per study workflow. No live target contacted, answer fabricated, credentials recorded, installation, local commands or project modifications performed. Authorized systems only.
+Source: learner-supplied HTB Getting Started Section 6/23. Independent explanations, original examples and supplemental technical references. +10 displayed; no mandatory questions. Optional Exercise 1 +20 requests assigned server banner; subsequently performed by learner, with banner retrieval verified from supplied terminal output. No answer fabricated, private credentials published, new package installed or project modifications performed. Authorized systems only.
 
 ![Original framed technical atlas](Assets/06-Basic-Tools.svg)
 
@@ -80,7 +80,7 @@ SSH protocol, 2.0 protocol generation, OpenSSH implementation, 8.4p1 release, De
 | SMTP | 25 | 220 mail.example.invalid ESMTP | Illustrative greeting; service ready. |
 | FTP | 21 | 220 Example FTP service ready | Illustrative greeting; not authenticated. |
 | HTTP | 80 | HTTP/1.1 200 OK; Content-Type: text/plain | Illustrative response after valid request, not unsolicited greeting. |
-Official https://man.openbsd.org/nc ; Linux package differs. [Offline banner explorer](../Assets/06-Basic-Tools-Interactive.html). HTB optional exercise skipped, no actual answer or target published. Use for owned staging diagnosis, not exposure of student records.
+Official https://man.openbsd.org/nc ; Linux package differs. [Offline banner explorer](../Assets/06-Basic-Tools-Interactive.html). HTB optional exercise subsequently performed by learner; exact answer and target not published. Use for owned staging diagnosis, not exposure of student records.
 
 [Expanded standalone guide](Guides/Netcat-and-Banner-Grabbing.md)
 
@@ -193,7 +193,13 @@ for iterates names; command -v reports existing executable; missing entries may 
 
 ## 12. Project applications and next step
 
-UniTrack and ProTrack-MX: SSH authorized own deployment admin; Netcat/Ncat local connectivity diagnostics; Socat controlled local relay; Tmux panes for server/API/logs/notes/Git; Vim terminal configuration/docs. Never expose production or real student data to HTB. No project changes or audit. Source Pwnbox displayed offline with 1/1 spawn, location change terminates instance, optional target time 90 minutes at capture. Do not publish live assigned endpoint. Optional Exercise 1 (+20) skipped: the source historical SSH banner is not evidence of current assigned service. No answer submitted. No mandatory questions. Mark Complete & Next and supply Section 7; platform completion/reward not claimed.
+UniTrack and ProTrack-MX: SSH authorized own deployment admin; Netcat/Ncat local connectivity diagnostics; Socat controlled local relay; Tmux panes for server/API/logs/notes/Git; Vim terminal configuration/docs. Never expose production or real student data to HTB. No project changes or audit. Source Pwnbox displayed offline with 1/1 spawn, location change terminates instance, optional target time 90 minutes at capture. Do not publish live assigned endpoint. Optional Exercise 1 (+20) initially skipped, subsequently performed by learner. The historical source SSH banner differs from the actual observed banner. Submission acceptance not yet confirmed. No mandatory questions. Mark Complete & Next and supply Section 7; platform completion/reward not claimed.
+
+## Optional exercise — verified learner evidence
+
+Learner subsequently chose to perform Optional Exercise 1 (+20). Terminal evidence: `wsl -d Ubuntu` successfully launched Ubuntu after `wsl ubuntu` attempted to run a nonexistent Linux command; `command -v nc` returned `/usr/bin/nc`; apt reported netcat-openbsd 1.226-1ubuntu2 already installed (no new package installed). Netcat connected to the assigned TCP endpoint and returned an SSH 2.0 identification string identifying OpenSSH 8.2p1 and an Ubuntu package suffix. Exact exercise answer and temporary endpoint withheld from public notes. Banner evidence confirms service identification, not vulnerability or authenticated login. Submission acceptance and reward remain unconfirmed.
+
+Reproduce only on the assigned authorized endpoint, using `nc <assigned-host> <assigned-port>` from Ubuntu. No additional installation is required when nc is present. Ctrl+C ends the connection.
 
 ## References
 
