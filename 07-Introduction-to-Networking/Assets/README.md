@@ -18,6 +18,8 @@ Original English educational assets supplement the complete numbered lessons. Th
 
 [Common protocols companion (Section 14, 4 interactive views)](14-Common-Protocols-Interactive.html)
 
+[Wireless networks companion (Section 15, 3 interactive views)](15-Wireless-Networks-Interactive.html)
+
 | Lesson | Original visual atlas | Panels |
 |---|---|---:|
 | [01 Networking Overview](../01-Networking-Overview.md) | [SVG atlas](01-Networking-Overview-Visual-Atlas.svg) | 10 |
@@ -34,7 +36,8 @@ Original English educational assets supplement the complete numbered lessons. Th
 | [12 IPv6 Addresses](../12-IPv6-Addresses.md) | [SVG atlas](12-IPv6-Addresses-Visual-Atlas.svg) | 8 |
 | [13 Networking Key Terminology](../13-Networking-Key-Terminology.md) | [SVG atlas](13-Networking-Key-Terminology-Visual-Atlas.svg) | 10 |
 | [14 Common Protocols](../14-Common-Protocols.md) | [SVG atlas](14-Common-Protocols-Visual-Atlas.svg) | 8 |
-| Total | 14 original atlases | 140 |
+| [15 Wireless Networks](../15-Wireless-Networks.md) | [SVG atlas](15-Wireless-Networks-Visual-Atlas.svg) | 8 |
+| Total | 15 original atlases | 148 |
 
 [Standalone UniTrack TCP/IP architecture](07-UniTrack-Communication-Architecture.svg)
 
