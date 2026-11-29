@@ -1,0 +1,5 @@
+Finding ID,Title,Category,Affected asset,Description,Evidence reference,Potential impact,Severity,Remediation,References,Status,Retest
+EDU-001,Missing record-level authorization,Access control,Fictional application,Generic missing ownership check,,Unauthorized information access,Not rated,Enforce server-side ownership and role checks,https://owasp.org/,Hypothetical,Not performed
+EDU-002,Excessive service exposure,Configuration,Fictional server,Generic unnecessary service exposure,,Increased attack surface,Not rated,Disable unnecessary services and restrict access,https://csrc.nist.gov/pubs/sp/800/115/final,Hypothetical,Not performed
+EDU-003,Insufficient security logging,Monitoring,Fictional application,Generic logging control gap,,Delayed incident detection,Not rated,Record and protect security events,https://www.nist.gov/cyberframework,Hypothetical,Not performed
+EDU-004,Untested database recovery,Availability,Fictional database,Generic lack of restoration validation,,Extended service disruption,Not rated,Perform and document restoration tests,https://www.nist.gov/cyberframework,Hypothetical,Not performed
