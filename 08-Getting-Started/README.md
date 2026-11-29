@@ -34,7 +34,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 12 checkpoint — November 29, 2026:** Transferring Files documented: Python HTTP server, wget/curl, authenticated SCP, Base64 encoding and file format/hash verification; original harmless local examples, security guidance and project applications. Four new guides (66 in Module 08), six framed panels (122 in Module 08), two offline interactive views (25 in Module 08). Portfolio: 124 full lesson notes plus one assessment record; seven prior modules and 115 platform sections confirmed. Learner advanced from Section 11; prior answer acceptance not independently verified. No mandatory question or required lab; no installation, actual transfer or project changes. Browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 13.
 
-Current: Section 12 — Transferring Files documented; next Section 13 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 13 checkpoint — November 29, 2026:** Starting Out documented: guided and exploratory learning, challenge categories, isolated vulnerable applications/VMs, all supplied video channels and playlists, blogs, wargames, Starting Point, Tracks, beginner machines/challenges and Dante Pro Lab. Three new guides (69 in Module 08), six framed panels (128 in Module 08), two offline interactive views (27 in Module 08). Portfolio: 125 full lesson notes plus one assessment record; seven prior modules and 115 platform sections confirmed. Learner advanced from Section 12; platform completion not independently verified. No mandatory question, installation, purchase or lab launch. Current resource access/pricing and browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 14.
+
+Current: Section 13 — Starting Out documented; next Section 14 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -52,6 +54,7 @@ Current: Section 12 — Transferring Files documented; next Section 13 after lea
 | 10 — Types of Shells | Study documented; no mandatory question | [Lesson](10-Types-of-Shells.md) |
 | 11 — Privilege Escalation | Study documented; two candidate answers found | [Lesson](11-Privilege-Escalation.md) |
 | 12 — Transferring Files | Study documented; no mandatory question | [Lesson](12-Transferring-Files.md) |
+| 13 — Starting Out | Study documented; no mandatory question | [Lesson](13-Starting-Out.md) |
 
 ## Supplemental guides
 
@@ -158,3 +161,7 @@ Section 11: [6 framed panels](Assets/11-Privilege-Escalation.svg), [offline risk
 Section 12 guides: [HTTP transfer](Guides/HTTP-File-Transfer.md), [SCP](Guides/SCP-Secure-File-Copy.md), [Base64](Guides/Base64-File-Encoding.md), [Integrity](Guides/File-Transfer-Integrity.md).
 
 Section 12: [6 framed panels](Assets/12-Transferring-Files.svg), [offline transfer companion](Assets/12-Transferring-Files-Interactive.html). Module total 122 panels, 25 views.
+
+Section 13 guides: [Resource directory](Guides/Cybersecurity-Beginner-Resources.md), [Guided and exploratory learning](Guides/Guided-and-Exploratory-Learning.md), [Isolated practice](Guides/Isolated-Cybersecurity-Practice.md).
+
+Section 13: [6 framed panels](Assets/13-Starting-Out.svg), [offline learning companion](Assets/13-Starting-Out-Interactive.html). Module total 128 panels, 27 views.
