@@ -2,7 +2,7 @@
 
 **Provider:** Hack The Box Academy
 
-**Status:** In progress — 5/23 lessons documented; platform completion pending.
+**Status:** In progress — 6/23 lessons documented; platform completion pending.
 
 **Official course:** https://academy.hackthebox.com/course/preview/getting-started
 
@@ -20,7 +20,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 5 checkpoint — November 29, 2026:** Common Terms fully documented from learner-supplied material: shell/terminal/kernel and all named shells, reverse/bind/web shell conceptual architecture and defensive context, port numbering and all supplied services, TCP/UDP and handshake, local read-only socket diagnostics, web servers and safe optional loopback HTTP example, web attack surface, all OWASP 2021 categories and official 2025 update including SSRF consolidation, supply chain and exceptional conditions, defensive applications to UniTrack and ProTrack-MX. Five new guides (27 in Module 08), 13 new framed SVG panels (67 in Module 08), four offline interactive views (15 in Module 08). Portfolio: 117 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced to Section 5 without separate Section 4 completion evidence. Section 5 +10 displayed; no mandatory questions or installations, no local demo, target tests or project changes performed. Original visual recreations and third-party image references, not pixel-identical exports. Files read back from main; browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 6.
 
-Next: Section 6 — Basic Tools. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 6 checkpoint — November 29, 2026:** Basic Tools documented from learner-supplied material: SSH/OpenSSH authentication and host identity, authorized remote administration and forwarding concepts, Netcat banner interpretation, Ncat, PowerCat, Socat and TTY/PTY, Tmux sessions/windows/panes and logging, GNU Screen, Vim modes and commands, official references, project applications. Eight new standalone guides (35 in Module 08), 11 new framed SVG panels (78 in Module 08), three offline interactive views (18 in Module 08). Portfolio: 118 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced to Section 6 without separate Section 5 completion evidence. Section 6 +10 displayed; Optional Exercise 1 +20 skipped under workflow; no target contacted, answer submitted, install, local command or project change performed. No actual target endpoint or private credentials published. Original visual recreations rather than exact UI exports; source screenshot descriptions only, official references substituted where exact links absent. Files read back from main; browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 7.
+
+Next: Section 7 (await learner-supplied title and material). Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -30,7 +32,8 @@ Next: Section 6 — Basic Tools. Follow [the study workflow](../STUDY-WORKFLOW.m
 | 02 — Getting Started with a Pentest Distro | Documented; learner advanced, completion not separately confirmed | [Complete lesson](02-Getting-Started-with-a-Pentest-Distro.md) |
 | 03 — Staying Organized | Documented; learner advanced, completion not separately confirmed | [Complete lesson](03-Staying-Organized.md) |
 | 04 — Connecting Using VPN | Documented; learner advanced, completion not separately confirmed | [Complete lesson](04-Connecting-Using-VPN.md) |
-| 05 — Common Terms | Documented; HTB completion pending | [Complete lesson](05-Common-Terms.md) |
+| 05 — Common Terms | Documented; learner advanced, completion not separately confirmed | [Complete lesson](05-Common-Terms.md) |
+| 06 — Basic Tools | Documented; HTB completion pending; optional exercise skipped | [Complete lesson](06-Basic-Tools.md) |
 
 ## Supplemental guides
 
@@ -66,6 +69,15 @@ Next: Section 6 — Basic Tools. Follow [the study workflow](../STUDY-WORKFLOW.m
 - [Web servers and HTTP](Guides/Web-Servers-and-HTTP.md)
 - [OWASP Top 10:2021 and 2025](Guides/OWASP-Top-10-2021-and-2025.md)
 
+- [SSH and OpenSSH](Guides/SSH-and-OpenSSH.md)
+- [Netcat and banner grabbing](Guides/Netcat-and-Banner-Grabbing.md)
+- [Ncat reference](Guides/Ncat-Reference.md)
+- [PowerCat reference](Guides/PowerCat-Reference.md)
+- [Socat and terminal interfaces](Guides/Socat-and-Terminal-Interfaces.md)
+- [Tmux reference](Guides/Tmux-Reference.md)
+- [GNU Screen reference](Guides/GNU-Screen-Reference.md)
+- [Vim reference](Guides/Vim-Reference.md)
+
 ## Reusable templates
 
 - [Assessment workspace, activity log and evidence register](Templates/03-Assessment-Workspace.md)
@@ -84,3 +96,5 @@ Section 3: [9 framed panels](Assets/03-Staying-Organized.svg) and [two offline r
 Section 4: [15 framed panels](Assets/04-Connecting-Using-VPN.svg) and [four offline views](Assets/04-VPN-Interactive.html). Module total: 54 panels and 11 offline views.
 
 Section 5: [13 framed panels](Assets/05-Common-Terms.svg) and [four offline interactive views](Assets/05-Common-Terms-Interactive.html). Module total: 67 panels and 15 offline views.
+
+Section 6: [11 framed panels](Assets/06-Basic-Tools.svg) and [three offline interactive views](Assets/06-Basic-Tools-Interactive.html). Module total: 78 panels and 18 offline views.
