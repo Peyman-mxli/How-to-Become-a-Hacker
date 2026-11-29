@@ -15,6 +15,7 @@
 | [11 — Privilege Escalation](../11-Privilege-Escalation.md) | [6 framed panels](11-Privilege-Escalation.svg) | [Risk explorer](11-Privilege-Escalation-Interactive.html) (1 view) |
 | [12 — Transferring Files](../12-Transferring-Files.md) | [6 framed panels](12-Transferring-Files.svg) | [Transfer companion](12-Transferring-Files-Interactive.html) (2 views) |
 | [13 — Starting Out](../13-Starting-Out.md) | [6 framed panels](13-Starting-Out.svg) | [Learning companion](13-Starting-Out-Interactive.html) (2 views) |
+| [14 — Navigating HTB](../14-Navigating-HTB.md) | [6 framed panels](14-Navigating-HTB.svg) | [Navigation companion](14-Navigating-HTB-Interactive.html) (1 view) |
 
 Panels: Information security domains; CIA triad; File integrity verification; How security risk develops; Five risk management steps; Risk matrix (illustrative); Accept risk; Avoid risk; Mitigate risk; Transfer risk; Red, blue and purple collaboration; Penetration testing lifecycle; Tester knowledge levels; UniTrack security architecture; NIST CSF 2.0 functions. Original recreations of every chat diagram concept, not pixel-identical exports. The four risk treatment illustrations are counted separately. Download HTML and open locally; no external libraries/network calls. Static formula, states and interpretation appear in the lesson. File read-back does not prove browser rendering or interactive testing.
 
@@ -41,3 +42,5 @@ Section 11: privilege boundaries, enumeration evidence, delegated permissions, s
 Section 12: transfer architecture, HTTP, SCP, Base64, integrity and secure application storage. Module total 122 panels, 25 views. Browser not independently tested.
 
 Section 13: guided and exploratory learning, combined cycle, isolation, resource selection and portfolio development. Module total 128 panels, 27 views. Browser not independently tested.
+
+Section 14: profile, rankings, tracks, machines, training formats and Battlegrounds. Module total 134 panels, 28 views.
