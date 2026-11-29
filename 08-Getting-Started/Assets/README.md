@@ -11,6 +11,7 @@
 | [07 — Service Scanning](../07-Service-Scanning.md) | [8 framed panels](07-Service-Scanning.svg) | [Port states and historical scan timing](07-Service-Scanning-Interactive.html) (1 interactive view and static comparison) |
 | [08 — Web Enumeration](../08-Web-Enumeration.md) | [11 framed panels](08-Web-Enumeration.svg) | [HTTP status explorer](08-Web-Enumeration-Interactive.html) (1 view) |
 | [09 — Public Exploits](../09-Public-Exploits.md) | [8 framed panels](09-Public-Exploits.svg) | [Evidence explorer](09-Public-Exploits-Interactive.html) (1 view) |
+| [10 — Types of Shells](../10-Types-of-Shells.md) | [5 framed panels](10-Types-of-Shells.svg) | [Shell comparison](10-Types-of-Shells-Interactive.html) (1 view) |
 
 Panels: Information security domains; CIA triad; File integrity verification; How security risk develops; Five risk management steps; Risk matrix (illustrative); Accept risk; Avoid risk; Mitigate risk; Transfer risk; Red, blue and purple collaboration; Penetration testing lifecycle; Tester knowledge levels; UniTrack security architecture; NIST CSF 2.0 functions. Original recreations of every chat diagram concept, not pixel-identical exports. The four risk treatment illustrations are counted separately. Download HTML and open locally; no external libraries/network calls. Static formula, states and interpretation appear in the lesson. File read-back does not prove browser rendering or interactive testing.
 
@@ -29,3 +30,5 @@ Section 7: discovery, TCP states, fingerprinting, historical scan timing, FTP ch
 Section 8: workflow, wordlist discovery, HTTP status, WordPress architecture, ffuf placeholder, DNS, virtual hosting, headers, certificate fields, robots vs access control, client/server information. Module total: 97 framed panels, 20 offline interactive views in eight HTML files. Browser functionality not independently tested.
 
 Section 9: research lifecycle, CVE vs EDB-ID, SearchSploit, Metasploit, endpoint labels, SMB remediation, session contexts and evidence classification. Module total 105 panels, 21 views. Browser not independently tested.
+
+Section 10: shell architecture, reverse, bind, web and PTY. Module total 110 panels, 22 views. Browser not independently tested.
