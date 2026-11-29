@@ -1,0 +1,3 @@
+# HTB profile and rankings
+
+The supplied Section 14 describes an older profile with rank, next-rank progress, ownership percentages, machine and challenge histories, user/system owns, first bloods, respect, badges and certificates. Share Profile is a source-described action. Rankings are described for individuals, teams, universities, countries and VIP members; associated groups may receive contributions from individual points. Historical screenshots are examples, not learner records. Profile achievements and GitHub explanations complement each other. Avoid publishing account secrets or sensitive training artifacts. Current interface and ranking rules not verified. [HTB Labs](https://app.hackthebox.com/) · [Rankings](https://app.hackthebox.com/rankings).
