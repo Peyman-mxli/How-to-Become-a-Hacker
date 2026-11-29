@@ -20,6 +20,8 @@ Original English educational assets supplement the complete numbered lessons. Th
 
 [Wireless networks companion (Section 15, 3 interactive views)](15-Wireless-Networks-Interactive.html)
 
+[VPN companion (Section 16, 3 interactive views)](16-Virtual-Private-Networks-Interactive.html)
+
 | Lesson | Original visual atlas | Panels |
 |---|---|---:|
 | [01 Networking Overview](../01-Networking-Overview.md) | [SVG atlas](01-Networking-Overview-Visual-Atlas.svg) | 10 |
@@ -37,7 +39,8 @@ Original English educational assets supplement the complete numbered lessons. Th
 | [13 Networking Key Terminology](../13-Networking-Key-Terminology.md) | [SVG atlas](13-Networking-Key-Terminology-Visual-Atlas.svg) | 10 |
 | [14 Common Protocols](../14-Common-Protocols.md) | [SVG atlas](14-Common-Protocols-Visual-Atlas.svg) | 8 |
 | [15 Wireless Networks](../15-Wireless-Networks.md) | [SVG atlas](15-Wireless-Networks-Visual-Atlas.svg) | 8 |
-| Total | 15 original atlases | 148 |
+| [16 Virtual Private Networks](../16-Virtual-Private-Networks.md) | [SVG atlas](16-Virtual-Private-Networks-Visual-Atlas.svg) | 8 |
+| Total | 16 original atlases | 156 |
 
 [Standalone UniTrack TCP/IP architecture](07-UniTrack-Communication-Architecture.svg)
 
