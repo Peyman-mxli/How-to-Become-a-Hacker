@@ -48,7 +48,7 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 19 checkpoint — November 29, 2026:** Nibbles Alternate User Method — Metasploit documented: framework architecture, historical module metadata, option terminology, command shell versus Meterpreter, evidence, cleanup and manual/framework comparison. Two new guides (83 in Module 08), five framed panels (160 total), one offline terminology view (34 total). Portfolio: 131 full lesson notes plus one assessment record. No mandatory questions; optional practice not performed. Next Section 20.
 
-Current: Section 21 — Getting Help documented; next Section 22 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+Current: Section 22 — Next Steps documented; next Section 23 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -75,6 +75,7 @@ Current: Section 21 — Getting Help documented; next Section 22 after learner a
 | 19 — Nibbles: Alternate User Method — Metasploit | Study documented; no mandatory question | [Lesson](19-Nibbles-Alternate-User-Method-Metasploit.md) |
 | 20 — Common Pitfalls | Study documented; no mandatory question | [Lesson](20-Common-Pitfalls.md) |
 | 21 — Getting Help | Study documented; no mandatory question | [Lesson](21-Getting-Help.md) |
+| 22 — Next Steps | Study documented; no mandatory question | [Lesson](22-Next-Steps.md) |
 
 ## Supplemental guides
 
@@ -221,3 +222,9 @@ Section 20: [6 framed panels](Assets/20-Common-Pitfalls.svg), [offline companion
 Section 21 guides: [Effective questions](Guides/Effective-Technical-Questions.md), [Community and support](Guides/HTB-Community-and-Technical-Support.md).
 
 Section 21: [5 framed panels](Assets/21-Getting-Help.svg), [offline companion](Assets/21-Getting-Help-Interactive.html).
+
+**Module 08 Section 22 checkpoint — November 29, 2026:** Next Steps documented: progressive practice, guided learning, community contribution and optional milestones. 134 lesson notes, 90 guides, 176 framed panels and 39 offline views. No mandatory questions; next Section 23.
+
+Section 22 guides: [Free-first roadmap](Guides/Free-First-Cybersecurity-Roadmap.md), [Portfolio and community](Guides/Security-Portfolio-and-Community-Contribution.md).
+
+Section 22: [5 framed panels](Assets/22-Next-Steps.svg), [offline tracker](Assets/22-Next-Steps-Interactive.html).
