@@ -48,7 +48,7 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 19 checkpoint — November 29, 2026:** Nibbles Alternate User Method — Metasploit documented: framework architecture, historical module metadata, option terminology, command shell versus Meterpreter, evidence, cleanup and manual/framework comparison. Two new guides (83 in Module 08), five framed panels (160 total), one offline terminology view (34 total). Portfolio: 131 full lesson notes plus one assessment record. No mandatory questions; optional practice not performed. Next Section 20.
 
-Current: Section 20 — Common Pitfalls documented; next Section 21 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+Current: Section 21 — Getting Help documented; next Section 22 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -74,6 +74,7 @@ Current: Section 20 — Common Pitfalls documented; next Section 21 after learne
 | 18 — Nibbles: Privilege Escalation | Study documented; published answer corroborated | [Lesson](18-Nibbles-Privilege-Escalation.md) |
 | 19 — Nibbles: Alternate User Method — Metasploit | Study documented; no mandatory question | [Lesson](19-Nibbles-Alternate-User-Method-Metasploit.md) |
 | 20 — Common Pitfalls | Study documented; no mandatory question | [Lesson](20-Common-Pitfalls.md) |
+| 21 — Getting Help | Study documented; no mandatory question | [Lesson](21-Getting-Help.md) |
 
 ## Supplemental guides
 
@@ -214,3 +215,9 @@ Section 19: [5 framed panels](Assets/19-Nibbles-Metasploit.svg), [offline termin
 Section 20 guides: [VPN and WSL2](Guides/VPN-and-WSL2-Troubleshooting.md), [Burp and Firefox](Guides/Burp-and-Firefox-Proxy-Troubleshooting.md), [SSH key lifecycle](Guides/SSH-Key-Lifecycle-and-Troubleshooting.md).
 
 Section 20: [6 framed panels](Assets/20-Common-Pitfalls.svg), [offline companion](Assets/20-Common-Pitfalls-Interactive.html).
+
+**Module 08 Section 21 checkpoint — November 29, 2026:** Getting Help documented: forum, Discord, rules, asking and answering questions, support and professional communication. 133 lesson notes, 88 guides, 171 framed panels and 38 offline views. No mandatory questions; next Section 22.
+
+Section 21 guides: [Effective questions](Guides/Effective-Technical-Questions.md), [Community and support](Guides/HTB-Community-and-Technical-Support.md).
+
+Section 21: [5 framed panels](Assets/21-Getting-Help.svg), [offline companion](Assets/21-Getting-Help-Interactive.html).
