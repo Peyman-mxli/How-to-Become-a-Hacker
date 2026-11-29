@@ -24,4 +24,9 @@ SSH protocol, 2.0 protocol generation, OpenSSH implementation, 8.4p1 release, De
 | SMTP | 25 | 220 mail.example.invalid ESMTP | Illustrative greeting; service ready. |
 | FTP | 21 | 220 Example FTP service ready | Illustrative greeting; not authenticated. |
 | HTTP | 80 | HTTP/1.1 200 OK; Content-Type: text/plain | Illustrative response after valid request, not unsolicited greeting. |
-Official https://man.openbsd.org/nc ; Linux package differs. [Offline banner explorer](../Assets/06-Basic-Tools-Interactive.html). HTB optional exercise skipped, no actual answer or target published. Use for owned staging diagnosis, not exposure of student records.
+Official https://man.openbsd.org/nc ; Linux package differs. [Offline banner explorer](../Assets/06-Basic-Tools-Interactive.html). HTB optional exercise subsequently performed; no actual answer or target published. Use for owned staging diagnosis, not exposure of student records.
+
+
+## Learner exercise evidence
+
+Learner subsequently chose to perform Optional Exercise 1 (+20). Terminal evidence: `wsl -d Ubuntu` successfully launched Ubuntu after `wsl ubuntu` attempted to run a nonexistent Linux command; `command -v nc` returned `/usr/bin/nc`; apt reported netcat-openbsd 1.226-1ubuntu2 already installed (no new package installed). Netcat connected to the assigned TCP endpoint and returned an SSH 2.0 identification string identifying OpenSSH 8.2p1 and an Ubuntu package suffix. Exact exercise answer and temporary endpoint withheld from public notes. Banner evidence confirms service identification, not vulnerability or authenticated login. Submission acceptance and reward remain unconfirmed.
