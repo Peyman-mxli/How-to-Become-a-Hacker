@@ -1,0 +1,5 @@
+# SearchSploit reference
+
+[Lesson](../09-Public-Exploits.md)
+
+SearchSploit searches a local Exploit Database archive, not a network scan. Source installation example: sudo apt install exploitdb -y (sudo privilege, apt package manager, install action, exploitdb package, -y auto-confirm). Available in Kali; may not be available in Ubuntu standard repos. Check command -v searchsploit and searchsploit -h. Official https://www.exploit-db.com/searchsploit ; https://www.kali.org/tools/exploitdb/ ; https://gitlab.com/exploit-database/exploitdb. Avoid unnecessary installation: online lookup sufficient initially. Historical source query searchsploit openssh 7.2 returned nine results: username enumeration, DoS, authenticated xauth command injection, local privilege escalation involving forwarded Unix domain sockets and arbitrary library loading. Results include titles and local path/file types, not proof of applicability. Options -h help, -t title search, -e exact title, -j JSON, -w URLs, -u archive update; confirm installed help. Review source and vendor patch status; no exploit execution. No package installation performed.
