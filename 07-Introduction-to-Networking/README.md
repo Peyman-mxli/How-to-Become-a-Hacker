@@ -1,7 +1,7 @@
 # 07 — Introduction to Networking
 
 **Provider:** Hack The Box Academy
-**Status:** In progress — 18/21 supplied lessons documented; platform completion not separately confirmed.
+**Status:** In progress — 19/21 supplied lessons documented; platform completion not separately confirmed.
 **Sections:** 21
 **Started:** November 27, 2026
 
@@ -41,6 +41,8 @@
 17. [Vendor Specific Information](17-Vendor-Specific-Information.md) — Cisco IOS, VLANs, 802.1Q, VXLAN, CDP and STP; five guides, ten panels, three offline views.
 
 18. [Key Exchange Mechanisms](18-Key-Exchange-Mechanisms.md) — DH, RSA, ECDH/ECDSA, IKE and PSK; four guides, ten panels, four offline views.
+
+19. [Authentication Protocols](19-Authentication-Protocols.md) — all 19 entries, authentication, federation and enterprise identity; five guides, ten panels, four offline views.
 
 The numbered lesson includes expanded technical explanations, original Mermaid network diagrams, worked subnet calculations, command output interpretation, security policy matrices, project architecture and official references.
 
@@ -137,6 +139,12 @@ The numbered lesson includes expanded technical explanations, original Mermaid n
 - [ECDH and ECDSA](Tools/73-ECDH-ECDSA.md)
 - [IKE modes and PSK](Tools/74-IKE-Modes-PSK.md)
 
+- [Kerberos and SRP](Tools/75-Kerberos-SRP.md)
+- [TLS, SSH, HTTPS and PKI](Tools/76-TLS-SSH-HTTPS-PKI.md)
+- [OAuth, OIDC, SAML and SSO](Tools/77-OAuth-OIDC-SAML-SSO.md)
+- [MFA, FIDO and passkeys](Tools/78-MFA-FIDO-Passkeys.md)
+- [PAP, CHAP and enterprise EAP](Tools/79-PAP-CHAP-EAP.md)
+
 ## Current checkpoint
 Six prior modules completed, 94 platform sections confirmed, 91 prior full lesson notes plus one assessment record. Sections 1–2 of Module 07 are studied and documented, bringing full notes to 93. Learner advanced to Section 2; Section 1 platform completion not separately confirmed. Section 2 has nine additional guides (14 total for module), original diagrams, full explanations and technical corrections. No mandatory question, lab, installation or learner execution shown. +10 Section 2 reward displayed, not confirmed earned. Learner advanced to Section 3; Section 2 completion not separately confirmed.
 
@@ -170,7 +178,9 @@ Section 16 Virtual Private Networks fully documented: remote access and site-to-
 
 Section 17 Vendor Specific Information fully documented: Cisco IOS features and CLI/password protection, XQ departmental VLANs, membership and access/trunk ports, ISL and IEEE 802.1Q, Linux/Windows VLAN adapters, offline Wireshark/TShark, DTP and stacked-tag isolation risks and defenses, VXLAN, CDP and RSTP interpretation. Five new technical guides (70 total in Module 07), ten SVG panels and three offline views (166 panels across seventeen atlases, 39 interactive demonstrations/views across eleven HTML files). Six completed modules, 94 previously confirmed HTB sections, 108 lesson notes plus one assessment record. Learner advanced beyond Section 16 without separate completion evidence. No mandatory questions; +10 displayed, not confirmed earned. No installation, live capture, attack or configuration changes; browser functionality not independently tested. Learner advanced to Section 18; previous completion not separately confirmed.
 
-Section 18 Key Exchange Mechanisms fully documented: DH mathematics and authenticated agreement, RSA arithmetic and standardized schemes, ECDH/ECDHE and ECDSA, key derivation and forward secrecy, historical IKEv1 Main/Aggressive Mode, IKEv2 and PSK, TLS 1.3 and project applications. Four new technical guides (74 total in Module 07), ten SVG panels and four offline views (176 panels across eighteen atlases, 43 interactive demonstrations/views across twelve HTML files). Six completed modules, 94 previously confirmed HTB sections, 109 lesson notes plus one assessment record. Learner advanced beyond Section 17 without separate completion evidence. No mandatory questions; +10 displayed, not confirmed earned. No installation, live network operations or real key generation; browser functionality not independently tested. Await Mark Complete & Next and Section 19. Official source: https://academy.hackthebox.com/course/preview/introduction-to-networking. Follow [study workflow](../STUDY-WORKFLOW.md).
+Section 18 Key Exchange Mechanisms fully documented: DH mathematics and authenticated agreement, RSA arithmetic and standardized schemes, ECDH/ECDHE and ECDSA, key derivation and forward secrecy, historical IKEv1 Main/Aggressive Mode, IKEv2 and PSK, TLS 1.3 and project applications. Four new technical guides (74 total in Module 07), ten SVG panels and four offline views (176 panels across eighteen atlases, 43 interactive demonstrations/views across twelve HTML files). Six completed modules, 94 previously confirmed HTB sections, 109 lesson notes plus one assessment record. Learner advanced beyond Section 17 without separate completion evidence. No mandatory questions; +10 displayed, not confirmed earned. No installation, live network operations or real key generation; browser functionality not independently tested. Learner advanced to Section 19; previous completion not separately confirmed.
+
+Section 19 Authentication Protocols fully documented: all 19 supplied entries, AAA, Kerberos tickets, SRP, TLS versus SSH, PKI, OAuth/OIDC/SAML/SSO, MFA and FIDO passkeys, PAP/CHAP, LEAP/PEAP/EAP-TLS, diagnostics and project applications. Five new technical guides (79 total in Module 07), ten SVG panels and four offline views (186 panels across nineteen atlases, 47 interactive demonstrations/views across thirteen HTML files). Six completed modules, 94 previously confirmed HTB sections, 110 lesson notes plus one assessment record. Learner advanced beyond Section 18 without separate completion evidence. No mandatory questions; +10 displayed, not confirmed earned. No installation, live authentication, network operation or configuration change; browser functionality not independently tested. Await Mark Complete & Next and Section 20. Official source: https://academy.hackthebox.com/course/preview/introduction-to-networking. Follow [study workflow](../STUDY-WORKFLOW.md).
 
 ## Visual coverage audit — November 27, 2026
 
@@ -178,4 +188,4 @@ Sections 1–7 of this module were read back and reviewed for visual coverage. T
 
 ## Complete visual learning library
 
-[Open original visual library](Assets/README.md): eighteen standalone SVG atlases with 176 panels, plus twelve offline HTML companions containing 43 interactive demonstrations/views. Each numbered lesson embeds its atlas; the existing Mermaid diagrams, detailed explanations and separate technical guides are preserved. These are original recreations, not exact exports of chat UI or external photos.
+[Open original visual library](Assets/README.md): nineteen standalone SVG atlases with 186 panels, plus thirteen offline HTML companions containing 47 interactive demonstrations/views. Each numbered lesson embeds its atlas; the existing Mermaid diagrams, detailed explanations and separate technical guides are preserved. These are original recreations, not exact exports of chat UI or external photos.
