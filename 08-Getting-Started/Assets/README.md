@@ -23,6 +23,7 @@
 | [19 — Nibbles: Alternate User Method — Metasploit](../19-Nibbles-Alternate-User-Method-Metasploit.md) | [5 framed panels](19-Nibbles-Metasploit.svg) | [Terminology explorer](19-Nibbles-Metasploit-Interactive.html) (1 view) |
 | [20 — Common Pitfalls](../20-Common-Pitfalls.md) | [6 framed panels](20-Common-Pitfalls.svg) | [Troubleshooting companion](20-Common-Pitfalls-Interactive.html) (2 views) |
 | [21 — Getting Help](../21-Getting-Help.md) | [5 framed panels](21-Getting-Help.svg) | [Support companion](21-Getting-Help-Interactive.html) (2 views) |
+| [22 — Next Steps](../22-Next-Steps.md) | [5 framed panels](22-Next-Steps.svg) | [Milestone tracker](22-Next-Steps-Interactive.html) (1 view) |
 
 Panels: Information security domains; CIA triad; File integrity verification; How security risk develops; Five risk management steps; Risk matrix (illustrative); Accept risk; Avoid risk; Mitigate risk; Transfer risk; Red, blue and purple collaboration; Penetration testing lifecycle; Tester knowledge levels; UniTrack security architecture; NIST CSF 2.0 functions. Original recreations of every chat diagram concept, not pixel-identical exports. The four risk treatment illustrations are counted separately. Download HTML and open locally; no external libraries/network calls. Static formula, states and interpretation appear in the lesson. File read-back does not prove browser rendering or interactive testing.
 
@@ -65,3 +66,5 @@ Section 19: framework architecture, configuration categories, session comparison
 Section 20: VPN, connectivity, proxy, SSH keypair and troubleshooting. Module total 166 panels, 36 views.
 
 Section 21: support channels, question structure, evidence handling, helping peers and technical escalation. Module total 171 panels, 38 views.
+
+Section 22: progressive practice, learning cycle, free-first planning, giving back and portfolio evidence. Module total 176 panels, 39 views.
