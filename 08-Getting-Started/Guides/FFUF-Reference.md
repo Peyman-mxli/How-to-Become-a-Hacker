@@ -1,0 +1,5 @@
+# ffuf reference
+
+[Lesson](../08-Web-Enumeration.md)
+
+ffuf (Fuzz Faster U Fool) Go-based web fuzzer. FUZZ placeholder replaced with candidate from list, request issued, response status/size/content reviewed. Compare Gobuster dedicated directory/DNS/vhost modes versus flexible HTTP placeholder and filters. Source mentions future Attacking Web Applications with Ffuf module, not an actual ffuf command. Local illustrative template http://localhost:5000/FUZZ with about/help/contact candidates. -w wordlist and -u URL, -t concurrency; version-specific flags documented in official help. No live fuzzing, credential guessing or parameter exploitation. Check command -v ffuf; ffuf -h; if needed use official releases https://github.com/ffuf/ffuf/releases or trusted distro package. Official https://github.com/ffuf/ffuf. If all responses appear same, compare a known nonexistent local route and response characteristics rather than assuming results. Respect rate limits and scope. For own projects use synthetic paths and avoid production load. No install required now.
