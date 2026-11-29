@@ -2,7 +2,7 @@
 
 **Provider:** Hack The Box Academy
 
-**Status:** In progress — 6/23 lessons documented; platform completion pending.
+**Status:** In progress — 7/23 lessons documented; platform completion pending.
 
 **Official course:** https://academy.hackthebox.com/course/preview/getting-started
 
@@ -22,7 +22,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 6 checkpoint — November 29, 2026:** Basic Tools documented from learner-supplied material: SSH/OpenSSH authentication and host identity, authorized remote administration and forwarding concepts, Netcat banner interpretation, Ncat, PowerCat, Socat and TTY/PTY, Tmux sessions/windows/panes and logging, GNU Screen, Vim modes and commands, official references, project applications. Eight new standalone guides (35 in Module 08), 11 new framed SVG panels (78 in Module 08), three offline interactive views (18 in Module 08). Portfolio: 118 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced to Section 6 without separate Section 5 completion evidence. Section 6 +10 displayed; Optional Exercise 1 +20 initially skipped, then performed by learner at their request: assigned TCP service banner retrieved via existing Netcat in Ubuntu WSL2; answer identified from terminal evidence, submission and reward unconfirmed. No new package installed or project change performed. No actual target endpoint or private credentials published. Original visual recreations rather than exact UI exports; source screenshot descriptions only, official references substituted where exact links absent. Files read back from main; browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 7.
 
-Next: Section 7 (await learner-supplied title and material). Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 7 checkpoint — November 29, 2026:** Service Scanning theory documented from learner-supplied material: Nmap port states, service/version detection, scripts, historical timing/OS evidence, banner grabbing, FTP passive transfers, SMB/Samba share permissions, SNMP versions/OIDs and community-string security. Six standalone guides (41 in Module 08), eight original framed panels (86 in Module 08), one new offline interactive port-state view plus a static timing comparison (19 interactive views in Module 08). Portfolio: 119 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced from Section 6; previous optional banner retrieved, acceptance not separately supplied. Section 7 +10 and three required +20 questions displayed; source target not yet spawned and Pwnbox offline. All three answers await actual lab output. No target scanned, credentials tested, files downloaded or local installation by assistant. Public notes exclude credentials, flags and live endpoints. Original diagrams are conceptual recreations, not screenshot exports; browser rendering/functionality not independently tested. Await target spawn and learner results before advancing.
+
+Current: Section 7 — Service Scanning; three mandatory questions pending. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -34,6 +36,7 @@ Next: Section 7 (await learner-supplied title and material). Follow [the study w
 | 04 — Connecting Using VPN | Documented; learner advanced, completion not separately confirmed | [Complete lesson](04-Connecting-Using-VPN.md) |
 | 05 — Common Terms | Documented; learner advanced, completion not separately confirmed | [Complete lesson](05-Common-Terms.md) |
 | 06 — Basic Tools | Documented; HTB completion pending; optional banner retrieved; submission pending | [Complete lesson](06-Basic-Tools.md) |
+| 07 — Service Scanning | Theory documented; three mandatory questions pending | [Lesson](07-Service-Scanning.md) |
 
 ## Supplemental guides
 
@@ -78,6 +81,13 @@ Next: Section 7 (await learner-supplied title and material). Follow [the study w
 - [GNU Screen reference](Guides/GNU-Screen-Reference.md)
 - [Vim reference](Guides/Vim-Reference.md)
 
+- [Nmap service scanning](Guides/Nmap-Service-Scanning.md)
+- [Nmap Scripting Engine](Guides/Nmap-Scripting-Engine.md)
+- [FTP service enumeration](Guides/FTP-Service-Enumeration.md)
+- [SMB and Samba client](Guides/SMB-and-Samba-Client.md)
+- [SNMP and Net-SNMP](Guides/SNMP-and-Net-SNMP.md)
+- [Onesixtyone reference](Guides/Onesixtyone-Reference.md)
+
 ## Reusable templates
 
 - [Assessment workspace, activity log and evidence register](Templates/03-Assessment-Workspace.md)
@@ -98,3 +108,5 @@ Section 4: [15 framed panels](Assets/04-Connecting-Using-VPN.svg) and [four offl
 Section 5: [13 framed panels](Assets/05-Common-Terms.svg) and [four offline interactive views](Assets/05-Common-Terms-Interactive.html). Module total: 67 panels and 15 offline views.
 
 Section 6: [11 framed panels](Assets/06-Basic-Tools.svg) and [three offline interactive views](Assets/06-Basic-Tools-Interactive.html). Module total: 78 panels and 18 offline views.
+
+Section 7: [8 framed panels](Assets/07-Service-Scanning.svg), [offline port-state reference](Assets/07-Service-Scanning-Interactive.html). Module total: 86 panels and 19 interactive views.
