@@ -44,7 +44,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 17 checkpoint — November 29, 2026:** Nibbles Initial Foothold documented: administrative functionality, secure uploads, validation failures, execution identity, terminal concepts and historical evidence. Two new guides (79 in Module 08), five framed panels (150 total), one offline evidence view (32 total). Portfolio: 129 full lesson notes plus one assessment record. Required answer candidate from published walkthrough included in Questions and Answers. Actual lab retrieval and submission acceptance unverified. Next Section 18.
 
-Current: Section 17 — Nibbles: Initial Foothold documented; next Section 18 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 18 checkpoint — November 29, 2026:** Nibbles Privilege Escalation documented: archive inspection, monitoring script, LinEnum, delegated sudo policy, protected ownership and root identity evidence. Two new guides (81 in Module 08), five framed panels (155 total), one offline policy view (33 total). Portfolio: 130 full lesson notes plus one assessment record. Required answer corroborated by two published sources and included in Questions and Answers; live retrieval and submission acceptance unverified. Next Section 19.
+
+Current: Section 18 — Nibbles: Privilege Escalation documented; next Section 19 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -67,6 +69,7 @@ Current: Section 17 — Nibbles: Initial Foothold documented; next Section 18 af
 | 15 — Nibbles: Enumeration | Study documented; published answer corroborated | [Lesson](15-Nibbles-Enumeration.md) |
 | 16 — Nibbles: Web Footprinting | Study documented; answer DONE | [Lesson](16-Nibbles-Web-Footprinting.md) |
 | 17 — Nibbles: Initial Foothold | Study documented; published answer candidate | [Lesson](17-Nibbles-Initial-Foothold.md) |
+| 18 — Nibbles: Privilege Escalation | Study documented; published answer corroborated | [Lesson](18-Nibbles-Privilege-Escalation.md) |
 
 ## Supplemental guides
 
@@ -193,3 +196,7 @@ Section 16: [6 framed panels](Assets/16-Nibbles-Web-Footprinting.svg), [offline 
 Section 17 guides: [Secure image upload](Guides/Secure-Image-Upload-and-Storage.md), [Execution identity and terminal concepts](Guides/Execution-Identity-and-Terminal-Concepts.md).
 
 Section 17: [5 framed panels](Assets/17-Nibbles-Initial-Foothold.svg), [offline evidence explorer](Assets/17-Nibbles-Initial-Foothold-Interactive.html). Module total 150 panels, 32 views.
+
+Section 18 guides: [Privileged script ownership and sudo](Guides/Privileged-Script-Ownership-and-Sudo.md), [Linux enumeration and archive evidence](Guides/Linux-Enumeration-and-Archive-Evidence.md).
+
+Section 18: [5 framed panels](Assets/18-Nibbles-Privilege-Escalation.svg), [offline policy explorer](Assets/18-Nibbles-Privilege-Escalation-Interactive.html). Module total 155 panels, 33 views.
