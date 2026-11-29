@@ -1,0 +1,3 @@
+# SCP secure file copy
+
+SCP uses SSH authentication and encrypted transport. Modern OpenSSH scp defaults to SFTP; older implementations may use legacy SCP. Example with a harmless file on an owned authorized host: scp lesson.txt alice@owned-server:/home/alice/lesson.txt. The first argument is the source and the second destination; colon separates host from remote path. scp -P selects port (uppercase), unlike ssh -p; -i selects authorized identity file. Verify host keys rather than blindly accepting changed keys; avoid storing passwords or private keys in Git. Destination permissions, available storage, reachable service and authenticated access are prerequisites. No remote host contacted. Reference: https://man.openbsd.org/scp ; https://man.openbsd.org/ssh
