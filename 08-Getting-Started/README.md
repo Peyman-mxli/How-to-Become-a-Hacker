@@ -2,7 +2,7 @@
 
 **Provider:** Hack The Box Academy
 
-**Status:** In progress — 8/23 lessons documented; platform completion pending.
+**Status:** In progress — 9/23 lessons documented; platform completion pending.
 
 **Official course:** https://academy.hackthebox.com/course/preview/getting-started
 
@@ -26,7 +26,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 8 checkpoint — November 29, 2026:** Web Enumeration theory documented from learner-supplied material: Gobuster, ffuf, SecLists, directory/file and DNS/vhost discovery, status responses, WordPress setup risks, cURL headers, EyeWitness, WhatWeb, TLS certificates, robots.txt and source inspection; defensive project applications. Nine new standalone guides (50 in Module 08), eleven new framed SVG panels (97 in Module 08), one offline interactive HTTP status view (20 in Module 08). Portfolio: 120 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced from Section 7 with all three answers verified, acceptance not separately supplied. Section 8 +10 and one required +20 question displayed; target supplied, flag retrieved and verified from learner screenshot; acceptance and XP unconfirmed. Start with existing curl in WSL2, inspect actual response, no unnecessary installation. No assistant-run network request, login, scan or project change. Public notes omit temporary endpoint, credentials and flag. Original conceptual recreations, not source screenshot exports; browser rendering/functionality not independently tested. Learner evidence received; await platform acceptance and next section.
 
-Current: Section 8 — Web Enumeration; required flag verified; platform acceptance pending. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 9 checkpoint — November 29, 2026:** Public Exploits theory documented: public vulnerability research and source trust, SearchSploit, Metasploit module architecture and commands/options terminology, historical MS17-010 and Meterpreter outcomes, evidence classification and defensive dependency review. Six new technical guides (56 in Module 08), eight new framed panels (105 in Module 08), one offline interactive reference (21 in Module 08). Portfolio: 121 full lesson notes plus one assessment record; seven prior modules and 115 platform sections confirmed. Learner advanced from Section 8 with screenshot-verified flag; submission acceptance not separately shown. Section 9 one required +20 question, assigned endpoint supplied, service identity and flag pending. Start with ordinary HTTP identification on assigned lab only; no assistant-run scan, exploit, installation or project change. Exact temporary endpoint, credentials and flag excluded from public notes. Historical exploit outcome described conceptually, not reproduced as operational recipe. Original visual concepts, not source screenshots; browser rendering/functionality not independently tested.
+
+Current: Section 9 — Public Exploits; required flag pending. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -39,7 +41,8 @@ Current: Section 8 — Web Enumeration; required flag verified; platform accepta
 | 05 — Common Terms | Documented; learner advanced, completion not separately confirmed | [Complete lesson](05-Common-Terms.md) |
 | 06 — Basic Tools | Documented; HTB completion pending; optional banner retrieved; submission pending | [Complete lesson](06-Basic-Tools.md) |
 | 07 — Service Scanning | Documented; three answers verified; learner advanced, acceptance not separately confirmed | [Lesson](07-Service-Scanning.md) |
-| 08 — Web Enumeration | Theory documented; required flag verified; platform acceptance pending | [Lesson](08-Web-Enumeration.md) |
+| 08 — Web Enumeration | Documented; flag verified; learner advanced | [Lesson](08-Web-Enumeration.md) |
+| 09 — Public Exploits | Theory documented; required flag pending | [Lesson](09-Public-Exploits.md) |
 
 ## Supplemental guides
 
@@ -101,6 +104,13 @@ Current: Section 8 — Web Enumeration; required flag verified; platform accepta
 - [TLS certificate inspection](Guides/TLS-Certificate-Inspection.md)
 - [Robots.txt and client-side source](Guides/Robots-and-Client-Side-Source.md)
 
+- [Public exploit research](Guides/Public-Exploit-Research.md)
+- [SearchSploit](Guides/SearchSploit-Reference.md)
+- [Metasploit Framework](Guides/Metasploit-Framework-Reference.md)
+- [MS17-010 and EternalBlue](Guides/MS17-010-and-EternalBlue.md)
+- [Meterpreter and session contexts](Guides/Meterpreter-and-Session-Contexts.md)
+- [Vulnerability evidence and dependency audit](Guides/Vulnerability-Evidence-and-Dependency-Audit.md)
+
 ## Reusable templates
 
 - [Assessment workspace, activity log and evidence register](Templates/03-Assessment-Workspace.md)
@@ -125,3 +135,5 @@ Section 6: [11 framed panels](Assets/06-Basic-Tools.svg) and [three offline inte
 Section 7: [8 framed panels](Assets/07-Service-Scanning.svg), [offline port-state reference](Assets/07-Service-Scanning-Interactive.html). Module total: 86 panels and 19 interactive views.
 
 Section 8: [11 framed panels](Assets/08-Web-Enumeration.svg), [offline HTTP status explorer](Assets/08-Web-Enumeration-Interactive.html). Module total: 97 panels and 20 interactive views.
+
+Section 9: [8 framed panels](Assets/09-Public-Exploits.svg), [offline evidence explorer](Assets/09-Public-Exploits-Interactive.html). Module total 105 panels, 21 views.
