@@ -1,0 +1,5 @@
+# MS17-010 and EternalBlue
+
+[Lesson](../09-Public-Exploits.md)
+
+Historical case from course: Microsoft bulletin MS17-010 March 14 2017 covers multiple SMBv1 vulnerabilities including remote code execution; EternalBlue associated with CVE-2017-0144. TCP 445 conventional SMB. Source shows Windows 7 Professional SP1 x64 likely vulnerable in a historical module check, then controlled lab obtained a SYSTEM session. This is source evidence, not current target identification, no operational exploit sequence reproduced. Distinguish bulletin, CVE and exploit; not every SMB service is Windows SMBv1 or vulnerable. Remediation patch, disable obsolete SMBv1, restrict SMB exposure, segment network and confirm patches. Official https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010 ; https://support.microsoft.com/en-us/windows/security/how-to-verify-that-ms17-010-is-installed ; https://nvd.nist.gov/vuln/detail/CVE-2017-0144. Historical example is not evidence for current assigned web endpoint.
