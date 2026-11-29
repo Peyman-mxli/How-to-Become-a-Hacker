@@ -1,7 +1,7 @@
 # 07 — Introduction to Networking
 
 **Provider:** Hack The Box Academy
-**Status:** In progress — 20/21 supplied lessons documented; platform completion not separately confirmed.
+**Status:** Documentation complete — 21/21 supplied lessons documented; platform completion not separately confirmed.
 **Sections:** 21
 **Started:** November 27, 2026
 
@@ -45,6 +45,8 @@
 19. [Authentication Protocols](19-Authentication-Protocols.md) — all 19 entries, authentication, federation and enterprise identity; five guides, ten panels, four offline views.
 
 20. [TCP/UDP Connections](20-TCP-UDP-Connections.md) — packet structure, fragmentation, traceroute, TCP/UDP and spoofing defenses; four guides, ten panels, four offline views.
+
+21. [Cryptography](21-Cryptography.md) — symmetric/public-key encryption, DES/3DES/AES, all six cipher modes; four guides, ten panels, three offline views.
 
 The numbered lesson includes expanded technical explanations, original Mermaid network diagrams, worked subnet calculations, command output interpretation, security policy matrices, project architecture and official references.
 
@@ -152,6 +154,11 @@ The numbered lesson includes expanded technical explanations, original Mermaid n
 - [TCP and UDP headers and state](Tools/82-TCP-UDP-Headers-State.md)
 - [Spoofing prevention and packet diagnostics](Tools/83-Spoofing-Defense-Diagnostics.md)
 
+- [Symmetric and public-key cryptography](Tools/84-Symmetric-Public-Key-Cryptography.md)
+- [DES, 3DES and AES](Tools/85-DES-3DES-AES.md)
+- [Block cipher modes](Tools/86-Block-Cipher-Modes.md)
+- [AEAD and key management](Tools/87-AEAD-Key-Management.md)
+
 ## Current checkpoint
 Six prior modules completed, 94 platform sections confirmed, 91 prior full lesson notes plus one assessment record. Sections 1–2 of Module 07 are studied and documented, bringing full notes to 93. Learner advanced to Section 2; Section 1 platform completion not separately confirmed. Section 2 has nine additional guides (14 total for module), original diagrams, full explanations and technical corrections. No mandatory question, lab, installation or learner execution shown. +10 Section 2 reward displayed, not confirmed earned. Learner advanced to Section 3; Section 2 completion not separately confirmed.
 
@@ -189,7 +196,9 @@ Section 18 Key Exchange Mechanisms fully documented: DH mathematics and authenti
 
 Section 19 Authentication Protocols fully documented: all 19 supplied entries, AAA, Kerberos tickets, SRP, TLS versus SSH, PKI, OAuth/OIDC/SAML/SSO, MFA and FIDO passkeys, PAP/CHAP, LEAP/PEAP/EAP-TLS, diagnostics and project applications. Five new technical guides (79 total in Module 07), ten SVG panels and four offline views (186 panels across nineteen atlases, 47 interactive demonstrations/views across thirteen HTML files). Six completed modules, 94 previously confirmed HTB sections, 110 lesson notes plus one assessment record. Learner advanced beyond Section 18 without separate completion evidence. No mandatory questions; +10 displayed, not confirmed earned. No installation, live authentication, network operation or configuration change; browser functionality not independently tested. Learner advanced to Section 20; previous completion not separately confirmed.
 
-Section 20 TCP/UDP Connections fully documented: TCP/UDP properties, IPv4 header and payload, fragmentation and MTU, IP ID interpretation and source example, Record Route, UDP/TCP/ICMP traceroute, TCP fields and sequence/ACK arithmetic, UDP header, blind spoofing defensive context, diagnostics and project applications. Four new technical guides (83 total in Module 07), ten SVG panels and four offline views (196 panels across twenty atlases, 51 interactive demonstrations/views across fourteen HTML files). Six completed modules, 94 previously confirmed HTB sections, 111 lesson notes plus one assessment record. Learner advanced beyond Section 19 without separate completion evidence. No mandatory questions; +10 displayed, not confirmed earned. No installation, live capture, spoofing or network changes; browser functionality not independently tested. Await Mark Complete & Next and Section 21. Official source: https://academy.hackthebox.com/course/preview/introduction-to-networking. Follow [study workflow](../STUDY-WORKFLOW.md).
+Section 20 TCP/UDP Connections fully documented: TCP/UDP properties, IPv4 header and payload, fragmentation and MTU, IP ID interpretation and source example, Record Route, UDP/TCP/ICMP traceroute, TCP fields and sequence/ACK arithmetic, UDP header, blind spoofing defensive context, diagnostics and project applications. Four new technical guides (83 total in Module 07), ten SVG panels and four offline views (196 panels across twenty atlases, 51 interactive demonstrations/views across fourteen HTML files). Six completed modules, 94 previously confirmed HTB sections, 111 lesson notes plus one assessment record. Learner advanced beyond Section 19 without separate completion evidence. No mandatory questions; +10 displayed, not confirmed earned. No installation, live capture, spoofing or network changes; browser functionality not independently tested. Learner advanced to Section 21; previous completion not separately confirmed.
+
+Section 21 Cryptography fully documented: symmetric/public-key and hybrid encryption, DES Feistel and 3DES EDE, AES rounds and key sizes, all six cipher modes ECB/CBC/CFB/OFB/CTR/GCM, nonce and authentication requirements, Python and local Web Crypto examples, legacy retirement and project security. Four new technical guides (87 total in Module 07), ten SVG panels and three offline views (206 panels across twenty-one atlases, 54 interactive demonstrations/views across fifteen HTML files). All 21 supplied networking sections documented; 112 full lesson notes plus one assessment record repository-wide. Six prior modules and 94 platform sections previously confirmed; 115 platform sections and seven completed modules would follow confirmation of all 21 networking sections. Final +10 displayed, not confirmed earned. Section 10 answers addressed in chat, acceptance not separately confirmed. No mandatory question in final lesson. No installation, live network operation or changes to applications. Browser functionality not independently tested. Await final Mark Complete and HTB completion evidence; then select next module (Getting Started is a candidate) and use fresh-chat handoff. Official source: https://academy.hackthebox.com/course/preview/introduction-to-networking. Follow [study workflow](../STUDY-WORKFLOW.md).
 
 ## Visual coverage audit — November 27, 2026
 
@@ -197,4 +206,4 @@ Sections 1–7 of this module were read back and reviewed for visual coverage. T
 
 ## Complete visual learning library
 
-[Open original visual library](Assets/README.md): twenty standalone SVG atlases with 196 panels, plus fourteen offline HTML companions containing 51 interactive demonstrations/views. Each numbered lesson embeds its atlas; the existing Mermaid diagrams, detailed explanations and separate technical guides are preserved. These are original recreations, not exact exports of chat UI or external photos.
+[Open original visual library](Assets/README.md): twenty-one standalone SVG atlases with 206 panels, plus fifteen offline HTML companions containing 54 interactive demonstrations/views. Each numbered lesson embeds its atlas; the existing Mermaid diagrams, detailed explanations and separate technical guides are preserved. These are original recreations, not exact exports of chat UI or external photos.
