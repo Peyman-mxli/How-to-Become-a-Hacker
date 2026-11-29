@@ -28,6 +28,8 @@ Original English educational assets supplement the complete numbered lessons. Th
 
 [Authentication companion (Section 19, 4 interactive views)](19-Authentication-Protocols-Interactive.html)
 
+[TCP/UDP companion (Section 20, 4 interactive views)](20-TCP-UDP-Connections-Interactive.html)
+
 | Lesson | Original visual atlas | Panels |
 |---|---|---:|
 | [01 Networking Overview](../01-Networking-Overview.md) | [SVG atlas](01-Networking-Overview-Visual-Atlas.svg) | 10 |
@@ -49,7 +51,8 @@ Original English educational assets supplement the complete numbered lessons. Th
 | [17 Vendor Specific Information](../17-Vendor-Specific-Information.md) | [SVG atlas](17-Vendor-Specific-Information-Visual-Atlas.svg) | 10 |
 | [18 Key Exchange Mechanisms](../18-Key-Exchange-Mechanisms.md) | [SVG atlas](18-Key-Exchange-Mechanisms-Visual-Atlas.svg) | 10 |
 | [19 Authentication Protocols](../19-Authentication-Protocols.md) | [SVG atlas](19-Authentication-Protocols-Visual-Atlas.svg) | 10 |
-| Total | 19 original atlases | 186 |
+| [20 TCP/UDP Connections](../20-TCP-UDP-Connections.md) | [SVG atlas](20-TCP-UDP-Connections-Visual-Atlas.svg) | 10 |
+| Total | 20 original atlases | 196 |
 
 [Standalone UniTrack TCP/IP architecture](07-UniTrack-Communication-Architecture.svg)
 
