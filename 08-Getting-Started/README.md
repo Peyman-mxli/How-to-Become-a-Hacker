@@ -28,7 +28,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 9 checkpoint — November 29, 2026:** Public Exploits theory documented: public vulnerability research and source trust, SearchSploit, Metasploit module architecture and commands/options terminology, historical MS17-010 and Meterpreter outcomes, evidence classification and defensive dependency review. Six new technical guides (56 in Module 08), eight new framed panels (105 in Module 08), one offline interactive reference (21 in Module 08). Portfolio: 121 full lesson notes plus one assessment record; seven prior modules and 115 platform sections confirmed. Learner advanced from Section 8 with screenshot-verified flag; submission acceptance not separately shown. Section 9 one required +20 question. Learner HTTP output identifies Apache 2.4.41 (Ubuntu), WordPress 5.6.1 and an article naming Simple Backup 2.7.10. Hint directs plugin research. Candidate answer reported in chat, not independently verified; learner requested study closure and advancement. Study complete; platform acceptance, flag retrieval and reward unverified. No assistant-run scan, exploit, installation or project change. Exact temporary endpoint, credentials and flag excluded from public notes. Historical exploit outcome described conceptually, not reproduced as operational recipe. Original visual concepts, not source screenshots; browser rendering/functionality not independently tested.
 
-Current: Section 9 study complete; next Section 10, pending learner-supplied lesson. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 10 checkpoint — November 29, 2026:** Types of Shells documented: reverse, bind and web shell architecture, SSH/WinRM, Netcat flags, VPN interfaces, TTY/PTY, terminal settings, webroots, defensive application controls and local read-only examples. Three new guides (59 in Module 08), five original framed panels (110 in Module 08), one offline comparison (22 views in Module 08). Portfolio: 122 full lesson notes plus one assessment record; seven prior modules and 115 platform sections confirmed. Learner advanced from Section 9; prior candidate flag and acceptance unverified. No mandatory question or lab in Section 10 supplied material; platform completion not independently confirmed. Operational remote shell payloads and deployment sequences covered conceptually, not reproduced. No installation, active network test or project changes. Browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 11.
+
+Current: Section 10 — Types of Shells documented; next Section 11 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -43,6 +45,7 @@ Current: Section 9 study complete; next Section 10, pending learner-supplied les
 | 07 — Service Scanning | Documented; three answers verified; learner advanced, acceptance not separately confirmed | [Lesson](07-Service-Scanning.md) |
 | 08 — Web Enumeration | Documented; flag verified; learner advanced | [Lesson](08-Web-Enumeration.md) |
 | 09 — Public Exploits | Study complete; platform acceptance unverified | [Lesson](09-Public-Exploits.md) |
+| 10 — Types of Shells | Study documented; no mandatory question | [Lesson](10-Types-of-Shells.md) |
 
 ## Supplemental guides
 
@@ -137,3 +140,7 @@ Section 7: [8 framed panels](Assets/07-Service-Scanning.svg), [offline port-stat
 Section 8: [11 framed panels](Assets/08-Web-Enumeration.svg), [offline HTTP status explorer](Assets/08-Web-Enumeration-Interactive.html). Module total: 97 panels and 20 interactive views.
 
 Section 9: [8 framed panels](Assets/09-Public-Exploits.svg), [offline evidence explorer](Assets/09-Public-Exploits-Interactive.html). Module total 105 panels, 21 views.
+
+Section 10 guides: [Shell architecture and network direction](Guides/Shell-Architecture-and-Network-Direction.md), [TTY and PTY](Guides/TTY-and-PTY-Reference.md), [Web shell defense](Guides/Web-Shell-Defense.md).
+
+Section 10: [5 framed panels](Assets/10-Types-of-Shells.svg), [offline shell comparison](Assets/10-Types-of-Shells-Interactive.html). Module total 110 panels, 22 views.
