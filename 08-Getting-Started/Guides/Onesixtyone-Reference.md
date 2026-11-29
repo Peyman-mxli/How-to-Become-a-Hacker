@@ -1,0 +1,5 @@
+# Onesixtyone reference
+
+[Lesson](../07-Service-Scanning.md)
+
+Source introduces onesixtyone as a community-string dictionary testing utility and mentions dict.txt. It tests legacy SNMP access configurations; successful responses can reveal system identification. The historical sample reports Linux kernel 5.4.0-66-generic x86_64 and hostname, different historical host from prior example. Response is evidence of accepted community at that time, not proof of current configuration or permission. Do not guess credentials or scan beyond explicit authorization. This activity is not required for any of the three mandatory questions; no execution, dictionary download or install. Defensive use: audit known configurations through approved administration procedures, disable legacy community exposure, restrict management networks and use SNMPv3 authPriv where supported. Project source https://github.com/trailofbits/onesixtyone ; Net-SNMP https://www.net-snmp.org/. If a future approved exercise requires tooling review documentation and scope first. No live target data published.
