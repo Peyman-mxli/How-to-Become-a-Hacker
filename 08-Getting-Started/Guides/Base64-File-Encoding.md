@@ -1,0 +1,3 @@
+# Base64 file encoding
+
+Base64 represents arbitrary bytes as ASCII text using 64 symbols plus optional padding. Groups of 3 input bytes become 4 output characters; length = 4 × ceil(n/3), excluding newlines. Hello (five bytes, no newline) becomes SGVsbG8= (eight characters). GNU base64 -w 0 disables wrapping; -d decodes. Local example: base64 -w 0 lesson.txt > lesson.b64 then base64 -d lesson.b64 > decoded.txt. Redirection > overwrites files. A truncated example containing SNIP cannot be decoded into the original binary. Encoding is not encryption or authentication and should not bypass data-handling policies. Use only approved channels. References: https://www.rfc-editor.org/rfc/rfc4648 ; https://www.gnu.org/software/coreutils/manual/html_node/base64-invocation.html
