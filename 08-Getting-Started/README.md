@@ -2,7 +2,7 @@
 
 **Provider:** Hack The Box Academy
 
-**Status:** In progress — 4/23 lessons documented; platform completion pending.
+**Status:** In progress — 5/23 lessons documented; platform completion pending.
 
 **Official course:** https://academy.hackthebox.com/course/preview/getting-started
 
@@ -18,7 +18,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 4 checkpoint — November 29, 2026:** Connecting Using VPN fully documented: corporate and lab architecture, encapsulation, split/full tunnels, client and browser TLS VPN, privacy/trust, OpenVPN profile and historical 2020 log fields, TUN/TAP and interface flags, /23 arithmetic, complete historical routing table and longest-prefix selection, Windows/WSL2 diagnostics, untrusted lab hardening and troubleshooting. Five new guides (22 in Module 08), 15 new framed SVG panels (54 in Module 08), four offline views including an additional manual verification checklist (11 in Module 08). Portfolio: 116 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced to Section 4 without separate Section 3 completion evidence. Section 4 +10 displayed, no mandatory questions or installation; no VPN connection, commands, target tests or configuration changes executed. Historical addresses are instructional, no private profile or credentials stored. External graphic linked, original visuals recreated. Files read back from main; browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 5.
 
-Next: Section 5 — Common Terms. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 5 checkpoint — November 29, 2026:** Common Terms fully documented from learner-supplied material: shell/terminal/kernel and all named shells, reverse/bind/web shell conceptual architecture and defensive context, port numbering and all supplied services, TCP/UDP and handshake, local read-only socket diagnostics, web servers and safe optional loopback HTTP example, web attack surface, all OWASP 2021 categories and official 2025 update including SSRF consolidation, supply chain and exceptional conditions, defensive applications to UniTrack and ProTrack-MX. Five new guides (27 in Module 08), 13 new framed SVG panels (67 in Module 08), four offline interactive views (15 in Module 08). Portfolio: 117 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced to Section 5 without separate Section 4 completion evidence. Section 5 +10 displayed; no mandatory questions or installations, no local demo, target tests or project changes performed. Original visual recreations and third-party image references, not pixel-identical exports. Files read back from main; browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 6.
+
+Next: Section 6 — Basic Tools. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -27,7 +29,8 @@ Next: Section 5 — Common Terms. Follow [the study workflow](../STUDY-WORKFLOW.
 | 01 — Infosec Overview | Documented; learner advanced, completion not separately confirmed | [Complete lesson](01-Infosec-Overview.md) |
 | 02 — Getting Started with a Pentest Distro | Documented; learner advanced, completion not separately confirmed | [Complete lesson](02-Getting-Started-with-a-Pentest-Distro.md) |
 | 03 — Staying Organized | Documented; learner advanced, completion not separately confirmed | [Complete lesson](03-Staying-Organized.md) |
-| 04 — Connecting Using VPN | Documented; HTB completion pending | [Complete lesson](04-Connecting-Using-VPN.md) |
+| 04 — Connecting Using VPN | Documented; learner advanced, completion not separately confirmed | [Complete lesson](04-Connecting-Using-VPN.md) |
+| 05 — Common Terms | Documented; HTB completion pending | [Complete lesson](05-Common-Terms.md) |
 
 ## Supplemental guides
 
@@ -57,6 +60,12 @@ Next: Section 5 — Common Terms. Follow [the study workflow](../STUDY-WORKFLOW.
 - [Windows and WSL2 VPN diagnostics](Guides/Windows-WSL2-VPN-Diagnostics.md)
 - [HTB VPN security and troubleshooting](Guides/HTB-VPN-Security-and-Troubleshooting.md)
 
+- [Shells and command interfaces](Guides/Shells-and-Command-Interfaces.md)
+- [Ports and network services](Guides/Ports-and-Network-Services.md)
+- [TCP and UDP transport fundamentals](Guides/TCP-UDP-Transport-Fundamentals.md)
+- [Web servers and HTTP](Guides/Web-Servers-and-HTTP.md)
+- [OWASP Top 10:2021 and 2025](Guides/OWASP-Top-10-2021-and-2025.md)
+
 ## Reusable templates
 
 - [Assessment workspace, activity log and evidence register](Templates/03-Assessment-Workspace.md)
@@ -73,3 +82,5 @@ Section 2: [15 framed panels](Assets/02-Pentest-Distro.svg) and [three offline d
 Section 3: [9 framed panels](Assets/03-Staying-Organized.svg) and [two offline references](Assets/03-Staying-Organized-Interactive.html). Module total: 39 panels and seven offline views.
 
 Section 4: [15 framed panels](Assets/04-Connecting-Using-VPN.svg) and [four offline views](Assets/04-VPN-Interactive.html). Module total: 54 panels and 11 offline views.
+
+Section 5: [13 framed panels](Assets/05-Common-Terms.svg) and [four offline interactive views](Assets/05-Common-Terms-Interactive.html). Module total: 67 panels and 15 offline views.
