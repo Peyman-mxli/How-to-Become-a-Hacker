@@ -1,0 +1,3 @@
+# Free-first cybersecurity roadmap
+
+The source recommends retired Easy practice, then Medium, then an independently solved Active Easy machine after approximately 5–10 retired Easy/Medium machines. These are aspirational milestones. Use accessible Academy modules, authorized labs and existing local tools before purchasing anything. Maintain a prioritized module To-Do list based on skill gaps: study the concept, practice within scope, document evidence, reflect and repeat. Track actual verified accomplishments separately from study notes and published answer candidates. No purchase, installation or extra homework required in Section 22. Current HTB access rules not verified.
