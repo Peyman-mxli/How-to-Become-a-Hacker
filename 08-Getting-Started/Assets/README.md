@@ -8,6 +8,7 @@
 | [04 — Connecting Using VPN](../04-Connecting-Using-VPN.md) | [15 framed panels](04-Connecting-Using-VPN.svg) | [Tunnel comparison, route explorer, troubleshooting and verification checklist](04-VPN-Interactive.html) (4 views) |
 | [05 — Common Terms](../05-Common-Terms.md) | [13 framed panels](05-Common-Terms.svg) | [Shell, transport, port and OWASP explorers](05-Common-Terms-Interactive.html) (4 views) |
 | [06 — Basic Tools](../06-Basic-Tools.md) | [11 framed panels](06-Basic-Tools.svg) | [Banner, Tmux and Vim simulators](06-Basic-Tools-Interactive.html) (3 views) |
+| [07 — Service Scanning](../07-Service-Scanning.md) | [8 framed panels](07-Service-Scanning.svg) | [Port states and historical scan timing](07-Service-Scanning-Interactive.html) (1 interactive view and static comparison) |
 
 Panels: Information security domains; CIA triad; File integrity verification; How security risk develops; Five risk management steps; Risk matrix (illustrative); Accept risk; Avoid risk; Mitigate risk; Transfer risk; Red, blue and purple collaboration; Penetration testing lifecycle; Tester knowledge levels; UniTrack security architecture; NIST CSF 2.0 functions. Original recreations of every chat diagram concept, not pixel-identical exports. The four risk treatment illustrations are counted separately. Download HTML and open locally; no external libraries/network calls. Static formula, states and interpretation appear in the lesson. File read-back does not prove browser rendering or interactive testing.
 
@@ -20,3 +21,5 @@ Section 4: corporate VPN architecture, encapsulation, split/full tunnel, client/
 Section 5: command execution architecture, three shell connection types, one server/multiple ports, source/destination endpoints, TCP handshake, TCP/UDP delivery, web architecture, attack surface, broken access control, injection/code-data separation, SSRF trust boundary, OWASP category migration, fail-open versus fail-closed. Module total: 67 framed panels and 15 offline views in five HTML files. Browser functionality not independently tested.
 
 Section 6: essential toolkit, SSH client/server, public-key authentication, authorized jump host, Netcat communication, banner breakdown, Socat relay, Tmux hierarchy, Tmux layouts, Vim modes, Vim buffer/save concept. Module total: 78 framed panels and 18 offline views in six HTML files. Browser functionality not independently tested.
+
+Section 7: discovery, TCP states, fingerprinting, historical scan timing, FTP channels, SMB architecture, share permissions, SNMP. Module total: 86 framed panels, 19 offline interactive views in seven HTML files. Browser functionality not independently tested.
