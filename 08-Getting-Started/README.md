@@ -2,7 +2,7 @@
 
 **Provider:** Hack The Box Academy
 
-**Status:** In progress — 7/23 lessons documented; platform completion pending.
+**Status:** In progress — 8/23 lessons documented; platform completion pending.
 
 **Official course:** https://academy.hackthebox.com/course/preview/getting-started
 
@@ -24,7 +24,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 7 checkpoint — November 29, 2026:** Service Scanning theory documented from learner-supplied material: Nmap port states, service/version detection, scripts, historical timing/OS evidence, banner grabbing, FTP passive transfers, SMB/Samba share permissions, SNMP versions/OIDs and community-string security. Six standalone guides (41 in Module 08), eight original framed panels (86 in Module 08), one new offline interactive port-state view plus a static timing comparison (19 interactive views in Module 08). Portfolio: 119 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced from Section 6; previous optional banner retrieved, acceptance not separately supplied. Section 7 +10 and three required +20 questions displayed. Learner subsequently spawned target, established Academy VPN after diagnosing missing tunnel, completed targeted and full TCP service scans, authenticated to the requested SMB share and retrieved/read the requested flag. All three answers verified from terminal output; acceptance and XP unconfirmed. No assistant-run network activity. Public notes exclude credentials, flags and live endpoints. Original diagrams are conceptual recreations, not screenshot exports; browser rendering/functionality not independently tested. Await platform acceptance and next lesson.
 
-Current: Section 7 — Service Scanning; all three answers verified, platform acceptance pending. Next: Section 8. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 8 checkpoint — November 29, 2026:** Web Enumeration theory documented from learner-supplied material: Gobuster, ffuf, SecLists, directory/file and DNS/vhost discovery, status responses, WordPress setup risks, cURL headers, EyeWitness, WhatWeb, TLS certificates, robots.txt and source inspection; defensive project applications. Nine new standalone guides (50 in Module 08), eleven new framed SVG panels (97 in Module 08), one offline interactive HTTP status view (20 in Module 08). Portfolio: 120 full lesson notes plus one assessment record; seven prior modules and 115 HTB sections confirmed. Learner advanced from Section 7 with all three answers verified, acceptance not separately supplied. Section 8 +10 and one required +20 question displayed; target supplied, flag pending. Start with existing curl in WSL2, inspect actual response, no unnecessary installation. No assistant-run network request, login, scan or project change. Public notes omit temporary endpoint, credentials and flag. Original conceptual recreations, not source screenshot exports; browser rendering/functionality not independently tested. Await learner output.
+
+Current: Section 8 — Web Enumeration; required flag pending. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -36,7 +38,8 @@ Current: Section 7 — Service Scanning; all three answers verified, platform ac
 | 04 — Connecting Using VPN | Documented; learner advanced, completion not separately confirmed | [Complete lesson](04-Connecting-Using-VPN.md) |
 | 05 — Common Terms | Documented; learner advanced, completion not separately confirmed | [Complete lesson](05-Common-Terms.md) |
 | 06 — Basic Tools | Documented; HTB completion pending; optional banner retrieved; submission pending | [Complete lesson](06-Basic-Tools.md) |
-| 07 — Service Scanning | Documented; three answers verified; platform acceptance pending | [Lesson](07-Service-Scanning.md) |
+| 07 — Service Scanning | Documented; three answers verified; learner advanced, acceptance not separately confirmed | [Lesson](07-Service-Scanning.md) |
+| 08 — Web Enumeration | Theory documented; required flag pending | [Lesson](08-Web-Enumeration.md) |
 
 ## Supplemental guides
 
@@ -88,6 +91,16 @@ Current: Section 7 — Service Scanning; all three answers verified, platform ac
 - [SNMP and Net-SNMP](Guides/SNMP-and-Net-SNMP.md)
 - [Onesixtyone reference](Guides/Onesixtyone-Reference.md)
 
+- [Gobuster reference](Guides/Gobuster-Reference.md)
+- [ffuf reference](Guides/FFUF-Reference.md)
+- [SecLists reference](Guides/SecLists-Reference.md)
+- [DNS and virtual hosts](Guides/DNS-and-Virtual-Host-Enumeration.md)
+- [HTTP headers and cURL](Guides/HTTP-Headers-and-cURL.md)
+- [EyeWitness reference](Guides/EyeWitness-Reference.md)
+- [WhatWeb reference](Guides/WhatWeb-Reference.md)
+- [TLS certificate inspection](Guides/TLS-Certificate-Inspection.md)
+- [Robots.txt and client-side source](Guides/Robots-and-Client-Side-Source.md)
+
 ## Reusable templates
 
 - [Assessment workspace, activity log and evidence register](Templates/03-Assessment-Workspace.md)
@@ -110,3 +123,5 @@ Section 5: [13 framed panels](Assets/05-Common-Terms.svg) and [four offline inte
 Section 6: [11 framed panels](Assets/06-Basic-Tools.svg) and [three offline interactive views](Assets/06-Basic-Tools-Interactive.html). Module total: 78 panels and 18 offline views.
 
 Section 7: [8 framed panels](Assets/07-Service-Scanning.svg), [offline port-state reference](Assets/07-Service-Scanning-Interactive.html). Module total: 86 panels and 19 interactive views.
+
+Section 8: [11 framed panels](Assets/08-Web-Enumeration.svg), [offline HTTP status explorer](Assets/08-Web-Enumeration-Interactive.html). Module total: 97 panels and 20 interactive views.
