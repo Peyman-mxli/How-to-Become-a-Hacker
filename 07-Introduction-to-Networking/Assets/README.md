@@ -26,6 +26,8 @@ Original English educational assets supplement the complete numbered lessons. Th
 
 [Key exchange companion (Section 18, 4 interactive views)](18-Key-Exchange-Mechanisms-Interactive.html)
 
+[Authentication companion (Section 19, 4 interactive views)](19-Authentication-Protocols-Interactive.html)
+
 | Lesson | Original visual atlas | Panels |
 |---|---|---:|
 | [01 Networking Overview](../01-Networking-Overview.md) | [SVG atlas](01-Networking-Overview-Visual-Atlas.svg) | 10 |
@@ -46,7 +48,8 @@ Original English educational assets supplement the complete numbered lessons. Th
 | [16 Virtual Private Networks](../16-Virtual-Private-Networks.md) | [SVG atlas](16-Virtual-Private-Networks-Visual-Atlas.svg) | 8 |
 | [17 Vendor Specific Information](../17-Vendor-Specific-Information.md) | [SVG atlas](17-Vendor-Specific-Information-Visual-Atlas.svg) | 10 |
 | [18 Key Exchange Mechanisms](../18-Key-Exchange-Mechanisms.md) | [SVG atlas](18-Key-Exchange-Mechanisms-Visual-Atlas.svg) | 10 |
-| Total | 18 original atlases | 176 |
+| [19 Authentication Protocols](../19-Authentication-Protocols.md) | [SVG atlas](19-Authentication-Protocols-Visual-Atlas.svg) | 10 |
+| Total | 19 original atlases | 186 |
 
 [Standalone UniTrack TCP/IP architecture](07-UniTrack-Communication-Architecture.svg)
 
