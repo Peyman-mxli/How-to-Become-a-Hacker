@@ -36,7 +36,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 13 checkpoint — November 29, 2026:** Starting Out documented: guided and exploratory learning, challenge categories, isolated vulnerable applications/VMs, all supplied video channels and playlists, blogs, wargames, Starting Point, Tracks, beginner machines/challenges and Dante Pro Lab. Three new guides (69 in Module 08), six framed panels (128 in Module 08), two offline interactive views (27 in Module 08). Portfolio: 125 full lesson notes plus one assessment record; seven prior modules and 115 platform sections confirmed. Learner advanced from Section 12; platform completion not independently verified. No mandatory question, installation, purchase or lab launch. Current resource access/pricing and browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 14.
 
-Current: Section 13 — Starting Out documented; next Section 14 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 14 checkpoint — November 29, 2026:** Navigating HTB documented: profile, rankings, tracks, machines, challenges, Fortress, Endgame, Pro Labs and Battlegrounds. Three new guides (72 in Module 08), six framed panels (134 total), one offline selector (28 views). Portfolio: 126 full lesson notes plus one assessment record. No mandatory questions or lab. Historical platform rules labeled as such; current access and browser functionality not verified. Next Section 15.
+
+Current: Section 14 — Navigating HTB documented; next Section 15 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -55,6 +57,7 @@ Current: Section 13 — Starting Out documented; next Section 14 after learner a
 | 11 — Privilege Escalation | Study documented; two candidate answers found | [Lesson](11-Privilege-Escalation.md) |
 | 12 — Transferring Files | Study documented; no mandatory question | [Lesson](12-Transferring-Files.md) |
 | 13 — Starting Out | Study documented; no mandatory question | [Lesson](13-Starting-Out.md) |
+| 14 — Navigating HTB | Study documented; no mandatory question | [Lesson](14-Navigating-HTB.md) |
 
 ## Supplemental guides
 
@@ -165,3 +168,7 @@ Section 12: [6 framed panels](Assets/12-Transferring-Files.svg), [offline transf
 Section 13 guides: [Resource directory](Guides/Cybersecurity-Beginner-Resources.md), [Guided and exploratory learning](Guides/Guided-and-Exploratory-Learning.md), [Isolated practice](Guides/Isolated-Cybersecurity-Practice.md).
 
 Section 13: [6 framed panels](Assets/13-Starting-Out.svg), [offline learning companion](Assets/13-Starting-Out-Interactive.html). Module total 128 panels, 27 views.
+
+Section 14 guides: [Profile and rankings](Guides/HTB-Profile-and-Rankings.md), [Tracks and lab selection](Guides/HTB-Tracks-and-Lab-Selection.md), [Advanced training formats](Guides/HTB-Advanced-Training-Formats.md).
+
+Section 14: [6 framed panels](Assets/14-Navigating-HTB.svg), [offline navigation companion](Assets/14-Navigating-HTB-Interactive.html). Module total 134 panels, 28 views.
