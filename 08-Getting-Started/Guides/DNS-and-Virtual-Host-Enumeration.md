@@ -1,0 +1,5 @@
+# DNS and virtual hosts
+
+[Lesson](../08-Web-Enumeration.md)
+
+DNS maps domain names to records/addresses; virtual hosting selects site by HTTP Host and related TLS configuration. Multiple names may resolve to same server. Source fictional company inlanefreight.com historical discoveries: blog, customer, my, ns1, ns2, ns3. Possible blog, portals and name servers are guesses from names, not verified functions. Source Gobuster 3.0.1 dns -d domain -w wordlist, 10 threads, 1s timeout; newer releases use -do; inspect gobuster dns --help. Source suggests resolver 1.1.1.1 in /etc/resolv.conf; do not modify automatically generated WSL resolver unnecessarily, preserve working VPN; cat /etc/resolv.conf read-only. No DNS or vhost enumeration executed. Wildcard DNS and generic vhost responses can cause false positives. Verify names within explicit scope and avoid scanning third-party services. Official https://github.com/OJ/gobuster ; https://www.rfc-editor.org/rfc/rfc1034 ; https://www.rfc-editor.org/rfc/rfc9110. Project domain inventory and explicit hosting configs for own infrastructure.
