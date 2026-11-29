@@ -23,9 +23,14 @@ This repository is a growing portfolio of original study notes, authorized lab e
 | Web Requests | 0 | Completed — 8/8 (HTB completion share preview confirmed) | [Module index](04-Web-Requests/README.md) |
 | Introduction to Web Applications | 0 | Completed — HTB 17/17; 15/17 full lessons documented | [Module index](05-Introduction-to-Web-Applications/README.md) |
 | JavaScript Deobfuscation | 2026-11-27 | Completed — 11/11 platform sections; all section records documented | [Module index](06-JavaScript-Deobfuscation/README.md) |
-| Introduction to Networking | 0 | Documentation complete — 21/21 supplied lessons documented; platform completion pending | [Module index](07-Introduction-to-Networking/README.md) |
+| Introduction to Networking | 0 | Completed — 21/21, HTB screenshot and badge confirmed | [Module index](07-Introduction-to-Networking/README.md) |
+| Getting Started | — | Next — awaiting Section 1 | [Module index](08-Getting-Started/README.md) |
 
-**Active checkpoint — November 27, 2026:** Module 07 Introduction to Networking, Section 1 Networking Overview, studied and documented from the full learner-supplied lesson. Six modules and 94 HTB sections confirmed complete; 92 full lesson notes plus one assessment record. Section 1 has no mandatory questions; +10 reward displayed but not confirmed earned. Five technology guides added; the numbered lesson was expanded with original Mermaid diagrams, worked subnet calculations, full technical explanations, command interpretation and defensive architecture examples. No installations or lab execution claimed. Await Mark Complete & Next and next section content. See [Module 07](07-Introduction-to-Networking/README.md).
+**Completion verified — November 29, 2026:** The learner supplied an HTB Academy completion-page screenshot explicitly stating “Congratulations, you completed this module!” for Introduction to Networking and displaying the earned badge “Everything is connected.” The page identifies Fundamental, Tier 0 and 290 module XP. All 21 sections are now confirmed complete at module level, bringing the cumulative confirmed total to seven modules and 115 sections. Individual question submissions and reward transactions were not separately audited. Portfolio totals remain 112 full lesson notes plus one assessment record, 87 networking guides, 206 original visual panels and 54 offline interactive demonstrations/views.
+
+Next module: [08 — Getting Started](08-Getting-Started/README.md), awaiting Section 1, Infosec Overview. No Module 08 lesson or platform credit claimed yet.
+
+**Historical checkpoint — November 27, 2026:** Module 07 Introduction to Networking, Section 1 Networking Overview, studied and documented from the full learner-supplied lesson. Six modules and 94 HTB sections confirmed complete; 92 full lesson notes plus one assessment record. Section 1 has no mandatory questions; +10 reward displayed but not confirmed earned. Five technology guides added; the numbered lesson was expanded with original Mermaid diagrams, worked subnet calculations, full technical explanations, command interpretation and defensive architecture examples. No installations or lab execution claimed. Await Mark Complete & Next and next section content. See [Module 07](07-Introduction-to-Networking/README.md).
 
 **Networking continuation — Section 2:** Network Types fully documented from learner-supplied lesson, including private IPv4, BGP, LAN/WLAN, VPN routing, OpenVPN, TLS remote access and Pwnbox, GAN/MAN, PAN/WPAN and IoT. Nine new individual guides; 14 total for Module 07. Six modules and 94 HTB sections previously confirmed complete; 93 full lesson notes plus one assessment record. Learner advanced beyond Section 1 without separate completion evidence. Section 2 has no mandatory question; +10 displayed, not confirmed earned. Await Mark Complete & Next and Section 3.
 
@@ -97,6 +102,7 @@ The roadmap is a personal study plan, not a claim of completed training or profe
 | [05 — Introduction to Web Applications](05-Introduction-to-Web-Applications/README.md) | Web architecture, technologies and security fundamentals |
 | [06 — JavaScript Deobfuscation](06-JavaScript-Deobfuscation/README.md) | JavaScript analysis, obfuscation, decoding and defensive investigation |
 | [07 — Introduction to Networking](07-Introduction-to-Networking/README.md) | Network fundamentals, segmentation, subnetting and security |
+| [08 — Getting Started](08-Getting-Started/README.md) | Next module; lesson documentation pending |
 | [Network Types — Section 2](07-Introduction-to-Networking/02-Network-Types.md) | Network classification, addressing, VPN and IoT |
 | [Networking Topologies — Section 3](07-Introduction-to-Networking/03-Networking-Topologies.md) | All eight topologies, hardware, resilience and security |
 | [Proxies — Section 4](07-Introduction-to-Networking/04-Proxies.md) | Proxy architecture, TLS, web security and defensive monitoring |
