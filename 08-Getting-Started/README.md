@@ -30,7 +30,9 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 10 checkpoint — November 29, 2026:** Types of Shells documented: reverse, bind and web shell architecture, SSH/WinRM, Netcat flags, VPN interfaces, TTY/PTY, terminal settings, webroots, defensive application controls and local read-only examples. Three new guides (59 in Module 08), five original framed panels (110 in Module 08), one offline comparison (22 views in Module 08). Portfolio: 122 full lesson notes plus one assessment record; seven prior modules and 115 platform sections confirmed. Learner advanced from Section 9; prior candidate flag and acceptance unverified. No mandatory question or lab in Section 10 supplied material; platform completion not independently confirmed. Operational remote shell payloads and deployment sequences covered conceptually, not reproduced. No installation, active network test or project changes. Browser rendering/functionality not independently tested. Await Mark Complete & Next and Section 11.
 
-Current: Section 10 — Types of Shells documented; next Section 11 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+**Module 08 Section 11 checkpoint — November 29, 2026:** Privilege Escalation documented: privilege boundaries, Linux and Windows enumeration tools, kernel/software patch review, sudo/SUID/SGID/token privileges, scheduled tasks, exposed credentials, SSH key protection and project applications. Three new guides (62 in Module 08), six framed panels (116 in Module 08), one offline risk explorer (23 views). Portfolio: 123 full lesson notes plus one assessment record; seven prior modules and 115 platform sections confirmed. Learner advanced from Section 10. Two required +20 questions; both candidate flags found in matching public walkthrough and supplied in chat, not independently retrieved or accepted. No live connection, exploitation or installation. Raw assessment flags and credentials excluded from public notes; operational sequences described conceptually. Browser rendering/functionality not independently tested. Await submission and Section 12.
+
+Current: Section 11 — Privilege Escalation documented; candidate answers found, next Section 12 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -46,6 +48,7 @@ Current: Section 10 — Types of Shells documented; next Section 11 after learne
 | 08 — Web Enumeration | Documented; flag verified; learner advanced | [Lesson](08-Web-Enumeration.md) |
 | 09 — Public Exploits | Study complete; platform acceptance unverified | [Lesson](09-Public-Exploits.md) |
 | 10 — Types of Shells | Study documented; no mandatory question | [Lesson](10-Types-of-Shells.md) |
+| 11 — Privilege Escalation | Study documented; two candidate answers found | [Lesson](11-Privilege-Escalation.md) |
 
 ## Supplemental guides
 
@@ -144,3 +147,7 @@ Section 9: [8 framed panels](Assets/09-Public-Exploits.svg), [offline evidence e
 Section 10 guides: [Shell architecture and network direction](Guides/Shell-Architecture-and-Network-Direction.md), [TTY and PTY](Guides/TTY-and-PTY-Reference.md), [Web shell defense](Guides/Web-Shell-Defense.md).
 
 Section 10: [5 framed panels](Assets/10-Types-of-Shells.svg), [offline shell comparison](Assets/10-Types-of-Shells-Interactive.html). Module total 110 panels, 22 views.
+
+Section 11 guides: [Privilege boundaries and sudo](Guides/Privilege-Boundaries-and-Sudo.md), [Kernel and scheduled tasks](Guides/Kernel-and-Scheduled-Task-Security.md), [Credential and SSH key security](Guides/Credential-and-SSH-Key-Security.md).
+
+Section 11: [6 framed panels](Assets/11-Privilege-Escalation.svg), [offline risk explorer](Assets/11-Privilege-Escalation-Interactive.html). Module total 116 panels, 23 views.
