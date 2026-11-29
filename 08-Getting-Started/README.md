@@ -48,7 +48,7 @@ Module 07 Introduction to Networking was confirmed complete by the learner's HTB
 
 **Module 08 Section 19 checkpoint — November 29, 2026:** Nibbles Alternate User Method — Metasploit documented: framework architecture, historical module metadata, option terminology, command shell versus Meterpreter, evidence, cleanup and manual/framework comparison. Two new guides (83 in Module 08), five framed panels (160 total), one offline terminology view (34 total). Portfolio: 131 full lesson notes plus one assessment record. No mandatory questions; optional practice not performed. Next Section 20.
 
-Current: Section 22 — Next Steps documented; next Section 23 after learner advances. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
+Current: Section 23 — Knowledge Check documented; submit both answers and confirm completion. Follow [the study workflow](../STUDY-WORKFLOW.md). Use only authorized environments; distinguish illustrative examples from observed results and platform completion.
 
 ## Lessons
 
@@ -76,6 +76,7 @@ Current: Section 22 — Next Steps documented; next Section 23 after learner adv
 | 20 — Common Pitfalls | Study documented; no mandatory question | [Lesson](20-Common-Pitfalls.md) |
 | 21 — Getting Help | Study documented; no mandatory question | [Lesson](21-Getting-Help.md) |
 | 22 — Next Steps | Study documented; no mandatory question | [Lesson](22-Next-Steps.md) |
+| 23 — Knowledge Check | Both published answers corroborated; submission pending | [Lesson](23-Knowledge-Check.md) |
 
 ## Supplemental guides
 
@@ -228,3 +229,7 @@ Section 21: [5 framed panels](Assets/21-Getting-Help.svg), [offline companion](A
 Section 22 guides: [Free-first roadmap](Guides/Free-First-Cybersecurity-Roadmap.md), [Portfolio and community](Guides/Security-Portfolio-and-Community-Contribution.md).
 
 Section 22: [5 framed panels](Assets/22-Next-Steps.svg), [offline tracker](Assets/22-Next-Steps-Interactive.html).
+
+**Module 08 final documentation checkpoint — November 29, 2026:** All 23 supplied Getting Started sections documented. Final Knowledge Check has two required +20 questions; both published answers corroborated by multiple sources and recorded in Section 23 Questions and Answers. Live retrieval, acceptance, reward and platform completion remain unverified. Portfolio: 135 full lesson notes plus one assessment record, 92 Module 08 technical guides, 181 framed panels and 40 offline views. Seven prior modules and 115 platform sections previously confirmed; eight modules and 138 platform sections upon confirmation. Next: submit both answers, Mark Complete, save completion evidence and start the next module in a new chat.
+
+Section 23: [Evidence and review](Guides/Knowledge-Check-Evidence-and-Review.md), [Module review](Guides/Getting-Started-Module-Review.md), [5 framed panels](Assets/23-Knowledge-Check.svg), [offline tracker](Assets/23-Knowledge-Check-Interactive.html).
