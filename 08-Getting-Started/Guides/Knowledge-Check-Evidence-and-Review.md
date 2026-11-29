@@ -1,0 +1,3 @@
+# Knowledge Check evidence and review
+
+Define authorized scope; inventory services; correlate application metadata and advisories; evaluate identity and permission boundaries; record evidence, impact, remediation and limitations. Distinguish supplied theory, published historical evidence and live observations. The final assessment has two required flags, user and root, worth 20 points each. The course describes two approaches to initial access and two to privilege escalation; these are optional practice, not four required submissions. Public sources agree on both answers recorded in Section 23. No live testing or acceptance verified. Keep credentials, temporary endpoints and sensitive logs private. Report findings in original language and comply with publication rules.
