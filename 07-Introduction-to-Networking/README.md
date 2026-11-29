@@ -1,7 +1,7 @@
 # 07 — Introduction to Networking
 
 **Provider:** Hack The Box Academy
-**Status:** In progress — 16/21 supplied lessons documented; platform completion not separately confirmed.
+**Status:** In progress — 17/21 supplied lessons documented; platform completion not separately confirmed.
 **Sections:** 21
 **Started:** November 27, 2026
 
@@ -37,6 +37,8 @@
 15. [Wireless Networks](15-Wireless-Networks.md) — RF, association, WEP/WPA, enterprise authentication and hardening; four guides, eight panels, three offline views.
 
 16. [Virtual Private Networks](16-Virtual-Private-Networks.md) — remote access, IPsec modes, IKEv2/NAT-T and legacy PPTP; three guides, eight panels, three offline views.
+
+17. [Vendor Specific Information](17-Vendor-Specific-Information.md) — Cisco IOS, VLANs, 802.1Q, VXLAN, CDP and STP; five guides, ten panels, three offline views.
 
 The numbered lesson includes expanded technical explanations, original Mermaid network diagrams, worked subnet calculations, command output interpretation, security policy matrices, project architecture and official references.
 
@@ -122,6 +124,12 @@ The numbered lesson includes expanded technical explanations, original Mermaid n
 - [IKEv2, security associations and NAT traversal](Tools/64-IKEv2-NAT-Traversal.md)
 - [PPTP and modern VPN selection](Tools/65-PPTP-VPN-Selection.md)
 
+- [Cisco IOS management](Tools/66-Cisco-IOS-Management.md)
+- [VLANs and IEEE 802.1Q](Tools/67-VLAN-8021Q.md)
+- [VLAN interfaces and packet analysis](Tools/68-VLAN-NIC-Wireshark.md)
+- [VLAN hardening](Tools/69-VLAN-Hardening.md)
+- [VXLAN, CDP and STP](Tools/70-VXLAN-CDP-STP.md)
+
 ## Current checkpoint
 Six prior modules completed, 94 platform sections confirmed, 91 prior full lesson notes plus one assessment record. Sections 1–2 of Module 07 are studied and documented, bringing full notes to 93. Learner advanced to Section 2; Section 1 platform completion not separately confirmed. Section 2 has nine additional guides (14 total for module), original diagrams, full explanations and technical corrections. No mandatory question, lab, installation or learner execution shown. +10 Section 2 reward displayed, not confirmed earned. Learner advanced to Section 3; Section 2 completion not separately confirmed.
 
@@ -151,7 +159,9 @@ Section 14 Common Protocols fully documented: TCP and UDP, handshake/flags, all 
 
 Section 15 Wireless Networks fully documented: RF and WLAN/WWAN, 802.11 association, SSID/BSSID, historical WEP authentication and CRC/IV corrections, WPA2/WPA3, EAP/LEAP/PEAP/EAP-TLS, RADIUS/TACACS+ (including RFC 9887), disassociation and PMF, defensive hardening and local diagnostics. Four new technical guides (62 total in Module 07), eight SVG panels and three offline views (148 panels across fifteen atlases, 33 interactive demonstrations/views across nine HTML files). Six completed modules, 94 previously confirmed HTB sections, 106 lesson notes plus one assessment record. Learner advanced beyond Section 14 without separate completion evidence. No mandatory questions; +10 displayed, not confirmed earned. No installation or live network operations; browser functionality not independently tested. Learner advanced to Section 16; previous completion not separately confirmed.
 
-Section 16 Virtual Private Networks fully documented: remote access and site-to-site, VPN requirements, split/full tunnel routing, IPsec AH/ESP and transport/tunnel modes, security associations, IKEv2 and NAT traversal, firewall identifiers, PPTP legacy weaknesses, modern alternatives, diagnostics and project applications. Three new technical guides (65 total in Module 07), eight SVG panels and three offline views (156 panels across sixteen atlases, 36 interactive demonstrations/views across ten HTML files). Six completed modules, 94 previously confirmed HTB sections, 107 lesson notes plus one assessment record. Learner advanced beyond Section 15 without separate completion evidence. No mandatory questions; +10 displayed, not confirmed earned. No installation, tunnel connection or live network operations; browser functionality not independently tested. Await Mark Complete & Next and Section 17. Official source: https://academy.hackthebox.com/course/preview/introduction-to-networking. Follow [study workflow](../STUDY-WORKFLOW.md).
+Section 16 Virtual Private Networks fully documented: remote access and site-to-site, VPN requirements, split/full tunnel routing, IPsec AH/ESP and transport/tunnel modes, security associations, IKEv2 and NAT traversal, firewall identifiers, PPTP legacy weaknesses, modern alternatives, diagnostics and project applications. Three new technical guides (65 total in Module 07), eight SVG panels and three offline views (156 panels across sixteen atlases, 36 interactive demonstrations/views across ten HTML files). Six completed modules, 94 previously confirmed HTB sections, 107 lesson notes plus one assessment record. Learner advanced beyond Section 15 without separate completion evidence. No mandatory questions; +10 displayed, not confirmed earned. No installation, tunnel connection or live network operations; browser functionality not independently tested. Learner advanced to Section 17; previous completion not separately confirmed.
+
+Section 17 Vendor Specific Information fully documented: Cisco IOS features and CLI/password protection, XQ departmental VLANs, membership and access/trunk ports, ISL and IEEE 802.1Q, Linux/Windows VLAN adapters, offline Wireshark/TShark, DTP and stacked-tag isolation risks and defenses, VXLAN, CDP and RSTP interpretation. Five new technical guides (70 total in Module 07), ten SVG panels and three offline views (166 panels across seventeen atlases, 39 interactive demonstrations/views across eleven HTML files). Six completed modules, 94 previously confirmed HTB sections, 108 lesson notes plus one assessment record. Learner advanced beyond Section 16 without separate completion evidence. No mandatory questions; +10 displayed, not confirmed earned. No installation, live capture, attack or configuration changes; browser functionality not independently tested. Await Mark Complete & Next and Section 18. Official source: https://academy.hackthebox.com/course/preview/introduction-to-networking. Follow [study workflow](../STUDY-WORKFLOW.md).
 
 ## Visual coverage audit — November 27, 2026
 
@@ -159,4 +169,4 @@ Sections 1–7 of this module were read back and reviewed for visual coverage. T
 
 ## Complete visual learning library
 
-[Open original visual library](Assets/README.md): sixteen standalone SVG atlases with 156 panels, plus ten offline HTML companions containing 36 interactive demonstrations/views. Each numbered lesson embeds its atlas; the existing Mermaid diagrams, detailed explanations and separate technical guides are preserved. These are original recreations, not exact exports of chat UI or external photos.
+[Open original visual library](Assets/README.md): seventeen standalone SVG atlases with 166 panels, plus eleven offline HTML companions containing 39 interactive demonstrations/views. Each numbered lesson embeds its atlas; the existing Mermaid diagrams, detailed explanations and separate technical guides are preserved. These are original recreations, not exact exports of chat UI or external photos.
