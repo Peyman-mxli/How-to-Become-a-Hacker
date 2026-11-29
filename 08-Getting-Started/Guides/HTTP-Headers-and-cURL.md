@@ -24,3 +24,8 @@ cURL transfers data over protocols such as HTTP/S. -I HEAD headers, -L follow re
 | Permissions-Policy | Control selected browser features |
 | Set-Cookie | Secure, HttpOnly, SameSite protections where appropriate |
 Missing headers are context-dependent, not automatic findings. Avoid exposing session cookies, tokens or headers in public notes. For current authorized HTB lab ordinary initial GET with headers `curl -i --max-time 20 "$TARGET"` where TARGET is exact assigned URL including port; do not auto-follow external redirects. Check installed curl --version. Windows PowerShell 5.1 curl may be alias; use curl.exe or WSL curl. Official https://curl.se/docs/manpage.html ; https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status ; https://cheatsheetseries.owasp.org/. No requests sent by assistant.
+
+
+## Learner evidence
+
+Initial GET returned 200, Apache/2.4.41 (Ubuntu), HTML UTF-8 and 990 bytes. Robots response 200, text/plain and 45 bytes. Disclosed login page returned 200, 1666 bytes, PHP session cookie and cache prevention headers. No actual endpoint or cookie value published. Learner retrieved flag via browser; no additional software installed.
