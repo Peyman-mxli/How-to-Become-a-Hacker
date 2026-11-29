@@ -1,0 +1,3 @@
+# Privileged script ownership and sudo
+
+A sudo policy can allow specific commands as another user. NOPASSWD removes the password requirement for a matching rule, not all commands. A privileged script must be protected from modification by untrusted users, including through writable parent directories, symlinks and dependencies. Administrator-controlled ownership and restrictive write permissions, narrowly scoped permissions, absolute paths, integrity monitoring and audit logs reduce risk. Local inspection commands: id, whoami, sudo -l, ls -l and stat on files you own. The Nibbles example historically reports UID 0 after an insecure delegation; no new execution or privileged-file modification performed. Reference: https://www.sudo.ws/docs/man/sudoers.man/
