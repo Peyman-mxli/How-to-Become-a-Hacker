@@ -1,0 +1,5 @@
+# Socat and terminal interfaces
+
+[Lesson](../06-Basic-Tools.md)
+
+Socat general-purpose bidirectional relay between approved endpoints, e.g. TCP/UDP, standard streams, Unix sockets, serial devices and pseudo-terminals depending on configuration/build. Unlike basic Netcat, more endpoint options. TTY terminal device interface; PTY software pseudo-terminal; interactive shell responds to ongoing input; raw network stream may lack job control, line editing/full-screen support. Source mentions stabilizing shells and transferring standalone binary after authorized execution; no shell upgrade, remote transfer, persistence or payload instructions here. No installation required. Check command -v socat and socat -V if installed; version/options depend on build. Official http://www.dest-unreach.org/socat/ ; trusted distro packages only if later needed. Verify endpoint type and permissions; don't expose listeners or disable firewall to fix errors. Use local authorized development relays where appropriate; no project or network changes.
