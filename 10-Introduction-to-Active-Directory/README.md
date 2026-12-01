@@ -2,7 +2,7 @@
 
 [Official course](https://academy.hackthebox.com/course/preview/introduction-to-active-directory) · [Root README](../README.md) · [Study workflow](../STUDY-WORKFLOW.md)
 
-16 sections | Started December 1, 2026. Course access tier not independently verified; learner supplied Section 1. Free tools only.
+16 sections | Started and completed December 1, 2026 (HTB completion share preview confirmed). Course access tier not independently verified; learner supplied Section 1. Free tools only.
 
 | Section | Status |
 |---|---|
@@ -21,7 +21,7 @@
 | [13 — Examining Group Policy](13-Examining-Group-Policy.md) | Documented; three source-supported answers supplied privately, acceptance pending |
 | [14 — AD Administration: Guided Lab Part I](14-AD-Administration-Guided-Lab-Part-I.md) | Practical configuration documented; assessment acceptance and endpoint enforcement pending |
 | [15 — AD Administration: Guided Lab Part II](15-AD-Administration-Guided-Lab-Part-II.md) | Practical domain join, OU move and secure channel verified; assessment acceptance pending |
-| [16 — Wrapping It Up](16-Wrapping-It-Up.md) | Documented; no questions; module completion evidence pending |
+| [16 — Wrapping It Up](16-Wrapping-It-Up.md) | Documented; no questions; module completion confirmed |
 
 ## Visual library and references
 
@@ -93,3 +93,5 @@ Section 15: [Practical walkthrough](15-AD-Administration-Guided-Lab-Part-II.md),
 **Module 10 Section 16 checkpoint — December 1, 2026:** Wrapping It Up documented from supplied final lesson: professional roles, consolidated foundations, LDAP/PowerView/BloodHound and Enumeration & Attacks, all four IppSec video links, Dante/Offshore, AD Track, 0xdf and Sean Metcal resources, defensive graph reasoning and free-resource-first roadmap. Microsoft AD hardening guidance and HTB advanced module preview consulted. Two new guides/references (61 total), six original framed panels (208 total), three offline views (63 total). Portfolio 169 sections studied, 165 full lessons plus two assessment records; 38 AD answers located, 760 cumulative available question XP, not verified earned. Section 16 +10 displayed, no questions, no required lab or installations. All five new files retrieved and exact contents verified; offline browser rendering/functionality and external link availability not exhaustively tested. All 16 module sections documented; platform completion, earned badge and XP pending learner evidence. Eight modules/130 sections platform-confirmed; Module 08 Getting Started also lacks separate evidence. Part II secure channel verified; Part I GPO endpoint enforcement still unverified. No further lab, command execution or project changes. Next: select Mark Complete, provide completion screenshot, update confirmed totals, then start new chat with next actual free/available module.
 
 Section 16: [Capstone](16-Wrapping-It-Up.md), [Learning roadmap](Guides/AD-Continued-Learning-Roadmap.md), [Defensive identity review](Guides/AD-Defensive-Identity-Review.md), [6 framed panels](Assets/16-AD-Capstone.svg), [3 offline views](Assets/16-AD-Capstone-Interactive.html).
+
+**Module 10 completion verified — December 1, 2026:** Learner supplied the HTB Facebook share composer preview titled 'Completed Introduction to Active Directory'. This confirms module-level completion (16/16); no separate badge name, earned XP or individual answer transaction evidence was displayed. Portfolio remains 169 sections studied, 165 full lessons plus two assessment records, 61 AD guides/references, 208 original AD panels, 63 offline views and 38 answers located. Nine modules/146 sections are now platform-confirmed; Module 08 Getting Started (23/23 documented) still awaits separate completion evidence. Next recommended Module 11: Introduction to Windows Command Line (official Information Security Foundations path lists 23 sections, actual learner section count to be checked; path currently lists Required: 0). Official preview: https://academy.hackthebox.com/course/preview/introduction-to-windows-command-line . Start a new chat and provide actual Section 1; no Module 11 lesson has yet been started. Continue English-only, free tools, original independent documentation, authorized practical exercises and verification. Part I endpoint GPO enforcement remains unverified.
