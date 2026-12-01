@@ -1,0 +1,5 @@
+# WSL architecture
+
+[Lesson](../12-Windows-Subsystem-for-Linux.md) · [Microsoft comparison](https://learn.microsoft.com/en-us/windows/wsl/compare-versions)
+
+WSL1 translates Linux system calls using Windows kernel infrastructure. WSL2 runs a real Linux kernel in a managed lightweight VM, providing broader Linux compatibility. WSL2 commonly uses a native Linux filesystem backed by virtual disk storage; cross-OS file I/O differs from native Linux I/O. WSL2 announced May 2019, generally available May 2020. Both can interoperate with Windows tools. WSL2 is not dual boot and is not an assumed security sandbox. Docker Linux containers can use WSL2 with supported Docker configuration. WSL application version, distro WSL generation and distro release are separate. In PowerShell wsl -l -v displays distribution state/generation; in Bash uname -r displays kernel and cat /etc/os-release displays distribution. Existing Ubuntu 24.04 WSL2 setup reported; not live verified. No installation or conversion necessary.
