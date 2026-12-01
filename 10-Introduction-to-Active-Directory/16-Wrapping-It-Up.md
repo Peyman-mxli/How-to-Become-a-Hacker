@@ -68,8 +68,8 @@ First review directory queries and terminology; then relationship analysis, auth
 
 ## 6. Completion status
 
-All 16 lessons now have documentation. Section 16 offers +10 XP with no mandatory question or lab. Platform completion, badge and earned XP require learner confirmation. Eight modules and 130 platform sections were previously confirmed; Module 08 remains pending separate evidence. Section 15 practical result is verified but separate submission acceptance was not supplied.
+All 16 lessons now have documentation. Section 16 offers +10 XP with no mandatory question or lab. Module completion is confirmed by the learner's HTB share preview dated December 1, 2026. Badge name and earned XP were not displayed. Nine modules and 146 platform sections are now confirmed; Module 08 remains pending separate evidence. Section 15 practical result is verified but separate submission acceptance was not supplied.
 
 ## Questions and Answers
 
-No mandatory questions or optional exercises are present in the supplied final section. Select Mark Complete in the Academy interface and retain the module completion evidence. No answer, additional software or lab execution is required.
+No mandatory questions or optional exercises are present in the supplied final section. The learner supplied a completion share preview after this lesson. Retain that evidence privately. No answer, additional software or lab execution is required.
