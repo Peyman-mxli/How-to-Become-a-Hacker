@@ -1,0 +1,5 @@
+# Sites, domain controllers and foreign principals
+
+[Lesson](../05-Active-Directory-Objects.md) · [Replication concepts](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/replication/active-directory-replication-concepts) · [Foreign Security Principals](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-adts/5aa09c90-c5db-4e97-98d0-b7cdd6bc1bfe)
+
+Sites map subnets to network locations to optimize replication and DC discovery. A domain may span sites and sites may host DCs of different domains. DCs provide authentication, directory service and replication; resource servers evaluate resource authorization. Builtin is a predefined container of default built-in groups, not all default groups. FSPs represent external trusted SIDs so permissible local group membership can reference them; location CN=ForeignSecurityPrincipals,DC=inlanefreight,DC=local. Trust provides conditional authentication, not automatic access. Review foreign identities, memberships and lifecycle before changes. No topology, trust, role or group changes.
