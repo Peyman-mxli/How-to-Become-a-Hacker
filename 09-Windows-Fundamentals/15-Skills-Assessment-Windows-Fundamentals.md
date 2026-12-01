@@ -1,6 +1,6 @@
 # 15 — Skills Assessment: Windows Fundamentals
 
-December 1, 2026 | Assessment record | Practical execution and platform acceptance pending.
+December 1, 2026 | Assessment record | HTB module completion confirmed; final ACL execution not independently evidenced.
 
 [Module index](README.md) · [Independent permissions verification guide](Guides/Windows-Share-Permission-Verification.md) · [Original diagram](Assets/15-Access-Control.svg) · [Offline access model](Assets/15-Access-Control-Interactive.html)
 
@@ -38,7 +38,7 @@ Example names/path are illustrative, not actual lab artifacts. Use a known autho
 
 ## Evidence and progress
 
-Five questions worth 100 displayed XP. Three standard Windows answers provided privately; two target-specific newly created SIDs await learner output. No exact SID fabricated. No assessment result or earned XP confirmed.
+Five questions worth 100 displayed XP. Three conceptual answers supplied privately. Learner terminal output verifies both newly created SIDs. Learner successfully connected using FreeRDP 3.32.2 over OpenVPN in Ubuntu WSL2, elevated PowerShell, created the requested share, subfolder, user and group, and retrieved both SIDs. HTB completion share preview confirms module completion. Final membership, ACL and service-inspection steps were explained but not independently evidenced. Earned XP not independently audited.
 
 ## References
 
@@ -54,4 +54,4 @@ References checked December 1, 2026.
 
 ## Questions and Answers
 
-Assessment record only. The five questions concern the default share principal, the filesystem permissions tab, Windows Update service name, the created user's SID and the created group's SID. The three conceptual answers were supplied privately; the remaining two exact values require the learner's own lab output. Exact assessment prompts and target-specific answers are withheld from the public record because explicit assessment publication eligibility was not independently established. No platform completion claimed. Next: retrieve the two actual SIDs, submit all answers, mark complete and confirm the completion screen.
+Assessment record only. The five questions concern the default share principal, the filesystem permissions tab, Windows Update service name, the created user's SID and the created group's SID. The three conceptual answers were supplied privately; both target-specific values were subsequently retrieved from the learner's assigned machine. Exact assessment prompts and target-specific answers are withheld from the public record because explicit assessment publication eligibility was not independently established. Platform module completion confirmed by the learner's share preview. Exact final ACL configuration and reward transaction remain unverified. Next: start the next recommended module in a fresh chat.
