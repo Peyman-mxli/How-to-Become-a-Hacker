@@ -1,0 +1,5 @@
+# FSMO, Global Catalog, RODC and replication
+
+[Lesson](../04-Active-Directory-Terminology.md) · [FSMO roles](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-fsmo-roles) · [Replication](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/replication/active-directory-replication-concepts)
+
+AD DS normally uses multimaster replication; selected operations have single owners. Two forest roles (Schema, Domain Naming) and three domain roles (RID, PDC Emulator, Infrastructure). For D domains, assignments = 2+3D; D=3 gives 11. Not a DC count. GC covers forest-wide partial attributes for other domains and own domain data; assists search and universal membership. KCC builds replication topology; eligible partitions replicated. RODC receives read-only directory updates and credential caching depends on PRP; own machine and per-RODC krbtgt credentials are special. Branch role separation is possible. No role transfer/seizure or topology changes. SYSVOL modern DFSR, legacy FRS distinct from directory replication. Replication not a backup. No live command.
