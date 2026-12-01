@@ -1,0 +1,5 @@
+# AD object identity and schema
+
+[Lesson](../04-Active-Directory-Terminology.md) · [Microsoft naming properties](https://learn.microsoft.com/en-us/windows/win32/ad/naming-properties)
+
+Schema defines object classes and required/optional attributes. RDS01 is an instance of computer class. displayName, givenName and dNSHostName are LDAP attribute names. DN is a path; RDN is a type=value component unique among siblings. Example CN=bjones,OU=IT,OU=Employees,DC=inlanefreight,DC=local. objectGUID is a 128-bit identity stable under rename/move of the same object; objectSid is security principal identity used in authorization. Account moves across domains can change SID; sIDHistory can retain prior SIDs for migration. sAMAccountName is domain-unique legacy user login, <=20 characters for compatibility; UPN is prefix@suffix, optional and suffix may differ from domain. SPN identifies service instance; FQDN identifies host in DNS. Local SAM identities and domain identities are distinct. Processes run in access-token contexts. No live object inspected.
