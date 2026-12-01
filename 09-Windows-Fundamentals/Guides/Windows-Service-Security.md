@@ -1,0 +1,7 @@
+# Windows service security boundaries
+
+[Lesson](../07-Service-Permissions.md) · [Microsoft service rights](https://learn.microsoft.com/en-us/windows/win32/services/service-security-and-access-rights)
+
+Four distinct review targets: service identity (execution token), SCM service-object DACL (management rights), Registry key ACL (configuration storage), NTFS ACL (binary and directory integrity). Recovery actions are part of service configuration. A permissive ACL on one object does not imply permission on another. Personal account dependency can cause service startup failure after employee offboarding. Use supported least-privileged dedicated identity, virtual account or managed service account; verify vendor requirements. LocalSystem is highly privileged locally, LocalService and NetworkService have reduced local access; network identity differs. DHCP leases addresses; existing leases survive until applicable expiry, but renewals/new assignments may fail.
+
+services.msc > General, Log On, Recovery, Dependencies. Review identity, path, startup type, status and recovery configuration. Do not stop, repoint or weaken system services to test. Compare to documented baseline, record evidence and report unauthorized sensitive rights. In a hypothetical school application deployment, separate service identities, protect binaries and backups, monitor configuration changes. No real project change.
