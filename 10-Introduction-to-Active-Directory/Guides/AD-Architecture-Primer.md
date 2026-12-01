@@ -1,0 +1,5 @@
+# AD architecture primer
+
+[Lesson](../01-Why-Active-Directory.md) · [Microsoft logical model](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/understanding-the-active-directory-logical-model)
+
+AD DS stores objects and attributes in a replicated directory. A forest contains domains sharing schema and configuration; domains partition data and administer identities. DCs provide services and hold replicas; writable DCs differ from RODCs. OU organization/delegation/GPO scope differs from security-group membership and file ACLs. Trust permits authentication across boundaries under its conditions, not automatic access. Authentication establishes identity; authorization checks rights. DNS locates services, LDAP accesses directory data, Kerberos authenticates, SMB accesses shares. Fictional corp.example: HR OU contains accounts, HR group is granted rights to HR files, Marketing employee may authenticate but still be denied. No live domain or actual project integration. Ordinary users can read many directory attributes, not all secrets or objects; ACLs govern writes.
