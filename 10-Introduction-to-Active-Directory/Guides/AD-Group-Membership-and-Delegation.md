@@ -1,0 +1,5 @@
+# Group membership and OU delegation
+
+[Lesson](../05-Active-Directory-Objects.md) · [Group objects](https://learn.microsoft.com/en-us/windows/win32/ad/group-objects) · [Fine-grained password policies](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/adac/fine-grained-password-policies)
+
+Group member links reference objects; membership is not LDAP containment. Security groups support permissions, distribution groups do not grant access as security groups. Nested memberships can produce indirect authorization; scope and token behavior matter. Example 20 help desk users -> HelpDesk group -> approved jump host remote-management rights; verify endpoint settings and ACLs. OU location supports policy scope and delegation, not automatic role rights. Delegate specific operations to approved groups at target OU, considering inheritance and protected identities. Use user/computer GPOs, group filtering and applicable fine-grained password policies for user/global security group targets; FGPP does not apply directly to OU. Audit least privilege and effective rights, not merely direct membership. No rights changed.
