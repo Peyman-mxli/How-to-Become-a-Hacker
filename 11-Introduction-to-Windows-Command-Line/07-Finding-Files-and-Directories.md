@@ -106,7 +106,7 @@ The first search should match lines 1 and 3, binary comparison should initially 
 
 ## Assessment and practical status
 
-Two mandatory questions, +30 XP each. The first response is supported by the lesson and supplied privately. The second requires locating the assigned flag file on the authorized Academy host and reading its contents. Section 6 established working SSH from Ubuntu WSL2 and authenticated remote PowerShell access. The new lesson upload shows a running target at capture time, but the current session and file location are not yet verified. Begin with a narrowly scoped recursive filename search using the explicit Windows executable in the remote PowerShell session. If no match, review the search scope and permissions before widening within the assigned lab. Do not assume a flag or publish it, the endpoint, credentials or private paths. No Section 7 commands executed yet; submission, acceptance and earned XP pending. Next lesson per source: environment variables.
+Two mandatory questions (+30 XP each). Both answers located; the second practically verified. See practical verification below. Platform submission and accepted answer format pending.
 
 ## Learning aids
 
@@ -126,3 +126,34 @@ Two mandatory questions, +30 XP each. The first response is supported by the les
 - [Microsoft fc](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fc)
 - [Microsoft sort](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sort)
 - [Microsoft dir](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dir)
+
+## Practical verification — December 8, 2026
+
+The learner remained authenticated to the assigned Windows training host. The required file was found and read using the existing SSH session; the exact flag, its decoded plaintext, the private target endpoint and the precise assessment-specific file location are retained privately.
+
+| Stage | Observed result | Interpretation |
+|---|---|---|
+| Nested PowerShell | New PowerShell startup banner | Running powershell inside PowerShell starts another shell |
+| WHERE alias | ParameterBindingException from Where-Object | PowerShell resolves where as an alias rather than the Windows search executable |
+| CMD transition | Windows version banner and remote CMD prompt | Successful switch to Command Prompt |
+| FIND sample | File not found | The illustrative notes.txt was not present in the working directory; it was not a failed text match |
+| Recursive file search | One matching path returned under an authorized user-profile hierarchy | Assigned file located |
+| TYPE with quoted full path | Base64-encoded text returned | Assigned file read successfully |
+
+Reusable examples (substitute authorized filenames and paths):
+```powershell
+where.exe /R C:\Users example.txt
+cmd.exe
+```
+```cmd
+where.exe /R C:\Users example.txt
+type "<returned-path>"
+```
+
+The observed flag was independently decoded successfully. Base64 is reversible encoding, not encryption. For independent practice, a synthetic example in PowerShell is:
+```powershell
+[Text.Encoding]::UTF8.GetString([Convert]::FromBase64String('SGVsbG8='))
+```
+Expected output: Hello. This sample command was not executed on the remote target. The actual decoding was checked separately with Python's standard base64 library.
+
+Both mandatory responses are now located, the second verified from the learner's terminal output. The file contains encoded text; whether the platform expects the encoded value or decoded text has not yet been confirmed. Submit the observed file contents first, as the question requests the flag in the file. Platform acceptance and earned XP remain pending. No remote files were modified during the required search/read exercise. Next lesson: Section 8, Environment Variables.
