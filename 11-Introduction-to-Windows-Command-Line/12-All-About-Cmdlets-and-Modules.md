@@ -52,7 +52,7 @@ The original source uses AdminToolbox and a historical 11.0.8 result; that is no
 
 AdminToolbox: collection of IT administration tools (AD, Exchange, network, files, storage, virtualization). ActiveDirectory: Microsoft RSAT/AD module for authorized users, groups and directory administration. Empire/Situational Awareness: framework components for security assessments, discussed at a capability level. Inveigh: network spoofing/interception risk and defensive awareness. BloodHound/SharpHound: graph-based AD relationship and attack-path analysis, with sensitive collection and data handling considerations. PowerSploit/PowerView: historical assessment tooling and module architecture example. No offensive tools are installed, executed or used as the practical payload; no attack procedure is reproduced.
 
-## Planned practical — installation and import (not yet executed)
+## Original online installation plan (not executed due to DNS failure)
 
 The supplied Section 12 explicitly requests SSH to the currently assigned Academy Windows host and hands-on module installation/loading. Use WSL2 with the authorized VPN, verify the current endpoint and host identity, connect using the provided account and interactive password prompt; omit temporary IP and credential from public notes. Confirm shell/version and policy before modifying anything.
 
@@ -72,11 +72,66 @@ Import-Module Pester -RequiredVersion 5.7.1
 Get-Module Pester | Select-Object Name,Version,Path
 Get-Command -Module Pester
 ```
-Do not use -Force or modify repository trust. If prompted for a package provider or untrusted repository, stop and review before approving. Verify installed version/path, loaded version/path and exported commands. If networking, policy or permissions block installation, document exact error without bypassing controls; consider a preapproved local package with explicit permission. After evidence, unload only the training module if appropriate and uninstall only the newly installed version if safe and authorized. No changes yet; practical acknowledgment remains pending and earned XP not confirmed.
+Do not use -Force or modify repository trust. If prompted for a package provider or untrusted repository, stop and review before approving. Verify installed version/path, loaded version/path and exported commands. If networking, policy or permissions block installation, document exact error without bypassing controls; consider a preapproved local package with explicit permission. After evidence, unload only the training module if appropriate and uninstall only the newly installed version if safe and authorized. The online plan was not executed. The verified local alternative follows.
+
+## Verified practical — offline module installation, December 10, 2026
+
+### Environment and online installation blocker
+
+Learner authenticated by SSH via the authorized WSL2 VPN and entered Windows PowerShell 5.1.22000.832 (Desktop edition). The first-use ED25519 host key was accepted; its independent identity verification was not evidenced. Execution policy inspection showed four Undefined scopes and pre-existing LocalMachine Bypass; no policy was changed. Pester 3.4.0 and PowerShellGet 1.0.0.1 were already discoverable in the all-users modules directory. Get-PSRepository reported provider download failure and no repositories. Test-NetConnection to www.powershellgallery.com failed name resolution, and Resolve-DnsName microsoft.com returned RCODE_SERVER_FAILURE. No TCP connection to the Gallery was established; this does not prove all internet access is blocked. The planned Pester 5.7.1 installation and Find-Module query were not executed. No DNS, repository trust or system module settings were modified.
+
+### Offline alternative — actual learner commands
+
+Use an unused, user-owned directory only. The learner inspected the module search path and verified the training directory did not exist. The following reproduces the actual sequence with the temporary endpoint and credentials omitted.
+
+```powershell
+$env:PSModulePath -split ';'
+Test-Path "$env:USERPROFILE\Documents\WindowsPowerShell\Modules\HTBTraining"
+New-Item -ItemType Directory -Path "$env:USERPROFILE\Documents\WindowsPowerShell\Modules\HTBTraining"
+New-Item -ItemType File -Path "$env:USERPROFILE\Documents\WindowsPowerShell\Modules\HTBTraining\HTBTraining.psm1"
+@'
+function Get-TrainingMessage {
+    return "HTB PowerShell Module is working!"
+}
+
+Export-ModuleMember -Function Get-TrainingMessage
+'@ | Set-Content -Path "$env:USERPROFILE\Documents\WindowsPowerShell\Modules\HTBTraining\HTBTraining.psm1"
+Get-Content "$env:USERPROFILE\Documents\WindowsPowerShell\Modules\HTBTraining\HTBTraining.psm1"
+```
+
+The file content matched. The learner then inadvertently defined the same function in the console and invoked Export-ModuleMember outside a module; it failed with Modules_CanOnlyExecuteExportModuleMemberInsideAModule (InvalidOperationException). This was a scope/context error, not an execution-policy or file-permission issue. The separately defined function was removed with Remove-Item Function:\Get-TrainingMessage, leaving the verified script module file intact. Do not execute that removal on unrelated functions.
+
+```powershell
+New-ModuleManifest -Path "$env:USERPROFILE\Documents\WindowsPowerShell\Modules\HTBTraining\HTBTraining.psd1" -RootModule "HTBTraining.psm1" -ModuleVersion "1.0.0" -Author "Peyman" -FunctionsToExport "Get-TrainingMessage"
+Test-ModuleManifest -Path "$env:USERPROFILE\Documents\WindowsPowerShell\Modules\HTBTraining\HTBTraining.psd1"
+Get-Module -ListAvailable -Name HTBTraining
+Import-Module HTBTraining -Verbose
+Get-TrainingMessage
+Get-Command -Module HTBTraining
+```
+
+| Check | Observed result |
+|---|---|
+| Manifest validation | Script, version 1.0.0, HTBTraining, Get-TrainingMessage |
+| Discovery | Current-user module directory |
+| Verbose import | Manifest and script module loaded; exported function imported |
+| Function invocation | HTB PowerShell Module is working! |
+| Command ownership | Function, Get-TrainingMessage, version 1.0.0, source HTBTraining |
+
+### Cleanup and verification
+
+```powershell
+Remove-Module -Name HTBTraining
+Get-Module -Name HTBTraining
+Remove-Item -LiteralPath "$env:USERPROFILE\Documents\WindowsPowerShell\Modules\HTBTraining" -Recurse
+Test-Path "$env:USERPROFILE\Documents\WindowsPowerShell\Modules\HTBTraining"
+```
+
+The module unload returned no error, the loaded-module query was empty, the deletion returned no error, and the final Test-Path returned False. This verifies removal of the training directory and unloading from the current session. Only the learner-created directory was targeted. Existing Pester and PowerShellGet were not modified by the recorded commands; no post-cleanup inventory of those packages was captured. Manually placing a module in a search directory is local installation, not PowerShell Gallery package-manager installation. All ten summarized local lifecycle milestones were verified. The Gallery portion remains untested due to DNS failure. Assessment acknowledgment supplied privately; HTB acceptance and XP not confirmed.
 
 ## Assessment status
 
-Two conceptual responses (+30 XP each) supplied privately and one practical acknowledgment (+30 XP) specified by the source; do not submit acknowledgment until actual practice is complete. Section 12 advancement is evidenced, previous platform acceptance is not separately confirmed. No new SSH connection, install, import or policy change has been performed by the learner for this section. Public notes omit assessment responses, temporary endpoints and credentials. Next source topic: user and group management.
+Two conceptual responses and the practical acknowledgment (30 available XP each) supplied privately. The local module installation and loading exercise was verified; the online Gallery installation was blocked by DNS resolution failure and remains untested. Platform acceptance and earned XP not confirmed. Section 12 advancement is evidenced; previous acceptance not separately confirmed. Public notes omit exact assessment responses, temporary endpoints and credentials. Next source topic: user and group management.
 
 ## Learning aids
 
