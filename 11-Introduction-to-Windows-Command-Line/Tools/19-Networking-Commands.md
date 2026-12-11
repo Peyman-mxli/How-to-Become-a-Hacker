@@ -64,6 +64,32 @@ Test-WSMan checks the WSMan endpoint identity; it does not by itself establish a
 ### Assessment and scope
 
 Three conceptual questions, 90 available XP. Private answers supplied from the exact provided source; no mandatory practical or acknowledgment question. No new SSH connection, live commands, network changes, port scan, remote access setup or dependency installation executed for this section. The source explicitly says initial remote access setup is not required in this module. Optional read-only practice can use the assigned lab, one command at a time, with no changes to configuration. Public notes do not publish verbatim assessment responses, temporary endpoints, credentials or real interface identifiers. Platform acceptance and earned XP not independently confirmed. Next section: web interaction using PowerShell, exact source pending.
+## Essential networking field reference
+
+**High-priority study material:** [Cybersecurity ports and essential networking commands](../Guides/Essential-Cybersecurity-Ports-and-Networking-Commands.md). This guide includes the eleven core ports requested by the learner, additional enterprise ports, 33 prioritized commands, detailed output interpretation and practical troubleshooting.
+
+### First commands to remember
+
+```powershell
+whoami
+hostname
+ipconfig /all
+Get-NetAdapter
+Get-NetIPConfiguration
+Get-NetIPAddress -AddressFamily IPv4
+arp -a
+Get-NetNeighbor
+route print -4
+Get-NetRoute -AddressFamily IPv4
+nslookup example.com
+netstat -ano
+Get-NetTCPConnection -State Listen
+Test-NetConnection -ComputerName localhost -Port 22
+Get-Service -Name sshd,WinRM
+```
+
+These are read-only inspection or scoped diagnostic examples, not an instruction to execute every command. Use authorized endpoints only. A listening socket is not proof of remote reachability or protocol identity; do not change network settings on the interface carrying an active remote session.
+
 ## References
 Official Microsoft Learn documentation consulted December 11, 2026:
 - [NetTCPIP module](https://learn.microsoft.com/en-us/powershell/module/nettcpip/?view=windowsserver2019-ps)
