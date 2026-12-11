@@ -2,6 +2,35 @@
 
 This is the English-only continuity guide for the independent HTB Academy study portfolio. The root README and each module README are the authoritative progress records. Read them before resuming; the checkpoint below is a snapshot, not a substitute for current status.
 
+## Standing workflow and next-chat handoff — confirmed December 11, 2026
+
+The learner explicitly requested that this workflow continue in new chats without restarting completed lessons.
+
+**Resume point:** Module 11 — Introduction to Windows Command Line, **Section 20/23**. Read this file, the root README, and [Module 11 README](11-Introduction-to-Windows-Command-Line/README.md) on main. Section 19 and its [essential cybersecurity ports and networking commands supplement](11-Introduction-to-Windows-Command-Line/Guides/Essential-Cybersecurity-Ports-and-Networking-Commands.md) are documented and verified by exact GitHub readback. Section 19 has no mandatory practical; platform submission acceptance is not independently confirmed. Section 20 source has not been supplied yet. Do not invent its title, content, questions or answers. Ask for the actual lesson only if not already provided.
+
+### Standing teaching and execution rules
+
+1. Chat explanations are in Persian (Farsi) with original English technical terms, commands, parameters, questions, exact answer candidates, and example output. Explain the meaning of every important command and parameter, why it is used, how to interpret results, and common mistakes. Use concise diagrams, tables and useful interactive learning aids.
+2. Start each section from the actual supplied HTB content. Read the complete source including all questions. Preserve the source's terminology; distinguish supplemental knowledge and verified corrections from the original material. Use authoritative documentation for technical cross-checks when needed. Never invent an assessment answer or imply platform acceptance without evidence.
+3. In mandatory authorized labs, give one executable step at a time, in the correct shell (Windows PowerShell, CMD or WSL Ubuntu), explain it in Persian, and wait for actual learner output before treating the step as verified. Respect lab scope, permissions and the current assigned target; no unnecessary configuration changes, installations or destructive actions. Use free tools. Clearly label optional exercises and report failures/limitations honestly. Supply completion acknowledgment only after required practice is completed.
+4. GitHub documentation is entirely English. For each actual section create or update the numbered lesson, two useful supplemental guides, a command reference, an original eight-panel SVG, and a three-view offline interactive HTML where appropriate. Add extra high-priority field guides for important concepts when requested. Include parameters, safe examples, output interpretation, limitations, and authoritative references. Distinguish planned work from observed outcomes. Do not publish restricted HTB solutions, temporary endpoints, passwords, sensitive records or verbatim proprietary lesson text.
+5. Update the module README, root README and this workflow. Verify each written file by fetching it from main and comparing exact content. Link the relevant lesson and guide. Distinguish readback verification from runtime testing, documented sections from platform-confirmed completions, and available question XP from earned XP.
+6. At the end of a section present the English questions and exact private answers, label any pending practical or platform acceptance, summarize actual repository updates and progress, and identify the next actual section. At the end of a chat preserve a handoff here. In a new chat, continue from the newest verified checkpoint, without repeating completed work or asking for already available information.
+
+### Current checkpoint
+
+- Repository: Peyman-mxli/How-to-Become-a-Hacker; branch: main.
+- Module 11: 19/23 documented (82.61%); four sections remain.
+- Portfolio: 188 studied sections; 184 full lesson notes plus two assessment records.
+- Module 11: 60 guides/references, 152 visual panels, 58 offline views, 37 substantive responses plus five practical acknowledgments supplied (42 total), 1260 available question XP, not verified earned.
+- Section 17 registry exercise completed with final training key absence verified; Section 18 read-only event-log practical completed, 11/11 milestones; Section 19 conceptual questions supplied privately, no mandatory practical.
+- Nine modules/146 platform sections previously confirmed; Module 08 independent platform evidence remains pending. No new platform completion claim.
+- Next action: provide the actual Section 20/23 lesson and continue using the standing workflow.
+
+### Copyable new-chat prompt
+
+Continue my HTB Academy study project from Module 11 — Introduction to Windows Command Line, Section 20/23. Read STUDY-WORKFLOW.md, the root README and the Module 11 README in Peyman-mxli/How-to-Become-a-Hacker (main). Follow our established workflow: Persian explanations with English terminology and commands in chat, English-only GitHub notes, actual lesson source and exact private questions/answers, one practical command at a time with output verification, complete lesson/guides/command reference/learning aids, exact GitHub readback, updated indexes and truthful progress. Section 19 and its high-priority networking ports guide are already documented; do not repeat them. Continue from my next uploaded lesson. Keep the workflow and latest verified checkpoint for future chats.
+
 ## Active checkpoint — December 11, 2026
 
 **Section 19 supplemental high-priority reference — December 11, 2026:** Added [Essential Cybersecurity Ports and Networking Commands](11-Introduction-to-Windows-Command-Line/Guides/Essential-Cybersecurity-Ports-and-Networking-Commands.md) at learner request. Covers all eleven requested service ports and expanded enterprise/SOC port families, TCP/UDP/ICMP and addressing fundamentals, 33 prioritized CLI commands, detailed parameter/output interpretation, read-only diagnostic recipes, TCP state and PID correlation, event-log integration, change-control cautions, troubleshooting workflow and memorization practice. IANA and Microsoft Learn references checked. One additional guide (60 Module 11 guides/references total); assessment/section/visual/XP counts unchanged. No live command execution or configuration changes. New guide exact readback verified.
