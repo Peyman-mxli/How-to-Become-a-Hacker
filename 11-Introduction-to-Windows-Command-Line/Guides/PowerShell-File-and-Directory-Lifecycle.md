@@ -40,9 +40,9 @@ SOPs/
 
 The source asks for a four-line template containing a title placeholder, date placeholder, author and draft version. It uses New-Item to create each file and Add-Content to append the header; Get-Content (cat) reads it back. The Cyber Sec draft is subsequently renamed Infosec-SOP-draft.md. The source also demonstrates renaming five Desktop text files to Markdown using the object pipeline. Changing extensions does not convert file content or format.
 
-### Safe practice plan (not executed)
+### Original practice plan (historical; actual evidence below)
 
-Use an isolated, newly created user-owned directory, not existing real documents or Desktop files. Verify the actual location and check that the proposed practice root does not already exist before creation. Use a different unused directory if it exists. Commands below are examples for stepwise execution on the authorized target. No changes yet.
+Use an isolated, newly created user-owned directory, not existing real documents or Desktop files. Verify the actual location and check that the proposed practice root does not already exist before creation. Use a different unused directory if it exists. Commands below are examples for stepwise execution on the authorized target. This was the original plan; the verified execution is recorded below.
 
 ```powershell
 Get-Location
@@ -96,7 +96,67 @@ $_ is the current pipeline object; .Name is its filename. The regex escapes the 
 
 ### Cleanup plan
 
-Verify the intended file list first and delete only newly created training files. Use -LiteralPath and no -Force. Remove empty child folders only after file removal, then leave the training directory and remove the empty root. Verify Test-Path returns False for the exact root. If unexpected content appears, stop rather than recursively deleting it. The assessment requires actual create/edit/remove practice; do not mark completion until verified.
+Verify the intended file list first and delete only newly created training files. Use -LiteralPath and no -Force. Remove empty child folders only after file removal, then leave the training directory and remove the empty root. Verify Test-Path returns False for the exact root. If unexpected content appears, stop rather than recursively deleting it. The assessment requires actual create/edit/remove practice; verified evidence follows.
+
+## Verified practical — December 10, 2026
+
+### SSH connection recovery
+
+The original session became unresponsive when the assigned target changed. The learner returned to local Windows PowerShell, entered WSL2, observed the tun0 interface using ip -br addr, and successfully tested TCP port 22 against the new assigned endpoint with nc -zv -w 5. SSH authentication as the supplied lab account succeeded; hostname returned ICL-WIN11. Independent host-key verification was not evidenced. Temporary network addresses and credentials are excluded.
+
+### Creation and editing
+
+The learner verified the profile location and confirmed the training directory was absent (Test-Path False), then created and entered it. The first attempt to create three directories using -Name with an array failed with ParameterBindingException, CannotConvertArgument: -Name expects a single String. Using -Path (String[]) corrected the issue.
+
+```powershell
+Get-Location
+Test-Path -LiteralPath "$env:USERPROFILE\Documents\HTB-S14-Training"
+New-Item -ItemType Directory -Path "$env:USERPROFILE\Documents\HTB-S14-Training"
+Set-Location "$env:USERPROFILE\Documents\HTB-S14-Training"
+New-Item -ItemType Directory -Path "Physical Sec","Cyber Sec","Training"
+New-Item -ItemType File -Path "Readme.md","Physical Sec\Physical-Sec-draft.md","Cyber Sec\Cyber-Sec-draft.md","Training\Employee-Training-draft.md"
+Add-Content -Path "Readme.md","Physical Sec\Physical-Sec-draft.md","Cyber Sec\Cyber-Sec-draft.md","Training\Employee-Training-draft.md" -Value @'
+Title: Insert Document Title Here
+Date: 12/10/2026
+Author: Training user
+Version: 0.1 (Draft)
+'@
+Get-Content -Path "Readme.md","Physical Sec\Physical-Sec-draft.md","Cyber Sec\Cyber-Sec-draft.md","Training\Employee-Training-draft.md"
+Rename-Item -LiteralPath ".\Cyber Sec\Cyber-Sec-draft.md" -NewName "Infosec-SOP-draft.md"
+Get-ChildItem -LiteralPath ".\Cyber Sec"
+Copy-Item -LiteralPath ".\Readme.md" -Destination ".\Readme-copy.md"
+Compare-Object (Get-Content -LiteralPath ".\Readme.md") (Get-Content -LiteralPath ".\Readme-copy.md")
+Move-Item -LiteralPath ".\Readme-copy.md" -Destination ".\Training\Readme-copy.md"
+tree /F
+Set-Content -LiteralPath ".\Training\Readme-copy.md" -Value "Revised training draft"
+Get-Content -LiteralPath ".\Training\Readme-copy.md"
+Clear-Content -LiteralPath ".\Training\Readme-copy.md"
+Get-Item -LiteralPath ".\Training\Readme-copy.md"
+```
+
+The header author is generalized above. Actual output verified three subdirectories, four initially empty drafts and four copies of the four-line header. Renamed draft verified at 89 bytes. Tree confirmed the copied file in Training and absent from the root; the original remained. Compare-Object and Set-Content/readback were reported done, but their exact outputs were not supplied. No byte-level equality or exact revised text independently verified. Get-Item confirmed the copied file remained present at zero bytes following Clear-Content. Bulk extension rename was not performed.
+
+### Read-only NTFS inspection
+
+```powershell
+Get-Acl -LiteralPath ".\Readme.md"
+(Get-Acl -LiteralPath ".\Readme.md").Access | Format-Table IdentityReference,FileSystemRights,AccessControlType,IsInherited
+```
+
+Observed owner: BUILTIN\Administrators. Displayed ACEs for NT AUTHORITY\SYSTEM, BUILTIN\Administrators and the assigned domain user (generalized) each showed FullControl, Allow, IsInherited True. These entries apply to the observed file and are not evidence of domain administrator rights. No permission or ownership changes performed.
+
+### Cleanup
+
+```powershell
+Get-ChildItem -LiteralPath "$env:USERPROFILE\Documents\HTB-S14-Training" -Recurse -Force
+Remove-Item -LiteralPath ".\Readme.md",".\Cyber Sec\Infosec-SOP-draft.md",".\Physical Sec\Physical-Sec-draft.md",".\Training\Employee-Training-draft.md",".\Training\Readme-copy.md"
+Remove-Item -LiteralPath ".\Cyber Sec",".\Physical Sec",".\Training"
+cd ..
+Remove-Item -LiteralPath "$env:USERPROFILE\Documents\HTB-S14-Training"
+Test-Path -LiteralPath "$env:USERPROFILE\Documents\HTB-S14-Training"
+```
+
+Pre-deletion inventory showed exactly three child directories and five expected files (four 89-byte drafts plus zero-byte copy, totaling 356 bytes). The learner removed named items without -Recurse or -Force on deletion. Final Test-Path False verifies the training root is absent. The required create/edit/remove exercise is completed; all 12 summarized milestones performed, with the evidence limitations noted above. No unrelated files or permission modifications were targeted. Three assessment responses supplied privately; platform acceptance and earned XP unconfirmed.
 
 ## Further reading (official documentation links)
 - [FileSystem provider](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_filesystem_provider)
