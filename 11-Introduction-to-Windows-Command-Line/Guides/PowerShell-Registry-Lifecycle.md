@@ -1,10 +1,10 @@
 # PowerShell registry lifecycle
 
-## Commands and safe practical plan (not yet executed)
+## Original safe practical plan (historical; actual sequence below)
 
 The required assessment asks the learner to add and modify registry data on the assigned HTB target. The supplied login differs from the previous section. Use the assigned account and active endpoint; credentials and addresses are excluded here. The practice below uses an original current-user test key, not any existing application or startup configuration.
 
-First confirm the account and hostname, then inspect the Registry provider drives and test that the exact practice key does not exist. If the path exists, stop and choose a different unused path. Execute one command at a time and check the output before proceeding. These are planned commands only.
+First confirm the account and hostname, then inspect the Registry provider drives and test that the exact practice key does not exist. If the path exists, stop and choose a different unused path. Execute one command at a time and check the output before proceeding. These were planned commands, not the actual transcript.
 
 ```powershell
 whoami
@@ -55,7 +55,30 @@ Remove-Item -LiteralPath 'HKCU:\Software\HTB-S17-Training'
 Test-Path -LiteralPath 'HKCU:\Software\HTB-S17-Training'
 ```
 
-Expected final result False. No practical command has been verified yet. First conceptual answer in singular form was rejected by learner-provided screenshot; plural form suggested privately, acceptance not separately confirmed. Two conceptual answers supplied privately; practical acknowledgment pending. Source has three questions, 90 available XP, not confirmed earned. Next topic: event logs. No exact assessment answers, sensitive source examples or temporary credentials published.
+Expected final result False. This original plan is superseded by the actual practical below; optional DWORD and native-query exercises were not performed. First conceptual answer in singular form was rejected; corrected form supplied privately, acceptance not separately confirmed. 90 available XP, not confirmed earned. Public notes omit exact assessment responses, sensitive examples and temporary credentials. Next topic: event logs.
+
+## Actual practical — December 11, 2026
+
+The learner reported reconnecting to the assigned target using SSH. The PowerShell prompt and whoami output confirmed the assigned local training account on ICL-WIN11. No independent hostname command or host-key verification was supplied. Get-PSDrive -PSProvider Registry returned HKCU (HKEY_CURRENT_USER) and HKLM (HKEY_LOCAL_MACHINE); Used and Free fields were blank. Initial Test-Path -LiteralPath returned False for the isolated training key. New-Item returned the newly created key under HKEY_CURRENT_USER\Software with an empty Property column.
+
+```powershell
+Get-PSDrive -PSProvider Registry
+Test-Path -LiteralPath "HKCU:\Software\HTB-S17-Training"
+New-Item -Path "HKCU:\Software" -Name "HTB-S17-Training"
+Get-ItemPropertyValue -Path "HKCU:\Software\HTB-S17-Training" -Name "TrainingStatus"
+Set-ItemProperty -Path "HKCU:\Software\HTB-S17-Training" -Name "TrainingStatus" -Value "Completed"
+Get-ItemPropertyValue -Path "HKCU:\Software\HTB-S17-Training" -Name "TrainingStatus"
+Rename-ItemProperty -Path "HKCU:\Software\HTB-S17-Training" -Name "TrainingStatus" -NewName "CourseStatus"
+Get-ItemPropertyValue -Path "HKCU:\Software\HTB-S17-Training" -Name "CourseStatus"
+Remove-ItemProperty -Path "HKCU:\Software\HTB-S17-Training" -Name "CourseStatus"
+Test-Path "HKCU:\Software\HTB-S17-Training"
+Remove-Item -Path "HKCU:\Software\HTB-S17-Training"
+Test-Path "HKCU:\Software\HTB-S17-Training"
+```
+
+The creation of the named value is evidenced by the initial readback Draft; the exact creation command and its output were not supplied. The observed readbacks were Draft, Completed, and Completed (under the renamed CourseStatus value). Remove-ItemProperty returned without visible error; Test-Path True confirmed that the key remained after the named-value removal. An independent check of the removed value or pre-deletion inventory was not supplied. Remove-Item returned without visible error, and final Test-Path False confirmed the training key was absent. No -Force or -Recurse was used for deletion. No startup keys or existing configuration were targeted. The required add/modify exercise is complete. The actual route differed from the optional plan: no DWORD creation, native reg.exe query, or separate hostname command was evidenced. No new tool installation was needed. All three assessment responses supplied privately; platform acceptance and earned XP remain unconfirmed.
+
+
 
 ## Official references (verified December 10, 2026)
 - [Registry structure](https://learn.microsoft.com/en-us/windows/win32/sysinfo/structure-of-the-registry/)
