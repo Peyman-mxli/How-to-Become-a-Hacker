@@ -108,6 +108,10 @@ Test-WSMan checks the WSMan endpoint identity; it does not by itself establish a
 
 Three conceptual questions, 90 available XP. Private answers supplied from the exact provided source; no mandatory practical or acknowledgment question. No new SSH connection, live commands, network changes, port scan, remote access setup or dependency installation executed for this section. The source explicitly says initial remote access setup is not required in this module. Optional read-only practice can use the assigned lab, one command at a time, with no changes to configuration. Public notes do not publish verbatim assessment responses, temporary endpoints, credentials or real interface identifiers. Platform acceptance and earned XP not independently confirmed. Next section: web interaction using PowerShell, exact source pending.
 
+## Essential study reference — high priority
+
+[Essential Cybersecurity Ports and Networking Commands](Guides/Essential-Cybersecurity-Ports-and-Networking-Commands.md) expands the lesson with all eleven requested core ports, enterprise ports, prioritized commands, parameter explanations, diagnostic recipes, and troubleshooting. Read this supplement before progressing to advanced Windows and network-security modules.
+
 ## Learning aids
 
 ![Eight original panels](Assets/19-Windows-Networking.svg)
