@@ -37,9 +37,23 @@ The lesson's example users and domain values are illustrations, not the actual t
 
 Excessive privileges, unnecessary membership, nested groups and weak credentials increase exposure. Review access with least privilege, periodic entitlement review, account lifecycle management, strong authentication and logging. BloodHound is mentioned by the source as graph analysis of AD relationships; no collector deployment or privilege escalation is needed for this exercise.
 
-## Mandatory lab — pending
+## Mandatory lab — verified December 10, 2026
 
-The supplied Section 13 requires SSH as the newly specified training account, not the prior local training account. Use the active assigned Academy target, verify the session, check the ActiveDirectory module and query the requested given name using Get-ADUser with an exact equality filter. Display GivenName and Surname, and inspect the returned records. Do not guess a surname from source examples. No account or group modifications. Temporary IP, credentials, exact assessment answer and other unnecessary directory records are excluded from public documentation. The supplied target had 19 minutes remaining at upload; a replacement may be needed. No new connection or directory query has yet been verified. Two conceptual responses supplied privately; one live answer pending; 90 available question XP, acceptance unconfirmed. Section 13 advancement does not independently verify prior acceptance. Next topic: files, folders and other objects.
+The learner supplied a PowerShell prompt in the newly specified training account's profile, consistent with successful access; the actual SSH negotiation, hostname and independent host-key verification were not shown. The following read-only module inventory was executed:
+
+```powershell
+Get-Module -ListAvailable -Name ActiveDirectory
+```
+
+Observed: Manifest module ActiveDirectory version 1.0.1.0 under the WindowsPowerShell system Modules directory. No RSAT installation or module configuration change was needed.
+
+The learner then executed a targeted equality filter on GivenName and selected GivenName, Surname and SamAccountName using the object pipeline. The following equivalent example substitutes a fictional name for the assessment query:
+
+```powershell
+Get-ADUser -Filter 'GivenName -eq "Example"' | Select-Object GivenName,Surname,SamAccountName
+```
+
+The actual query returned exactly one matching directory user with a populated surname and account name. The learner-provided output verified the surname, and the answer was supplied privately. No account or group changes, privilege changes or RSAT installation were performed in the recorded practical. Temporary endpoint, credentials and exact assessment record are intentionally omitted. Three substantive responses supplied privately; 90 available question XP, platform acceptance and earned XP not confirmed. Next topic: files, folders and other objects.
 
 ## References
 - [Local accounts](https://learn.microsoft.com/en-us/windows/security/identity-protection/access-control/local-accounts)
