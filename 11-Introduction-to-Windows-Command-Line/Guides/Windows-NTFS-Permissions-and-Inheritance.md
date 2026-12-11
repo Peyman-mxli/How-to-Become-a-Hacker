@@ -25,6 +25,10 @@ Get-Acl -LiteralPath ".\Readme.md" | Select-Object Owner,AreAccessRulesProtected
 
 Owner identifies the owner; AreAccessRulesProtected indicates whether inheritance is protected; access rules show identity, rights, allow/deny and inherited status. Outputs depend on the host. No ACL modification, ownership changes or privilege escalation proposed. Use least privilege and authorized read-only review.
 
+## Verified lab ACL — December 10, 2026
+
+Get-Acl on the created Readme.md showed BUILTIN\\Administrators ownership. Expanded Access output showed three inherited Allow FullControl entries: SYSTEM, local Administrators and the assigned domain user. No permission/ownership modification. The file was subsequently removed as part of the verified isolated training-directory cleanup. These observations are not proof of domain administrator membership.
+
 ## Further reading (official documentation links)
 - [FileSystem provider](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_filesystem_provider)
 - [Get-ChildItem](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem)
