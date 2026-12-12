@@ -4,6 +4,10 @@ Module 12 | Section 4/22 | December 12, 2026
 
 [Module index](README.md) · [Parrot and distributions](Guides/ParrotOS-Distributions-and-Installation.md) · [Storage and encryption](Guides/Linux-Storage-Encryption-and-Recovery.md) · [APT and Git](Guides/APT-Git-and-Reproducible-Linux-Setup.md) · [All 29 tools explained](Tools/04-Linux-Security-Tool-Catalog.md) · [Command reference](Tools/04-Linux-Setup-Commands.md) · [Visual atlas](Assets/04-Linux.svg) · [Offline learning](Assets/04-Linux-Interactive.html)
 
+## Expanded individual tool training
+
+[Open all 29 individual chapters](Section-04-Linux-Tools/README.md). Each topic has its own directory, installation/verification guidance, mechanism, example, troubleshooting and official references. Shared synthetic lab fixtures and category index are included.
+
 ## Learning objectives
 Select an appropriate Linux distribution, plan a dedicated Parrot Security guest, distinguish storage allocation from encryption, manage packages and downloaded source, and design rollback/recovery. All examples are illustrative, for owned disposable training environments. No actual installation or graded lab required in supplied text.
 
