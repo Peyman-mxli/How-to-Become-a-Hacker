@@ -4,6 +4,10 @@ Module 12 | Section 3/22 | December 12, 2026
 
 [Module index](README.md) · [VirtualBox and virtual disks](Guides/VirtualBox-Virtual-Disk-and-Guest-Lab.md) · [Proxmox and nested virtualization](Guides/Proxmox-Nested-Virtualization-and-Resource-Planning.md) · [Command reference](Tools/03-Virtualization-Commands.md) · [Eight panels](Assets/03-Virtualization.svg) · [Three offline views](Assets/03-Virtualization-Interactive.html)
 
+## Expanded training library
+
+[Open the 25 dedicated topic chapters](Section-03-Virtualization/README.md). Includes separate operating-system guides, all five virtualization types, hypervisors, disks, guest integration and Proxmox topics with practical examples and official references. This is supplemental to the source lesson.
+
 ## Learning goals
 
 Understand abstraction, virtual hardware, host and guest roles, resource allocation, virtualization categories, VirtualBox disk formats and Proxmox management. Distinguish an illustrated installation from a required practical task.
