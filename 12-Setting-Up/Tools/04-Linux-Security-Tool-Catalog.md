@@ -1,6 +1,6 @@
 # All 29 Section 4 tool entries explained
 
-[Lesson](../04-Linux.md) · [APT guide](../Guides/APT-Git-and-Reproducible-Linux-Setup.md)
+[Lesson](../04-Linux.md) · [Complete individual tool training library](../Section-04-Linux-Tools/README.md) · [APT guide](../Guides/APT-Git-and-Reproducible-Linux-Setup.md)
 
 The source inventory is not an installation mandate. Examples are local version/help checks and concepts, not live assessments. Names may refer to binaries, packages or data sets; actual availability and release options vary. Each section uses approved owned systems only. Individual tool flags have not been runtime-tested.
 
