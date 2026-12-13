@@ -39,7 +39,7 @@ Started December 11, 2026. Learner interface confirms 22 sections and access to 
 
 ## Current progress
 
-17/22 documented (77.27%); 71 standard guides/references plus 25 virtualization and 29 Linux tool chapters (125 total, excluding indexes), 128 visual panels, 48 offline views. Section 11 question acceptance unverified; Section 17 no mandatory question or graded practical. Next actual Section 18/22.
+17/22 documented (77.27%); 71 standard guides/references plus 59 expanded chapters (130 total, excluding indexes), 136 visual panels, 51 offline views. Section 11 question acceptance unverified; Section 17 no mandatory question or graded practical. Next actual Section 18/22.
 
 Section 2: [Knowledge and secret management](Guides/Assessment-Knowledge-and-Secret-Management.md), [Cross-platform logging and evidence](Guides/Cross-Platform-Logging-and-Evidence.md), [Commands](Tools/02-Organization-Commands.md), [8 visual panels](Assets/02-Organization.svg), [3 offline views](Assets/02-Organization-Interactive.html).
 
@@ -83,3 +83,8 @@ Section 17: [Practical guide](Guides/Remote-Desktop-Authorized-Lab.md), [Securit
 
 
 **Module 12 Section 17 checkpoint — December 13, 2026:** Remote Desktop documented from supplied lesson: RDP/SSH, FreeRDP, RDesktop, RustDesk, NLA/TLS/H.264, package and credential handling, certificate verification, WSL2 and Windows workflows, consent, self-hosting, all listed RustDesk features, troubleshooting and seven optional exercises. Two guides and one command reference added; four new files exact-readback verified. No live tests, installations or remote sessions performed. Official links included but release-specific behavior not independently audited. No mandatory question or graded practical shown; +10 displayed, earned XP unverified. Module 12 17/22 documented (77.27%), 71 standard guides/references plus 25 virtualization and 29 Linux tool chapters (125 total excluding indexes), existing 128 panels and 48 offline views unchanged. Portfolio 209 studied sections, 204 full notes plus three assessment records. Next actual Section 18/22.
+
+
+**Section 17 expanded library — December 13, 2026:** Five standalone chapters (RDP, FreeRDP, RDesktop, RustDesk, Windows/WSL2 lab), master index, eight-panel SVG and three offline interactive views added; eight new files exact-readback verified. Official FreeRDP CLI, Ubuntu Noble package and RustDesk client/server references reviewed. Module 12 remains 17/22 documented; 71 standard guides plus 59 expanded chapters (130 total excluding indexes), 136 panels and 51 offline views. No runtime testing, installation, remote session or earned XP verification. Next actual Section 18/22.
+
+[Section 17 expanded library](Section-17-Remote-Desktop/README.md)
