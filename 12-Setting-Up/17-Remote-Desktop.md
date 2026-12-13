@@ -95,3 +95,6 @@ Timeout: verify assigned endpoint, VPN, route, firewall and service. Refused: ch
 - [Security guide](Guides/Remote-Desktop-Security-and-Troubleshooting.md)
 
 Source: learner-supplied HTB Section 17. Original notes, not a reproduction of course screenshots. No mandatory question or graded practical shown; +10 displayed, earned XP unverified. Examples not executed. Official links supplied for further reading, not a current release audit.
+
+## Expanded learning library
+[Five standalone chapters](Section-17-Remote-Desktop/README.md) · [Eight-panel visual atlas](Assets/17-Remote-Desktop.svg) · [Three offline interactive views](Assets/17-Remote-Desktop-Interactive.html)
