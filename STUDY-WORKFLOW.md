@@ -6,7 +6,7 @@ This is the English-only continuity guide for the independent HTB Academy study 
 
 The learner explicitly requested that this workflow continue in new chats without restarting completed lessons.
 
-**Resume point:** Module 12 — Setting Up, all 22/22 documented; await platform completion evidence and actual next module. Sections 1–22 read back from main (Section 20 verification scope below). Section 11 question acceptance not independently confirmed. Read root README and [Module 12 README](12-Setting-Up/README.md) on main. Module 11 complete. Optional practice in GitHub only. Preserve Windows security, WSL, Docker, HTB VPN, current shell, terminal and VS Code projects. Section 16 covers FZF, Eza, Bat and Btop, all source aliases and flags. No installation or configuration required. Await platform completion evidence and actual next module.
+**Resume point:** Module 13 — Introduction to Bash Scripting, Section 2/10 next. Section 1 documented from supplied excerpt; trailing source truncated, no mandatory question visible. Module 12 platform completion confirmed by share preview. Follow existing English GitHub and Persian chat workflow.
 
 ### Standing policy — fast chat, comprehensive GitHub teaching (December 11, 2026)
 
@@ -383,3 +383,7 @@ For every supplied lesson, cover every source concept, tool, application and com
 
 
 **Platform completion confirmation — December 13, 2026:** Learner supplied a Facebook share composer with HTB Academy link preview explicitly titled 'Completed Setting Up'. Module 12 completion confirmed by share-preview evidence; individual question submissions and earned XP not separately audited. All 22 sections documented. Recommended next module: Introduction to Bash Scripting (10 sections), subject to learner's actual path selection; await supplied Section 1. Preserve English-only GitHub and Persian chat workflow.
+
+
+**Module 13 Section 1 checkpoint — December 13, 2026:** Introduction to Bash Scripting started from learner-supplied Bourne Again Shell source. Covered execution modes, interpreter/process distinction, arguments, conditions, functions, loops, arithmetic, pipelines, DNS/WHOIS/CIDR/ping concepts and source menu flaws. Source reviewed statically; no public network queries/probing; original offline fixture only. Five expanded chapters, two guides, command reference, synthetic Bash script, eight visual panels and three offline views added. Fourteen new files retrieved from main; two exact-content checks, twelve header/length checks. No runtime test or installation. Source ends with truncated 'Se'; no mandatory question visible in provided excerpt. Module 13 1/10 documented; portfolio 215 studied sections, 210 full notes plus three assessment records. Module 12 platform completion confirmed by earlier share preview. Next actual Section 2/10, unless remaining Section 1 content/questions supplied.
+[Module 13 index](13-Introduction-to-Bash-Scripting/README.md)
