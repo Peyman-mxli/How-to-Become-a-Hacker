@@ -1,0 +1,1 @@
+{"local-lmstudio":{"display:name":"Local LM Studio","ai:apitype":"openai-chat","ai:model":"MODEL_ID","ai:endpoint":"http://127.0.0.1:1234/v1/chat/completions","ai:apitoken":"not-needed","ai:capabilities":[]}}
