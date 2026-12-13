@@ -1,0 +1,2 @@
+# CIDR source review
+Source combines DNS, registration lookup, address expansion and ping. Static findings: quoted wildcard literal, option 2 missing initialization, range overwritten, duplicate DNS queries, fragile text parsing, unquoted expansions, single-iteration while, registration scope not authorization, ICMP failure not proof of offline. /16 means 65,536 addresses; one-host example does not demonstrate full range iteration. Use original offline fixture rather than execute source against domain. No live networking.
