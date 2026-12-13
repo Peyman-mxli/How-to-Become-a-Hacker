@@ -24,7 +24,7 @@ Started December 11, 2026. Learner interface confirms 22 sections and access to 
 | [16 — Productivity Utilities](16-Productivity-Utilities.md) | Documented; no mandatory questions or graded practical; XP not visible |
 | [17 — Remote Desktop](17-Remote-Desktop.md) | Documented; no mandatory question or graded practical; +10 displayed, not verified earned |
 | [18 — Containers](18-Containers.md) · [10 expanded chapters](Section-18-Containers/README.md) | Documented; no mandatory questions or graded practical; +10 displayed, not verified earned |
-| 19 | Await actual source |
+| [19 — Isolation & Sandboxing](19-Isolation-and-Sandboxing.md) · [7 expanded chapters](Section-19-Isolation-and-Sandboxing/README.md) | Documented; one question (+20 available XP), answer supplied privately, acceptance pending; no mandatory live graded practical |
 | 20 | Await actual source |
 | 21 | Await actual source |
 | 22 | Await actual source |
@@ -39,7 +39,7 @@ Started December 11, 2026. Learner interface confirms 22 sections and access to 
 
 ## Current progress
 
-18/22 documented (81.82%); 74 standard guides/references plus 69 expanded chapters (143 total, excluding indexes), 144 visual panels, 54 offline views. Section 11 question acceptance unverified; Section 18 no mandatory question or graded practical. Next actual Section 19/22.
+19/22 documented (86.36%); 77 standard guides/references plus 76 expanded chapters (153 total, excluding indexes), 152 visual panels, 57 offline views. Sections 11 and 19 question acceptance unverified; no mandatory live graded practical in Section 19. Next actual Section 20/22.
 
 Section 2: [Knowledge and secret management](Guides/Assessment-Knowledge-and-Secret-Management.md), [Cross-platform logging and evidence](Guides/Cross-Platform-Logging-and-Evidence.md), [Commands](Tools/02-Organization-Commands.md), [8 visual panels](Assets/02-Organization.svg), [3 offline views](Assets/02-Organization-Interactive.html).
 
@@ -93,3 +93,8 @@ Section 17: [Practical guide](Guides/Remote-Desktop-Authorized-Lab.md), [Securit
 **Module 12 Section 18 checkpoint — December 13, 2026:** Containers documented from full supplied lesson: VM comparison, application/process isolation, namespaces/cgroups, images, LXC/LXD, Docker Engine/Desktop and all source installation commands, Vagrant/providers and historical Swarm topology, Kubernetes and Mesos, SaaS portability and scalability. Docker/Ubuntu/HashiCorp official references checked; corrected shared-kernel and user-account assumptions, historical LXC backend, VMware provider requirements, remote IEX bootstrap and WSL duplicate-engine/VirtualBox risks. Ten expanded chapters, two guides, command reference, eight panels and three offline views, optional Docker/LXC/LXD/Vagrant/Compose/Flask exercises authored. Seventeen new files exact-readback verified. No installations, builds, cluster changes, project changes or runtime tests. Mesos retirement and Kubernetes references linked; not all package releases, box availability or example dependencies independently audited. No mandatory question or graded practical; +10 displayed, earned XP unverified. Module 12 18/22 documented (81.82%); 74 standard guides/references plus 69 expanded chapters (143 total excluding indexes), 144 panels, 54 offline views. Portfolio 210 studied sections, 205 full notes plus three assessment records. Next actual Section 19/22.
 
 [Section 18 expanded library](Section-18-Containers/README.md)
+
+
+**Module 12 Section 19 checkpoint — December 13, 2026:** Isolation & Sandboxing documented from complete supplied lesson: isolation versus sandboxing, namespaces/seccomp, Firejail and PPA commands, profiles, Firetools GUI and RustDesk example, Kasm server installation, credentials, dashboard, registry, Brave/Parrot, RBI and session lifecycle. Ubuntu manuals and official Kasm requirements/install/FAQ reviewed; clarified shared-kernel limits, WSL/LXC discouraged, historical archive not verified, localhost semantics and persistent profile/log retention. Seven expanded chapters, two guides, command reference, eight panels and three offline views authored. Fourteen new files exact-readback verified. No installation, runtime test, server or host change, or suspicious link opened. One question (+20 available XP), answer supplied privately, acceptance unverified; no mandatory live graded practical. Module 12 19/22 documented (86.36%); 77 standard guides/references plus 76 expanded chapters (153 total excluding indexes), 152 panels, 57 offline views. Portfolio 211 studied sections, 206 full notes plus three assessment records. Next actual Section 20/22.
+
+[Section 19 expanded library](Section-19-Isolation-and-Sandboxing/README.md)
