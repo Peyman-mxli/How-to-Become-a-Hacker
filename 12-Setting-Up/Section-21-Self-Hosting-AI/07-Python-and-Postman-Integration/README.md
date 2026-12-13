@@ -1,0 +1,8 @@
+# Python and Postman integration
+
+Use a running loopback LM Studio server and a loaded model. First request GET http://127.0.0.1:1234/v1/models. Copy the actual model identifier. In Postman create POST http://127.0.0.1:1234/v1/chat/completions, Body > raw > JSON, Content-Type application/json. Use request.json from the API examples. Send and inspect HTTP status, choices[0].message.content and usage. Do not sync sensitive requests to cloud collections. If authentication is enabled, use approved private credentials.
+
+## Python
+The accompanying local_chat.py uses only Python standard library, discovers models, accepts exact model id and sends a bounded request. Run python local_chat.py MODEL_ID. No package installation or cloud API key required for an unauthenticated loopback server. If auth enabled use LM_STUDIO_TOKEN in process environment; avoid committing it. The script never executes generated text. HTTP errors indicate server response; URLError indicates connection or transport issue. A timeout may reflect slow CPU inference. Example output is not factual verification.
+
+Optional OpenAI SDK: in an isolated project venv install openai using python -m pip install openai, then OpenAI(base_url="http://127.0.0.1:1234/v1", api_key="lm-studio") for an unauthenticated compatible server; use real private local token if required. Pass actual model id and messages to client.chat.completions.create. SDK compatibility depends on installed version. No SDK installed. References https://lmstudio.ai/docs/developer/openai-compat/chat-completions and https://docs.python.org/3/library/urllib.request.html
