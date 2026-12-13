@@ -1,0 +1,7 @@
+# LM Studio Python SDK
+Install lmstudio in dedicated venv. It provides model handles, chat, completion, embedding and management APIs. SDK connection is distinct from raw OpenAI-compatible HTTP requests; consult SDK configuration for host/auth. Start local LM Studio, load model, use exact model identifier; current SDK reads LM_API_TOKEN when authentication configured. Do not publish token.
+
+Run python mycode.py MODEL_ID using accompanying script. import aliases library; llm selects handle; respond sends text; config temperature and maxTokens bound sampling/output; result.content is generated text. print writes stdout; Markdown may display as raw syntax. nvim mycode.py opens editor; i insert, Esc normal mode, :wq saves/quits. VS Code alternative: code mycode.py if CLI installed. Expected short explanation, not verified fact.
+
+Optional conversation: create lms.Chat with system message, add_user_message, respond, append assistant response using installed SDK documentation. For streaming use respond_stream and inspect documented fragment fields. Do not invoke agentic .act or tools for this simple exercise. Errors: missing module check interpreter, model not found check identifier, connection error check app/server, timeout or memory pressure use smaller model. Stop/unload afterward.
+References https://lmstudio.ai/docs/python ; https://lmstudio.ai/docs/python/llm-prediction/parameters ; https://lmstudio.ai/docs/python/getting-started/authentication
