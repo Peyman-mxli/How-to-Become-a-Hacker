@@ -23,7 +23,7 @@ Started December 11, 2026. Learner interface confirms 22 sections and access to 
 | [15 — The Code Editor](15-The-Code-Editor.md) | Documented; no mandatory questions or graded practical; XP not visible |
 | [16 — Productivity Utilities](16-Productivity-Utilities.md) | Documented; no mandatory questions or graded practical; XP not visible |
 | [17 — Remote Desktop](17-Remote-Desktop.md) | Documented; no mandatory question or graded practical; +10 displayed, not verified earned |
-| 18 | Await actual source |
+| [18 — Containers](18-Containers.md) · [10 expanded chapters](Section-18-Containers/README.md) | Documented; no mandatory questions or graded practical; +10 displayed, not verified earned |
 | 19 | Await actual source |
 | 20 | Await actual source |
 | 21 | Await actual source |
@@ -39,7 +39,7 @@ Started December 11, 2026. Learner interface confirms 22 sections and access to 
 
 ## Current progress
 
-17/22 documented (77.27%); 71 standard guides/references plus 59 expanded chapters (130 total, excluding indexes), 136 visual panels, 51 offline views. Section 11 question acceptance unverified; Section 17 no mandatory question or graded practical. Next actual Section 18/22.
+18/22 documented (81.82%); 74 standard guides/references plus 69 expanded chapters (143 total, excluding indexes), 144 visual panels, 54 offline views. Section 11 question acceptance unverified; Section 18 no mandatory question or graded practical. Next actual Section 19/22.
 
 Section 2: [Knowledge and secret management](Guides/Assessment-Knowledge-and-Secret-Management.md), [Cross-platform logging and evidence](Guides/Cross-Platform-Logging-and-Evidence.md), [Commands](Tools/02-Organization-Commands.md), [8 visual panels](Assets/02-Organization.svg), [3 offline views](Assets/02-Organization-Interactive.html).
 
@@ -88,3 +88,8 @@ Section 17: [Practical guide](Guides/Remote-Desktop-Authorized-Lab.md), [Securit
 **Section 17 expanded library — December 13, 2026:** Five standalone chapters (RDP, FreeRDP, RDesktop, RustDesk, Windows/WSL2 lab), master index, eight-panel SVG and three offline interactive views added; eight new files exact-readback verified. Official FreeRDP CLI, Ubuntu Noble package and RustDesk client/server references reviewed. Module 12 remains 17/22 documented; 71 standard guides plus 59 expanded chapters (130 total excluding indexes), 136 panels and 51 offline views. No runtime testing, installation, remote session or earned XP verification. Next actual Section 18/22.
 
 [Section 17 expanded library](Section-17-Remote-Desktop/README.md)
+
+
+**Module 12 Section 18 checkpoint — December 13, 2026:** Containers documented from full supplied lesson: VM comparison, application/process isolation, namespaces/cgroups, images, LXC/LXD, Docker Engine/Desktop and all source installation commands, Vagrant/providers and historical Swarm topology, Kubernetes and Mesos, SaaS portability and scalability. Docker/Ubuntu/HashiCorp official references checked; corrected shared-kernel and user-account assumptions, historical LXC backend, VMware provider requirements, remote IEX bootstrap and WSL duplicate-engine/VirtualBox risks. Ten expanded chapters, two guides, command reference, eight panels and three offline views, optional Docker/LXC/LXD/Vagrant/Compose/Flask exercises authored. Seventeen new files exact-readback verified. No installations, builds, cluster changes, project changes or runtime tests. Mesos retirement and Kubernetes references linked; not all package releases, box availability or example dependencies independently audited. No mandatory question or graded practical; +10 displayed, earned XP unverified. Module 12 18/22 documented (81.82%); 74 standard guides/references plus 69 expanded chapters (143 total excluding indexes), 144 panels, 54 offline views. Portfolio 210 studied sections, 205 full notes plus three assessment records. Next actual Section 19/22.
+
+[Section 18 expanded library](Section-18-Containers/README.md)
