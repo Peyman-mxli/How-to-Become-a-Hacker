@@ -25,7 +25,7 @@ Started December 11, 2026. Learner interface confirms 22 sections and access to 
 | [17 — Remote Desktop](17-Remote-Desktop.md) | Documented; no mandatory question or graded practical; +10 displayed, not verified earned |
 | [18 — Containers](18-Containers.md) · [10 expanded chapters](Section-18-Containers/README.md) | Documented; no mandatory questions or graded practical; +10 displayed, not verified earned |
 | [19 — Isolation & Sandboxing](19-Isolation-and-Sandboxing.md) · [7 expanded chapters](Section-19-Isolation-and-Sandboxing/README.md) | Documented; one question (+20 available XP), answer supplied privately, acceptance pending; no mandatory live graded practical |
-| 20 | Await actual source |
+| [20 — HTTP Utilities](20-HTTP-Utilities.md) · [9 expanded chapters](Section-20-HTTP-Utilities/README.md) | Documented; no mandatory question or graded practical; +10 displayed, not verified earned |
 | 21 | Await actual source |
 | 22 | Await actual source |
 
@@ -39,7 +39,7 @@ Started December 11, 2026. Learner interface confirms 22 sections and access to 
 
 ## Current progress
 
-19/22 documented (86.36%); 77 standard guides/references plus 76 expanded chapters (153 total, excluding indexes), 152 visual panels, 57 offline views. Sections 11 and 19 question acceptance unverified; no mandatory live graded practical in Section 19. Next actual Section 20/22.
+20/22 documented (90.91%); 80 standard guides/references plus 85 expanded chapters (165 total, excluding indexes), 160 visual panels, 60 offline views. Sections 11 and 19 question acceptance unverified; no mandatory live graded practical in Section 20. Next actual Section 21/22.
 
 Section 2: [Knowledge and secret management](Guides/Assessment-Knowledge-and-Secret-Management.md), [Cross-platform logging and evidence](Guides/Cross-Platform-Logging-and-Evidence.md), [Commands](Tools/02-Organization-Commands.md), [8 visual panels](Assets/02-Organization.svg), [3 offline views](Assets/02-Organization-Interactive.html).
 
@@ -98,3 +98,8 @@ Section 17: [Practical guide](Guides/Remote-Desktop-Authorized-Lab.md), [Securit
 **Module 12 Section 19 checkpoint — December 13, 2026:** Isolation & Sandboxing documented from complete supplied lesson: isolation versus sandboxing, namespaces/seccomp, Firejail and PPA commands, profiles, Firetools GUI and RustDesk example, Kasm server installation, credentials, dashboard, registry, Brave/Parrot, RBI and session lifecycle. Ubuntu manuals and official Kasm requirements/install/FAQ reviewed; clarified shared-kernel limits, WSL/LXC discouraged, historical archive not verified, localhost semantics and persistent profile/log retention. Seven expanded chapters, two guides, command reference, eight panels and three offline views authored. Fourteen new files exact-readback verified. No installation, runtime test, server or host change, or suspicious link opened. One question (+20 available XP), answer supplied privately, acceptance unverified; no mandatory live graded practical. Module 12 19/22 documented (86.36%); 77 standard guides/references plus 76 expanded chapters (153 total excluding indexes), 152 panels, 57 offline views. Portfolio 211 studied sections, 206 full notes plus three assessment records. Next actual Section 20/22.
 
 [Section 19 expanded library](Section-19-Isolation-and-Sandboxing/README.md)
+
+
+**Module 12 Section 20 checkpoint — December 13, 2026:** HTTP Utilities documented from supplied lesson: HTTP methods, headers, payloads, authentication, automation, downloads/uploads, Curlie, Postman, Posting, pipx and supporting cURL/HTTPie. Official Curlie, Postman, Posting and pipx references checked; corrected Curlie dependency interpretation, remote installer trust, Postman signed-out limitations and Posting 3 standalone versus Posting 2 pipx installation. Nine expanded chapters, two guides, command reference, local Python API fixture, eight visual panels and three offline views added. Seventeen new files read back from main; five exact-content comparisons performed, twelve existence/content header checks performed. No runtime tests, tool installations or live API requests. No mandatory question or graded practical shown; +10 displayed, earned XP unverified. Module 12 20/22 documented (90.91%); 80 standard guides/references plus 85 expanded chapters (165 total excluding indexes), 160 visual panels, 60 offline views. Portfolio 212 studied sections, 207 full notes plus three assessment records. Next actual Section 21/22.
+
+[Section 20 expanded library](Section-20-HTTP-Utilities/README.md)
