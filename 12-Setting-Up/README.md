@@ -26,7 +26,7 @@ Started December 11, 2026. Learner interface confirms 22 sections and access to 
 | [18 — Containers](18-Containers.md) · [10 expanded chapters](Section-18-Containers/README.md) | Documented; no mandatory questions or graded practical; +10 displayed, not verified earned |
 | [19 — Isolation & Sandboxing](19-Isolation-and-Sandboxing.md) · [7 expanded chapters](Section-19-Isolation-and-Sandboxing/README.md) | Documented; one question (+20 available XP), answer supplied privately, acceptance pending; no mandatory live graded practical |
 | [20 — HTTP Utilities](20-HTTP-Utilities.md) · [9 expanded chapters](Section-20-HTTP-Utilities/README.md) | Documented; no mandatory question or graded practical; +10 displayed, not verified earned |
-| 21 | Await actual source |
+| [21 — Self Hosting AI](21-Self-Hosting-AI.md) · [9 expanded chapters](Section-21-Self-Hosting-AI/README.md) | Documented; no mandatory questions or graded practical; XP not visible |
 | 22 | Await actual source |
 
 ## Learning resources
@@ -39,7 +39,7 @@ Started December 11, 2026. Learner interface confirms 22 sections and access to 
 
 ## Current progress
 
-20/22 documented (90.91%); 80 standard guides/references plus 85 expanded chapters (165 total, excluding indexes), 160 visual panels, 60 offline views. Sections 11 and 19 question acceptance unverified; no mandatory live graded practical in Section 20. Next actual Section 21/22.
+21/22 documented (95.45%); 83 standard guides/references plus 94 expanded chapters (177 total, excluding indexes), 168 visual panels, 63 offline views. Sections 11 and 19 question acceptance unverified; no mandatory live graded practical in Section 21. Next actual Section 22/22.
 
 Section 2: [Knowledge and secret management](Guides/Assessment-Knowledge-and-Secret-Management.md), [Cross-platform logging and evidence](Guides/Cross-Platform-Logging-and-Evidence.md), [Commands](Tools/02-Organization-Commands.md), [8 visual panels](Assets/02-Organization.svg), [3 offline views](Assets/02-Organization-Interactive.html).
 
@@ -103,3 +103,8 @@ Section 17: [Practical guide](Guides/Remote-Desktop-Authorized-Lab.md), [Securit
 **Module 12 Section 20 checkpoint — December 13, 2026:** HTTP Utilities documented from supplied lesson: HTTP methods, headers, payloads, authentication, automation, downloads/uploads, Curlie, Postman, Posting, pipx and supporting cURL/HTTPie. Official Curlie, Postman, Posting and pipx references checked; corrected Curlie dependency interpretation, remote installer trust, Postman signed-out limitations and Posting 3 standalone versus Posting 2 pipx installation. Nine expanded chapters, two guides, command reference, local Python API fixture, eight visual panels and three offline views added. Seventeen new files read back from main; five exact-content comparisons performed, twelve existence/content header checks performed. No runtime tests, tool installations or live API requests. No mandatory question or graded practical shown; +10 displayed, earned XP unverified. Module 12 20/22 documented (90.91%); 80 standard guides/references plus 85 expanded chapters (165 total excluding indexes), 160 visual panels, 60 offline views. Portfolio 212 studied sections, 207 full notes plus three assessment records. Next actual Section 21/22.
 
 [Section 20 expanded library](Section-20-HTTP-Utilities/README.md)
+
+
+**Module 12 Section 21 checkpoint — December 13, 2026:** Self Hosting AI documented from supplied lesson: local LLM privacy/offline tradeoffs, inference versus fine-tuning, hardware/quantization, LM Studio Windows/Linux installation, Hugging Face discovery, Llama/Gemma examples, source three modes versus current UI, model loading, Developer server, Curlie and local API. Official LM Studio requirements/offline/modes/API/CLI and Qwen GGUF sources checked. Nine expanded chapters, two guides, command reference, Python client and JSON request fixture, eight panels and three offline views authored; eighteen new files exact-readback verified. No install, model download, inference, benchmark, API call, fine-tuning or project changes. No mandatory question or graded practical shown; XP not visible. Module 12 21/22 documented (95.45%); 83 standard guides/references plus 94 expanded chapters (177 total excluding indexes), 168 visual panels, 63 offline views. Portfolio 213 studied sections, 208 full notes plus three assessment records. Next actual Section 22/22.
+
+[Section 21 expanded library](Section-21-Self-Hosting-AI/README.md)
