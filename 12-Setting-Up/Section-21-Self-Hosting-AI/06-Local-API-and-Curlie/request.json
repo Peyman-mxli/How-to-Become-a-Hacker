@@ -1,0 +1,1 @@
+{"model":"REPLACE_WITH_RETURNED_MODEL_ID","messages":[{"role":"user","content":"Explain HTTP GET in one sentence."}],"temperature":0.2,"max_tokens":100,"stream":false}
