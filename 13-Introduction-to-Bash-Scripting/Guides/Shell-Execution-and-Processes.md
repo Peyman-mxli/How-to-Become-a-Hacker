@@ -1,0 +1,2 @@
+# Shell execution and processes
+Bash builtins run within shell, external commands typically launch processes; pipelines may run subshells. Shebang chooses interpreter on direct execution; bash file ignores shebang for interpreter selection; sh may reject Bash extensions. Use bash -n, quote variables, inspect status immediately. WSL Linux shell differs from PowerShell. Do not type angle bracket placeholders. See expanded chapters.
