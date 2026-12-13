@@ -27,7 +27,7 @@ Started December 11, 2026. Learner interface confirms 22 sections and access to 
 | [19 — Isolation & Sandboxing](19-Isolation-and-Sandboxing.md) · [7 expanded chapters](Section-19-Isolation-and-Sandboxing/README.md) | Documented; one question (+20 available XP), answer supplied privately, acceptance pending; no mandatory live graded practical |
 | [20 — HTTP Utilities](20-HTTP-Utilities.md) · [9 expanded chapters](Section-20-HTTP-Utilities/README.md) | Documented; no mandatory question or graded practical; +10 displayed, not verified earned |
 | [21 — Self Hosting AI](21-Self-Hosting-AI.md) · [9 expanded chapters](Section-21-Self-Hosting-AI/README.md) | Documented; no mandatory questions or graded practical; XP not visible |
-| 22 | Await actual source |
+| [22 — AI in the Terminal](22-AI-in-the-Terminal.md) · [7 expanded chapters](Section-22-AI-in-the-Terminal/README.md) | Documented; no mandatory questions or graded practical; +10 displayed, not verified earned |
 
 ## Learning resources
 
@@ -39,7 +39,7 @@ Started December 11, 2026. Learner interface confirms 22 sections and access to 
 
 ## Current progress
 
-21/22 documented (95.45%); 83 standard guides/references plus 94 expanded chapters (177 total, excluding indexes), 168 visual panels, 63 offline views. Sections 11 and 19 question acceptance unverified; no mandatory live graded practical in Section 21. Next actual Section 22/22.
+22/22 documented (100%); 86 standard guides/references plus 101 expanded chapters (187 total, excluding indexes), 176 visual panels, 66 offline views. Sections 11 and 19 question acceptance unverified; no mandatory live graded practical in Section 22. Await HTB completion evidence.
 
 Section 2: [Knowledge and secret management](Guides/Assessment-Knowledge-and-Secret-Management.md), [Cross-platform logging and evidence](Guides/Cross-Platform-Logging-and-Evidence.md), [Commands](Tools/02-Organization-Commands.md), [8 visual panels](Assets/02-Organization.svg), [3 offline views](Assets/02-Organization-Interactive.html).
 
@@ -108,3 +108,8 @@ Section 17: [Practical guide](Guides/Remote-Desktop-Authorized-Lab.md), [Securit
 **Module 12 Section 21 checkpoint — December 13, 2026:** Self Hosting AI documented from supplied lesson: local LLM privacy/offline tradeoffs, inference versus fine-tuning, hardware/quantization, LM Studio Windows/Linux installation, Hugging Face discovery, Llama/Gemma examples, source three modes versus current UI, model loading, Developer server, Curlie and local API. Official LM Studio requirements/offline/modes/API/CLI and Qwen GGUF sources checked. Nine expanded chapters, two guides, command reference, Python client and JSON request fixture, eight panels and three offline views authored; eighteen new files exact-readback verified. No install, model download, inference, benchmark, API call, fine-tuning or project changes. No mandatory question or graded practical shown; XP not visible. Module 12 21/22 documented (95.45%); 83 standard guides/references plus 94 expanded chapters (177 total excluding indexes), 168 visual panels, 63 offline views. Portfolio 213 studied sections, 208 full notes plus three assessment records. Next actual Section 22/22.
 
 [Section 21 expanded library](Section-21-Self-Hosting-AI/README.md)
+
+
+**Module 12 Section 22 checkpoint — December 13, 2026:** AI in the Terminal documented from supplied lesson: venv and activation, pip/Neovim, LM Studio SDK and structured output, Wave historical presets versus current modes, Warp installation/AI and current plan distinctions, cross-platform reproducibility and keyboard workflow. Official LM Studio, Wave and Warp docs checked; current Wave uses full endpoint in waveai.json, older presets deprecated; Warp custom inference and Enterprise managed BYOLLM are distinct, localhost eligibility/cost not established. Seven expanded chapters, two guides, command reference, two Python examples, JSON mode template, two read-only inventory scripts, eight panels and three offline views authored. Nineteen new files exact-readback verified. No runtime test, installation, inference or settings changes. No mandatory question or graded practical; +10 displayed, earned XP unverified. Module 12 22/22 documented (100%); 86 standard guides/references plus 101 expanded chapters (187 total excluding indexes), 176 visual panels, 66 offline views. Portfolio 214 studied sections, 209 full notes plus three assessment records. HTB platform completion and Sections 11/19 question acceptance remain unverified. Next: Mark Complete and provide completion evidence; then supply actual next module.
+
+[Section 22 expanded library](Section-22-AI-in-the-Terminal/README.md)
