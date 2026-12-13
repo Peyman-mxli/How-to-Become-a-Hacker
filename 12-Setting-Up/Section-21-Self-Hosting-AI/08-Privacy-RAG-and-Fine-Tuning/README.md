@@ -1,0 +1,7 @@
+# Privacy, RAG and fine-tuning
+
+Local inference can process data without a remote inference provider once runtime and weights are downloaded. Model discovery requires network access; external tools, MCP, remote endpoints or plugins may send data elsewhere. Check actual settings, keep firewall and OS controls enabled, protect local chat histories and logs.
+
+RAG retrieves relevant document chunks and provides them as input context. It does not normally modify weights. Embedding models map text into vectors used for similarity retrieval; retrieval can miss facts and documents may contain prompt injections. LM Studio supports local document chat; verify selected model and retrieval behavior. Optional exercise: create a synthetic text file with a fictional service name and port, attach in local chat, ask model to quote the relevant line, verify manually. No private documents needed.
+
+Fine-tuning updates weights or adapters using training examples. LoRA trains low-rank adapters; QLoRA combines quantized base weights with adapter training. Training requires more resources than inference, data rights, validation and careful export. LM Studio is not a general training suite. On limited laptop hardware prefer prompting or RAG first; no fine-tuning installation recommended. Distinguish model weights, chat history and retrieval index. References https://lmstudio.ai/docs/app/offline and https://huggingface.co/docs/peft/
