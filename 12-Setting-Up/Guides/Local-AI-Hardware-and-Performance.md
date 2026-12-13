@@ -1,0 +1,3 @@
+# Local AI hardware and performance
+
+Choose model by actual available memory, runtime compatibility, license, task and latency. Weight memory lower bound is parameters × bits/8; actual GGUF size, KV cache and overhead differ. Start with 1–3B Q4, context 2048–4096, modest output on previously reported 15.35 GB RAM and Ryzen 5 5500U. CPU fallback is reasonable; AMD shared GPU support depends on runtime/driver. Do not assume CUDA or dedicated VRAM. Check Task Manager, compare prompt evaluation and generation latency, stop if memory pressure rises. A 7B model may fit but is not guaranteed fast. No benchmark performed. [Hardware chapter](../Section-21-Self-Hosting-AI/02-Hardware-and-Quantization/README.md).
