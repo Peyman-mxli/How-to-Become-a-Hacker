@@ -1,3 +1,7 @@
 # Module 13 — Introduction to Bash Scripting
-Progress: 1/10 documented; platform acceptance not verified. [Section 01 — Bourne Again Shell](01-Bourne-Again-Shell.md) | [Expanded library](Section-01-Bash-Fundamentals/README.md) | [Portfolio](../README.md)
-Next: actual Section 2/10. English original notes; optional exercises only.
+Progress: 2/10 documented; platform acceptance not verified. [Section 01 — Bourne Again Shell](01-Bourne-Again-Shell.md) | [Expanded library](Section-01-Bash-Fundamentals/README.md) | [Portfolio](../README.md)
+Next: actual Section 3/10. English original notes; optional exercises only.
+
+**Module 13 Section 2 checkpoint — December 15, 2026:** Conditional Execution documented: shebang, if/elif/else/fi, special variables, argument count, numeric validation, Base64, GNU wrapping, command substitution, word splitting and wc character counts. Original supplied exercise executed in isolated Linux; private answer verified by execution and supplied in chat, platform acceptance pending. Five expanded chapters, two guides, command reference, two original offline scripts, eight visual panels and three offline views added. Fourteen new files retrieved and checked for content headers/length, not exact-compared. No learner-side changes or public example runtime tests. Module 13 2/10 documented; 16 guides/chapters, 16 visual panels, six offline views. Portfolio 216 studied sections, 211 full notes plus three assessment records. Question +30 and section +15 displayed, earned XP unverified. Next actual Section 3/10 after submission.
+
+[Section 02 — Conditional Execution](02-Conditional-Execution.md) | [Expanded library](Section-02-Conditional-Execution/README.md)
