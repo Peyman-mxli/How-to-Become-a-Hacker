@@ -6,7 +6,7 @@ This is the English-only continuity guide for the independent HTB Academy study 
 
 The learner explicitly requested that this workflow continue in new chats without restarting completed lessons.
 
-**Resume point:** Module 13 — Introduction to Bash Scripting, Section 2/10 next. Section 1 documented from supplied excerpt; trailing source truncated, no mandatory question visible. Module 12 platform completion confirmed by share preview. Follow existing English GitHub and Persian chat workflow.
+**Resume point:** Module 13 — Introduction to Bash Scripting, Section 3/10 next. Sections 1–2 documented; Section 2 private answer execution-verified, platform acceptance pending. Follow existing English GitHub and Persian chat workflow.
 
 ### Standing policy — fast chat, comprehensive GitHub teaching (December 11, 2026)
 
@@ -387,3 +387,6 @@ For every supplied lesson, cover every source concept, tool, application and com
 
 **Module 13 Section 1 checkpoint — December 13, 2026:** Introduction to Bash Scripting started from learner-supplied Bourne Again Shell source. Covered execution modes, interpreter/process distinction, arguments, conditions, functions, loops, arithmetic, pipelines, DNS/WHOIS/CIDR/ping concepts and source menu flaws. Source reviewed statically; no public network queries/probing; original offline fixture only. Five expanded chapters, two guides, command reference, synthetic Bash script, eight visual panels and three offline views added. Fourteen new files retrieved from main; two exact-content checks, twelve header/length checks. No runtime test or installation. Source ends with truncated 'Se'; no mandatory question visible in provided excerpt. Module 13 1/10 documented; portfolio 215 studied sections, 210 full notes plus three assessment records. Module 12 platform completion confirmed by earlier share preview. Next actual Section 2/10, unless remaining Section 1 content/questions supplied.
 [Module 13 index](13-Introduction-to-Bash-Scripting/README.md)
+
+
+**Module 13 Section 2 checkpoint — December 15, 2026:** Conditional Execution documented: shebang, if/elif/else/fi, special variables, argument count, numeric validation, Base64, GNU wrapping, command substitution, word splitting and wc character counts. Original supplied exercise executed in isolated Linux; private answer verified by execution and supplied in chat, platform acceptance pending. Five expanded chapters, two guides, command reference, two original offline scripts, eight visual panels and three offline views added. Fourteen new files retrieved and checked for content headers/length, not exact-compared. No learner-side changes or public example runtime tests. Module 13 2/10 documented; 16 guides/chapters, 16 visual panels, six offline views. Portfolio 216 studied sections, 211 full notes plus three assessment records. Question +30 and section +15 displayed, earned XP unverified. Next actual Section 3/10 after submission.
