@@ -1,0 +1,2 @@
+# Conditional validation
+A shell condition succeeds when command exit status is zero. Numeric test rejects non-integer input; else can be reached for equality or invalid input, so validate independently. Use quoted variables, check count first, bounded numeric regex, explicit equality, stderr diagnostics and nonzero errors. Do not confuse string comparisons with numeric tests. Nested if and multiple elif branches are allowed. See numeric.sh and source lesson.
