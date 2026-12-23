@@ -18,3 +18,11 @@
 | [Offline interactive classroom](interactive.html) | Download and open in browser; GitHub may display source |
 
 Optional practice is not a graded requirement. All examples use documentation addresses. No paid services, sensitive captures or exact restricted assessment answers are included.
+
+## Additional worked practice and assessment
+
+- [Worked examples, in separate topic folders](Extra-Examples/README.md)
+- [Original practice exam](Review-and-Exam/Exam.md)
+- [Explained model answers and reasoning](Review-and-Exam/Answer-Key.md)
+
+Optional, original material; no HTB XP or platform completion is implied.
