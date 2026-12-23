@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advanced Wireshark — offline classroom</title>
+<style>:root{font-family:system-ui,sans-serif;color:#162235;background:#f4f6f9}body{max-width:950px;margin:35px auto;padding:0 20px}section{background:white;padding:22px;margin:18px 0;border:1px solid #ccd7e2;border-radius:12px}h1{font-size:1.8rem}h2{font-size:1.25rem}label{display:block;margin:10px 0}input,select,button{font:inherit;padding:7px}input{max-width:130px}button{color:white;background:#174c77;border:0;border-radius:5px;cursor:pointer}output{display:block;min-height:2em;background:#eef4fa;padding:12px;margin:12px 0;white-space:pre-wrap}.note{color:#46576b}code{background:#eef1f5;padding:2px}</style></head>
+<body><h1>Advanced Wireshark</h1><p>Three offline learning views. Original fictional values, no network connection or PCAP parser.</p>
+<section><h2>1. Conversation volume</h2><p>Calculate bidirectional bytes and average bit rate over the specified duration.</p>
+<label>A → B bytes <input id="a" type="number" min="0" step="1" value="500"></label>
+<label>B → A bytes <input id="b" type="number" min="0" step="1" value="9500"></label>
+<label>Duration (seconds) <input id="duration" type="number" min="0.001" step="any" value="10"></label>
+<button id="rate">Calculate</button><output id="rateout" aria-live="polite"></output></section>
+<section><h2>2. Segment reconstruction</h2><p>Arrival order: offset 4 = work, offset 0 = net, offset 3 = hyphen, identical repeat offset 0 = net. Select a condition and reconstruct by offset.</p>
+<label>Scenario <select id="mode"><option value="normal">Complete + duplicate</option><option value="gap">Missing offset 3</option><option value="conflict">Conflicting offset 3</option></select></label>
+<button id="assemble">Reconstruct</button><output id="streamout" aria-live="polite"></output></section>
+<section><h2>3. Passive FTP data port</h2><p>Convert the two port bytes in a classic IPv4 PASV response into a numeric port. This does not connect to the port.</p>
+<label>High octet <input id="hi" type="number" min="0" max="255" step="1" value="195"></label>
+<label>Low octet <input id="lo" type="number" min="0" max="255" step="1" value="80"></label>
+<button id="port">Calculate port</button><output id="portout" aria-live="polite"></output></section>
+<p class="note">The source capture, decoder context, filters and actual evidence must be recorded independently.</p>
+<script>
+"use strict";
+const get=id=>document.getElementById(id);
+const val=id=>get(id).value.trim()===""?NaN:Number(get(id).value);
+const out=(id,s)=>{get(id).textContent=s};
+function rate(){
+ const a=val("a"),b=val("b"),duration=val("duration");
+ if(!Number.isSafeInteger(a)||!Number.isSafeInteger(b)||a<0||b<0||!Number.isSafeInteger(a+b)||!Number.isFinite(duration)||duration<=0||!Number.isFinite((a+b)*8/duration)){
+  out("rateout","Enter nonnegative whole byte counts and a positive duration.");return;
+ }
+ out("rateout","Total: "+(a+b)+" bytes; average: "+((a+b)*8/duration).toFixed(2)+" bit/s.");
+}
+function assemble(){
+ const mode=get("mode").value;
+ const segments=[[4,"work"],[0,"net"],[0,"net"]];
+ if(mode!=="gap")segments.push([3,"-"]);
+ if(mode==="conflict")segments.push([3,"+"]);
+ const bytes=Array(8).fill(null);let duplicate=0,conflict=false;
+ for(const [offset,data] of segments)for(let i=0;i<data.length;i++){
+  const pos=offset+i;
+  if(bytes[pos]===null)bytes[pos]=data[i];
+  else if(bytes[pos]===data[i])duplicate++;
+  else conflict=true;
+ }
+ if(conflict){out("streamout","Conflict: overlapping bytes disagree. No definitive reconstruction.");return;}
+ if(bytes.includes(null)){out("streamout","Incomplete: "+bytes.map(x=>x??"?").join("")+". Missing bytes are unknown.");return;}
+ out("streamout","Reconstructed: "+bytes.join("")+"; "+duplicate+" duplicate bytes ignored.");
+}
+function port(){
+ const hi=val("hi"),lo=val("lo");
+ if(![hi,lo].every(x=>Number.isInteger(x)&&x>=0&&x<=255)){out("portout","Both octets must be integers from 0 to 255.");return;}
+ const p=hi*256+lo;out("portout",p===0?"Port 0 is not a usable negotiated listener.":hi+" × 256 + "+lo+" = "+p+". Correlate with the separate data connection.");
+}
+get("rate").addEventListener("click",rate);get("assemble").addEventListener("click",assemble);get("port").addEventListener("click",port);
+rate();assemble();port();
+</script></body></html>
