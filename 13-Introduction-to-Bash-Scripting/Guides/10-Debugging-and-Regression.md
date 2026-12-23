@@ -1,0 +1,9 @@
+# Field guide — Debugging and regression tests
+Use a test matrix: zero arguments, one argument, quoted space, empty value and excess arguments. Distinguish validation of count from validation of content. Record exit status immediately and stdout/stderr separately. The local debug.sh intentionally permits an empty label if exactly one argument is given; reject emptiness separately if your interface requires it. Check branches, array boundaries and loop termination; assert expected output rather than relying on status alone. A quoted wildcard in case can produce an unmatched branch even when syntax succeeds; reproduce with synthetic input. Functions may hide errors behind a final successful printf; return explicit status. A pipeline may return the last stage status unless pipefail is enabled. set -e has exceptions and is not a substitute for explicit error handling; -u changes unset-variable behavior. Run optional ShellCheck static analysis and tests after changes. For UniTrack use a mock local report rather than production data or commands. Test results: Bash 5.2.37; syntax checks 0, incomplete if 2, missing argument 1, valid argument 0, selective trace 0; false | true status 0 without pipefail and 1 with it. No installation or production changes.
+## References
+- [GNU Bash — the set builtin](https://www.gnu.org/software/bash/manual/html_node/The-Set-Builtin.html)
+- [GNU Bash — Bash variables](https://www.gnu.org/software/bash/manual/html_node/Bash-Variables.html)
+- [GNU Bash reference manual](https://www.gnu.org/software/bash/manual/bash.html)
+- [Linux Documentation Project — Debugging Bash scripts](https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_03.html)
+- [ShellCheck project and installation](https://github.com/koalaman/shellcheck)
+- [Ubuntu Noble ShellCheck manual](https://manpages.ubuntu.com/manpages/noble/man1/shellcheck.1.html)
