@@ -1,0 +1,5 @@
+# Timing measurements versus root cause
+
+[Deep dives](../README.md)
+
+In a simple sequential model DNS duration = response minus query, TCP establishment duration = final ACK minus SYN, TLS interval = observed end minus start if visible, application response interval = first response minus request. Web browsing often overlaps these phases, caches results and reuses sessions; summed durations may exceed wall-clock or leave gaps. Retransmissions, duplicate ACKs and zero windows are diagnostic signals, not proof of malicious behavior; packet loss, capture loss and offload can mimic anomalies. A long response interval includes network transit, server work, queuing and client/observation effects. Use consistent capture clocks, compare repeated controlled samples, check browser DevTools timings and authorized endpoint/service/network logs. Record what is visible, what is unknown and what next test would discriminate hypotheses. An incomplete capture without an ACK or response must not be scored as zero delay. The provided CSV model is fictional and sequential; it cannot infer root cause.
