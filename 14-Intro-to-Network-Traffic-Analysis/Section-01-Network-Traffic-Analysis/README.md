@@ -20,3 +20,11 @@ This independent classroom expands the supplied introductory theory with safe, f
 | [Three-view interactive classroom](interactive.html) | Download and open locally in a browser; GitHub may show source instead of executing HTML |
 
 The fixture and interactive examples are synthetic. Never publish real captures, assessment answers, student records, VPN profiles or temporary endpoints. No paid service or live network activity is required.
+
+## Additional worked practice and assessment
+
+- [Worked examples, in separate topic folders](Extra-Examples/README.md)
+- [Original practice exam](Review-and-Exam/Exam.md)
+- [Explained model answers and reasoning](Review-and-Exam/Answer-Key.md)
+
+Optional, original material; no HTB XP or platform completion is implied.
