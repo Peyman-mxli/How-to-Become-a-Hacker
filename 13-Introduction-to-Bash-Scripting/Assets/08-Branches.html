@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bash branches — offline classroom</title>
+<style>body{font:16px system-ui;background:#101820;color:#eef2f5;max-width:800px;margin:32px auto;padding:0 20px}section{background:#1d2c39;padding:20px;border-radius:12px;margin:18px 0}h1,h2{color:#a7db72}input,select{font:inherit;padding:8px;max-width:100%}pre{white-space:pre-wrap;background:#101820;padding:12px}label{display:block;margin:8px 0}</style>
+<h1>Bash case: offline simulator</h1><p>These three models illustrate control flow only; no Bash, network or system commands run.</p>
+<section><h2>1. Dispatch a menu choice</h2><label>Choice <input id="choice" value="3"></label><label><input type="checkbox" id="fail"> Simulate summary failure</label><pre id="menu" aria-live="polite"></pre></section>
+<section><h2>2. Literal or wildcard</h2><label>Word <input id="word" value="unknown"></label><pre id="pattern" aria-live="polite"></pre></section>
+<section><h2>3. Terminators</h2><p>First pattern: d* (word: demo). Next pattern: nomatch. Final pattern: *o.</p><label>First terminator <select id="term"><option>;;</option><option>;&amp;</option><option>;;&amp;</option></select></label><pre id="result" aria-live="polite"></pre></section>
+<script>
+const $=id=>document.getElementById(id);
+function render(){const c=$('choice').value, fail=$('fail').checked;let msg;
+if(c==='1'||c==='3'){msg=fail?'Summary failed | status 7':'Local summary'+(c==='3'?'\\nLocal details':'')+' | status 0'}
+else if(c==='2')msg='Local details | status 0';else if(c==='q'||c==='Q')msg='Exit | status 0';else msg='Invalid option | status 2';
+$('menu').textContent=msg.replaceAll('\\n','\n');
+$('pattern').textContent='Quoted "*" match: '+($('word').value==='*')+'\nUnquoted * match: true';
+$('result').textContent=$('term').value===';;'?'first':$('term').value===';&'?'first\nforced':'first\nmatched';}
+document.querySelectorAll('input,select').forEach(x=>x.addEventListener('input',render));render();
+</script></html>
