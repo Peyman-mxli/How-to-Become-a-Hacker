@@ -27,3 +27,12 @@ Original English-only resources for authorized local training. Required learner 
 ## Optional offline practice
 
 Download the Python generator into a private directory. Run `python3 generate_mixed_pcap.py mixed.pcap` using Python 3.11+; no network I/O or third-party packages. The fictional fixture contains five TCP frames (port 8080 on the responder), two IPv4 ICMP echo frames, two UDP frames (port 9000 on the responder), and inert payloads HELLO/PING/PONG. Run `tcpdump -nn -r mixed.pcap` and the example BPFs in chapters 3–4. Expected total 9; TCP 5; UDP 2; ICMP 2. Run `python3 verify_mixed_pcap.py mixed.pcap` to validate the original fixture with an independent binary parser (not a BPF engine). Check SHA-256 before and after reading. If tool not installed use approved package installation or inspect the Python source; do not claim runtime results without running it. Remove generated disposable files only.
+
+## Additional worked practice and assessment
+
+- [Worked examples, in separate topic folders](Extra-Examples/README.md)
+- [Original practice exam](Review-and-Exam/Exam.md)
+- [Explained model answers and reasoning](Review-and-Exam/Answer-Key.md)
+- [Technical deep dives](Deep-Dives/README.md)
+
+Optional, original material; no HTB XP or platform completion is implied.
