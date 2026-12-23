@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ethical assessment classroom</title>
+<style>body{font:16px system-ui;color:#182c3d;background:#eef4f7;margin:0}main{max-width:960px;margin:auto;padding:24px}h1{font-size:1.8rem}h2{font-size:1.25rem}section{background:white;border:1px solid #c8d8e0;border-radius:12px;padding:20px;margin:18px 0}fieldset{border:0;padding:10px 0}label{display:block;margin:8px 0}select{padding:8px;border:1px solid #91a7b4;border-radius:6px;background:white;max-width:100%}output{display:block;background:#e7f3f0;border-left:5px solid #266b62;padding:15px;white-space:pre-wrap}small{color:#475a66}input[type=checkbox]{margin-right:8px}</style></head>
+<body><main><h1>Ethical assessment classroom</h1><p>Three independent fictional decision views. No connections, accounts, tracking or real evidence. A local model cannot grant authorization.</p>
+<section><h2>1. Scope and safety decision</h2><label>Asset <select id="asset"><option value="yes">Approved</option><option value="unknown">Unknown</option><option value="no">Excluded</option></select></label><label>Method <select id="method"><option value="yes">Approved</option><option value="unknown">Unknown</option><option value="no">Denied</option></select></label><label>Window <select id="window"><option value="yes">Active</option><option value="unknown">Unconfirmed</option><option value="no">Expired</option></select></label><label><input id="impact" type="checkbox">Service or participant impact observed</label><label><input id="unexpected" type="checkbox">Unexpected sensitive information observed</label><output id="decision" aria-live="polite"></output></section>
+<section><h2>2. Minimum-evidence review</h2><p>Select items for a fictional public educational summary. Only synthetic examples and original diagrams are suitable here.</p><label><input id="synthetic" type="checkbox" checked>Invented test-account result</label><label><input id="diagram" type="checkbox" checked>Original architecture diagram</label><label><input id="raw" type="checkbox">Confidential original report</label><label><input id="secret" type="checkbox">Access token</label><label><input id="graded" type="checkbox">Private graded response</label><output id="release" aria-live="polite"></output></section>
+<section><h2>3. Evidence confidence and retention</h2><label><input id="observed" type="checkbox">Controlled synthetic outcome observed</label><label><input id="policy" type="checkbox">Expected policy and scope recorded</label><label><input id="retest" type="checkbox">Independent authorized retest completed</label><label><input id="expiry" type="checkbox">Approved retention trigger reached</label><label><input id="hold" type="checkbox">Retention hold or unresolved obligation</label><output id="confidence" aria-live="polite"></output></section>
+<p><small>Fictional model only. Real decisions require appropriate owner authorization, judgment, applicable agreements and privacy obligations.</small></p></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+function decide(asset,method,window,impact,unexpected){
+  if(impact)return "STOP — observed impact; escalate through the approved contact.";
+  if(unexpected)return "STOP — unexpected sensitive information; halt further collection and escalate.";
+  if([asset,method,window].includes("no"))return "DENY — a required permission is explicitly absent.";
+  if([asset,method,window].includes("unknown"))return "PAUSE — obtain written clarification before proceeding.";
+  return "PROCEED within fictional scope — maintain all safeguards; this is not real authorization.";
+}
+function releaseReview(synthetic,diagram,raw,secret,graded){
+  if(raw||secret||graded)return "BLOCK — restricted or sensitive material selected. Remove it from publication and preserve authorized custody.";
+  if(!synthetic&&!diagram)return "Nothing selected for public release.";
+  return "Candidate for public review: "+Number(synthetic)+ " synthetic result, "+Number(diagram)+" original diagram. Confirm content and metadata before release.";
+}
+function evidenceReview(observed,policy,retest,expiry,hold){
+  const state=observed&&policy?(retest?"Controlled outcome plus independent retest recorded.":"Controlled observation recorded; retest pending."):"Candidate or insufficient evidence; no confirmed finding.";
+  const retention=hold?"Disposition on hold; escalate to responsible owner.":expiry?"Retention trigger reached; verify approved disposition and all relevant copies.":"Retention trigger not reached; protect authorized evidence.";
+  return state+"\n"+retention+(retest&&!(observed&&policy)?"\nInconsistent selection: retest alone does not supply missing original evidence.":"");
+}
+function update(){
+  $("decision").textContent=decide($("asset").value,$("method").value,$("window").value,$("impact").checked,$("unexpected").checked);
+  $("release").textContent=releaseReview(...["synthetic","diagram","raw","secret","graded"].map(x=>$(x).checked));
+  $("confidence").textContent=evidenceReview(...["observed","policy","retest","expiry","hold"].map(x=>$(x).checked));
+}
+document.querySelectorAll("select,input").forEach(el=>el.addEventListener("change",update));update();
+</script></body></html>

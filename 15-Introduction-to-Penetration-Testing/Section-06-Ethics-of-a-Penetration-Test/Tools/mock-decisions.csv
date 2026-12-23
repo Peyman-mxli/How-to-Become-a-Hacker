@@ -1,0 +1,8 @@
+id,asset,method,window,impact,data
+E01,yes,yes,yes,no,synthetic
+E02,unknown,yes,yes,no,synthetic
+E03,yes,yes,yes,yes,synthetic
+E04,yes,yes,yes,no,unexpected
+E05,no,yes,yes,no,synthetic
+E06,yes,yes,unknown,no,synthetic
+E07,yes,yes,yes,no,minimal-approved
