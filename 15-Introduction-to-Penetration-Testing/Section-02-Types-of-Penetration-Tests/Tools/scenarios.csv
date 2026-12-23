@@ -1,0 +1,7 @@
+case_id,knowledge,perspective,expected,observed
+S01,black,external,deny,deny
+S02,gray,external,allow,allow
+S03,white,external,deny,allow
+S04,black,internal,deny,deny
+S05,gray,internal,deny,
+S06,white,internal,allow,
