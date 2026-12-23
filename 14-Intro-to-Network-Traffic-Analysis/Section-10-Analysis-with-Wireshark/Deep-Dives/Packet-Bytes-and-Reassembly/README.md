@@ -1,0 +1,5 @@
+# Packet bytes and reassembly
+
+[Deep dives](../README.md)
+
+Wireshark dissectors interpret bytes in a link-layer context. A classic Ethernet frame without tags has 14-byte Ethernet header, IPv4 header length derives from IHL and TCP header length from data offset. In the Section 9 synthetic fixture frame 13, the TCP header starts at offset 34 decimal; its source port 51001 is two bytes c7 39, destination port 80 is 00 50. Big-endian network order means 0xc739 = 51001. Application starts at offset 54 and bytes 47 45 54 20 correspond to GET plus space. TCP can split data or retransmit segments; a reassembled message is not necessarily contained in one frame or contiguous in the original packet file. Wireshark secondary data source tabs can show reassembled or decrypted data. Validate which tab is selected, captured versus reported frame length, protocol assumptions, checksum offload and truncation. Without authorized key material, encrypted payloads cannot generally be interpreted as plaintext.
