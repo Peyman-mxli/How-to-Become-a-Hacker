@@ -28,4 +28,4 @@ Capture-time BPF expressions constrain which frames enter a saved file; offline 
 
 ## Checkpoint
 
-Theory and practice instructions documented. Actual learner tasks pending (0/5); first command requested is executable lookup. Nine answer candidates independently cross-checked with matching course discussions and official manuals, to be supplied privately after required practical work. No score or platform completion claimed.
+Theory and practice instructions documented. Actual learner tasks pending (0/5); first command requested is executable lookup. Nine answer candidates independently cross-checked with matching course discussions and official manuals, now supplied privately with individual copy buttons; acceptance pending. No score or platform completion claimed.
