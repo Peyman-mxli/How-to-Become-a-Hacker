@@ -2,7 +2,7 @@
 
 [Portfolio](../README.md) | [Study workflow](../STUDY-WORKFLOW.md)
 
-Progress: 7/15 documented (46.67%); Section 7 actual practical pending (0/5 verified). Latest numerical HTB evidence 26.67% on Section 5 page; Section 6 answer acceptance not separately audited.
+Progress: 8/15 documented (53.33%); Section 7 actual practical pending (0/5 verified). Latest numerical HTB evidence 26.67% on Section 5 page; Section 6 answer acceptance not separately audited.
 
 | Section | Lesson | Expanded resource |
 |---|---|---|
@@ -13,6 +13,7 @@ Progress: 7/15 documented (46.67%); Section 7 actual practical pending (0/5 veri
 | 05 | [Analysis in Practice](05-Analysis-in-Practice.md) | [Classroom](Section-05-Analysis-in-Practice/README.md) |
 | 06 | [Tcpdump Fundamentals](06-Tcpdump-Fundamentals.md) | [Classroom](Section-06-Tcpdump-Fundamentals/README.md) |
 | 07 | [Fundamentals Lab](07-Fundamentals-Lab.md) | [Classroom](Section-07-Fundamentals-Lab/README.md) |
+| 08 | [Tcpdump Packet Filtering](08-Tcpdump-Packet-Filtering.md) | [Classroom](Section-08-Tcpdump-Packet-Filtering/README.md) |
 
 ## Section 1 checkpoint — December 22, 2026
 
@@ -45,3 +46,6 @@ Next: Mark Complete & Next in HTB; supply the actual Section 2/15. Do not infer 
 | 5 | [Examples](Section-05-Analysis-in-Practice/Extra-Examples/README.md) | [Exam](Section-05-Analysis-in-Practice/Review-and-Exam/Exam.md) | [Explained answers](Section-05-Analysis-in-Practice/Review-and-Exam/Answer-Key.md) |
 | 6 | [Examples](Section-06-Tcpdump-Fundamentals/Extra-Examples/README.md) | [Exam](Section-06-Tcpdump-Fundamentals/Review-and-Exam/Exam.md) | [Explained answers](Section-06-Tcpdump-Fundamentals/Review-and-Exam/Answer-Key.md) |
 | 7 | [Examples](Section-07-Fundamentals-Lab/Extra-Examples/README.md) | [Exam](Section-07-Fundamentals-Lab/Review-and-Exam/Exam.md) | [Explained answers](Section-07-Fundamentals-Lab/Review-and-Exam/Answer-Key.md) |
+| 8 | [Examples](Section-08-Tcpdump-Packet-Filtering/Extra-Examples/README.md) | [Exam](Section-08-Tcpdump-Packet-Filtering/Review-and-Exam/Exam.md) | [Explained answers](Section-08-Tcpdump-Packet-Filtering/Review-and-Exam/Answer-Key.md) |
+
+**Module 14 Section 8 checkpoint — December 23, 2026:** Tcpdump Packet Filtering documented from the complete learner-supplied lesson: host, src/dst, net/CIDR, protocol names and numbers, port/portrange, inclusive length filters, AND/OR/NOT grouping, capture-time versus offline selection, output formatting, absolute/relative TCP sequence values, ASCII/hex, line buffering, pipelines, and TCP flag masks. Official tcpdump/libpcap manuals, IANA and RFC 9293 checked. Corrected dst spelling, byte index versus protocol number, inclusive boundaries, equal AND/OR precedence, port versus application, output versus stored bytes, lowercase -l versus -L, 32-bit TCP numbers and SYN including SYN-ACK. Three answer candidates independently corroborated by authoritative semantics and supplied privately with individual copy buttons; no platform acceptance or earned XP claimed (120 question XP and 20 section XP available). No separate mandatory live lab in Section 8; prior required Section 7 practical still pending 0/5. Added eight technical chapters, one command reference, eight SVG panels, three interactive views, five separate worked-example folders, 12 original exam questions with explained marking and three deep-dive topic folders. All 25 new files exact-readback verified; local relative links and SVG XML checked, existing synthetic fixture generated and independently verified (nine frames/627 bytes; checksums, direction, length and flag counts), JavaScript syntax and simulated-DOM views passed. Actual tcpdump command execution not tested (binary absent), live capture and browser rendering not performed. Module 14 8/15 documented (53.33%), 72 standard guides/references, 64 panels, 24 offline views, five existing PCAP generators and prior analysis tools, 72 original review questions, 15 worked-example folders and six deep dives across eight classrooms. 36 private answer candidates total, acceptance pending; last numeric HTB evidence 26.67% on Section 5. Portfolio 232 studied sections, 227 full lesson notes plus three assessment records. Twelve prior completed modules/201 module-confirmed sections unchanged. Next submit Section 8 answers and supply actual Section 9/15; outstanding Section 7 required lab begins with executable lookup, work through verified output. Stay in the current chat until Section 15/15.
