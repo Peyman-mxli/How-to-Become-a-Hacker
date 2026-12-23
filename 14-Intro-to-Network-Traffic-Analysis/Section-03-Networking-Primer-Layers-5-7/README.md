@@ -19,3 +19,11 @@
 | [Interactive classroom](interactive.html) | Three offline views (download and open locally) |
 
 No tools need to be installed for mandatory theoretical questions; use existing free tools for optional practice. This classroom does not reproduce proprietary screenshots, disclose credentials or publish an exact assessment key.
+
+## Additional worked practice and assessment
+
+- [Worked examples, in separate topic folders](Extra-Examples/README.md)
+- [Original practice exam](Review-and-Exam/Exam.md)
+- [Explained model answers and reasoning](Review-and-Exam/Answer-Key.md)
+
+Optional, original material; no HTB XP or platform completion is implied.
