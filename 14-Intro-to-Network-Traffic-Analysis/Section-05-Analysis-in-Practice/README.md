@@ -25,3 +25,11 @@ Original optional English-only resources. No live capture or external systems re
 ## Optional offline lab
 
 Download raw case.csv and analyze_case.py into the same private folder. Use Python 3.11+; no installation beyond Python and no packages or network access. Run `python3 analyze_case.py case.csv` in WSL or `python analyze_case.py case.csv` in PowerShell. Expected: one GET-only event, one HTTP response observed, one FTP completion reply, and gaps 300, 302, 299 seconds (mean 300.33). These fictional log rows cannot prove bytes arrived or processes ran. Validate by reading the rows and calculating intervals independently. Try an invalid timestamp in a copy and confirm rejection. Delete disposable copies only.
+
+## Additional worked practice and assessment
+
+- [Worked examples, in separate topic folders](Extra-Examples/README.md)
+- [Original practice exam](Review-and-Exam/Exam.md)
+- [Explained model answers and reasoning](Review-and-Exam/Answer-Key.md)
+
+Optional, original material; no HTB XP or platform completion is implied.
