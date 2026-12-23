@@ -1,0 +1,9 @@
+test_id,reference,status,evidence_or_reason
+M-01,PTES pre-engagement,observed,DEMO-SCOPE
+M-02,NIST planning,observed,DEMO-PLAN
+M-03,WSTG v4.2 authorization,planned,
+M-04,WSTG v4.2 sessions,observed,DEMO-SESSION
+M-05,ATTACK T1078 defensive review,inconclusive,DEMO-MISSING-LOG
+M-06,PTES reporting,observed,DEMO-REPORT
+M-07,WSTG v4.2 API,planned,
+M-08,Physical site review,excluded,DEMO-OUT-OF-SCOPE
