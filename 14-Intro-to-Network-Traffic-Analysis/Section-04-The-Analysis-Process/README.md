@@ -31,3 +31,11 @@ python3 --version
 python3 compare_flows.py baseline.csv observed.csv --ratio 3 --min-bytes 1000
 ```
 Expected: two NEW findings (workstation peer flows), one INCREASE finding (backup target, 4.50x), and top sender .100 at 900000 bytes. Workstation .10 totals 162000 bytes; .11 totals 41000; .12 totals 52000. The script compares a single window, not a statistical production baseline. The ratio is a configurable demonstration threshold. No network interface is accessed, no dependencies beyond Python standard library and no elevated privilege. Change the threshold and validate the aggregate. Save a fictional ticket listing alternative hypotheses and missing evidence. Delete only disposable output when finished; input files are untouched.
+
+## Additional worked practice and assessment
+
+- [Worked examples, in separate topic folders](Extra-Examples/README.md)
+- [Original practice exam](Review-and-Exam/Exam.md)
+- [Explained model answers and reasoning](Review-and-Exam/Answer-Key.md)
+
+Optional, original material; no HTB XP or platform completion is implied.
