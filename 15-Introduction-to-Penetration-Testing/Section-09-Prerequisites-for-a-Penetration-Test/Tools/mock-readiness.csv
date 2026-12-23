@@ -1,0 +1,10 @@
+gate,status,evidence
+authorization,pass,AUTH-DEMO-01
+scope,pass,SCOPE-DEMO-01
+technical_context,pending,
+communication,pass,COMMS-DEMO-01
+environment,pass,ENV-DEMO-01
+recovery,fail,RESTORE-DEMO-GAP
+reporting,pass,REPORT-DEMO-01
+liability,pending,
+confidentiality,pending,
