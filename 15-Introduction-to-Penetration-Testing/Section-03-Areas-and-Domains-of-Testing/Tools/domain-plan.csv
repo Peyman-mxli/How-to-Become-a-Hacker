@@ -1,0 +1,10 @@
+case_id,primary,related,scope,expected,observed
+D01,network,wireless,authorized,deny,deny
+D02,web,mobile,authorized,allow,allow
+D03,mobile,web,authorized,deny,allow
+D04,cloud,software,authorized,deny,deny
+D05,physical,,authorized,allow,allow
+D06,wireless,network,authorized,deny,
+D07,software,web,authorized,deny,
+D08,web,cloud,authorized,allow,
+D09,cloud,,excluded,deny,
