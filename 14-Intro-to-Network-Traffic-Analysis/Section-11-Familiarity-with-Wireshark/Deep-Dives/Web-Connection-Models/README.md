@@ -1,0 +1,5 @@
+# Browser connection models and encrypted visibility
+
+[Deep dives](../README.md)
+
+A web page can fetch many independent resources from content delivery networks, redirect targets and services. HTTP/1.1 may reuse connections or use several parallel TCP flows. HTTP/2 multiplexes request streams over a connection; HTTP/3 multiplexes using QUIC over UDP, with TLS integrated. One TCP stream is not one page, and one HTTP stream is not necessarily a distinct transport connection. DNS may be cached or encrypted; HTTPS can be enforced by browser policies or redirects. TLS and QUIC usually hide paths, headers, response statuses and bodies; metadata such as IPs, ports, timing and certain handshake fields may remain visible, but encrypted SNI/ECH and proxies can obscure more. Without authorized decryption, report only observable fields. Do not disable TLS verification or bypass HTTPS protections. The original Section 9 PCAP is cleartext HTTP/DNS for learning, not a representative modern browser capture.
