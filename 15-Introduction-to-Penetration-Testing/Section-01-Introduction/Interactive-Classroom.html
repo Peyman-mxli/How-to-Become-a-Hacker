@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Penetration testing — introductory workshop</title><style>
+:root{color-scheme:light;font-family:system-ui,sans-serif;color:#172e43;background:#f3f6fa}body{margin:0}main{max-width:960px;margin:auto;padding:32px 20px}h1{font-size:clamp(1.65rem,4vw,2.35rem);line-height:1.2}h2{margin-top:0;font-size:1.35rem}p{line-height:1.6}.panel{background:#fff;border:1px solid #ccd8e4;border-radius:14px;margin:16px 0;padding:22px}label{display:block;font-weight:650;margin:12px 0 6px}select,input{font:inherit;width:100%;box-sizing:border-box;padding:10px;border:1px solid #9aafc2;border-radius:6px;color:#14293d;background:white}.output{margin-top:16px;padding:14px;border-left:4px solid #25746a;background:#e6f3f1;line-height:1.5;min-height:36px}.ratings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}small{color:#435c70;font-size:.9rem}a{color:#175e86}@media(max-width:480px){.ratings{grid-template-columns:1fr}}
+</style></head><body><main>
+<h1>Introduction to penetration testing</h1><p>Use original fictional scenarios to make scope, evidence and priority decisions. No network connection or real test is performed.</p>
+<section class="panel"><h2>Scope decision</h2><p>Consider staging authorized, production excluded, and vendor access unapproved.</p><label for="scope">Proposed action</label><select id="scope"></select><div class="output" id="scope-output" aria-live="polite">Approved staging with seeded records can be within scope.</div></section>
+<section class="panel"><h2>Evidence status</h2><p>Determine what a finding actually establishes.</p><label for="evidence">Available evidence</label><select id="evidence"></select><div class="output" id="ev-output" aria-live="polite">A version banner is a candidate, not confirmed exploitability.</div></section>
+<section class="panel"><h2>Teaching risk matrix</h2><p>Choose ordinal classroom ratings from 1 (low) to 5 (high).</p><div class="ratings"><div><label for="likelihood">Likelihood</label><input id="likelihood" type="number" min="1" max="5" step="1" value="4"></div><div><label for="impact">Impact</label><input id="impact" type="number" min="1" max="5" step="1" value="5"></div></div><div class="output" id="risk-output" aria-live="polite">20 / 25 — illustrative score only.</div><p><small>Choose priority using actual severity, scope, business context, evidence and owner decisions. Thresholds are illustrative, not official.</small></p></section>
+<p><a href="README.md">Return to classroom index</a></p><noscript><p>JavaScript is disabled; use the static examples and review questions instead.</p></noscript>
+<script>const scenarios=[["Read seeded records on approved staging within the test window","approved","Named staging asset, allowed fictional data and permitted time."],["Follow a production link and test the production login","stop","Production is outside scope; a link does not authorize testing."],["Request an explicit scope amendment for a newly discovered vendor service","clarify","Do not test until the appropriate owner approves the specific service and activities."],["Continue the test after unexpected real personal information appears","stop","Stop, notify the designated contact and follow retention/handling instructions."]];
+const scopeResult = (i) => scenarios[i][1] + ": " + scenarios[i][2];
+const evidence = [
+["Version banner alone","Candidate. Verify deployed build and patch applicability."],
+["Authorized dummy role test: expected deny, observed allow","Confirmed behavior for this tested case; wider impact remains unverified."],
+["Patch ticket closed, no retest","Remediation reported; effectiveness pending actual retest."],
+["Authorized retest: unwanted access denied, permitted access works","Tested case verified fixed; coverage stays limited to retest conditions."]
+];
+const evidenceResult = (i) => evidence[i][1];
+function risk(l,i){const n=Number(l),m=Number(i);if(!Number.isInteger(n)||!Number.isInteger(m)||n<1||n>5||m<1||m>5)throw Error("Use integer ratings 1 to 5.");const p=n*m;return {score:p,label:p>=16?"Higher review priority":p>=8?"Intermediate review priority":"Lower review priority"};}
+function fill(select,rows){rows.forEach((row,i)=>{const o=document.createElement("option");o.value=i;o.textContent=row[0];select.append(o);});}
+const scope=document.getElementById("scope"), ev=document.getElementById("evidence"), l=document.getElementById("likelihood"), imp=document.getElementById("impact");
+fill(scope,scenarios);fill(ev,evidence);
+const scopeUpdate=()=>document.getElementById("scope-output").textContent=scopeResult(Number(scope.value));
+const evUpdate=()=>document.getElementById("ev-output").textContent=evidenceResult(Number(ev.value));
+const riskUpdate=()=>{try{const r=risk(l.value,imp.value);document.getElementById("risk-output").textContent=r.score+" / 25 — "+r.label+". Illustrative heuristic, not CVSS or calibrated probability.";}catch(e){document.getElementById("risk-output").textContent=e.message;}};
+scope.addEventListener("change",scopeUpdate);ev.addEventListener("change",evUpdate);l.addEventListener("input",riskUpdate);imp.addEventListener("input",riskUpdate);scopeUpdate();evUpdate();riskUpdate();</script></main></body></html>
