@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Penetration Test Benefits — Offline Classroom</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;background:#101b2c;color:#eef5ff;margin:auto;max-width:900px;padding:24px}section{background:#1b2b41;border:1px solid #4e7798;border-radius:12px;margin:18px 0;padding:20px}h1,h2{line-height:1.2;color:#9ee5d6}label{display:block;margin:10px 0}input{display:block;width:12rem;max-width:95%;font:inherit;border:1px solid #8cdbcc;padding:6px;background:#f7fafc;color:#132135}output{display:block;background:#263d56;padding:14px;border-radius:6px;white-space:pre-line}small{color:#c7d9ed}@media(min-width:720px){.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}}</style></head>
+<body><main><h1>Penetration Test Benefits</h1><p>Change inputs to explore a fictional scenario. Runs locally without network or external libraries; no results are saved.</p>
+<section><h2>1. Risk-cost sensitivity</h2><div class="fields">
+<label>Baseline rate / year<input id="before" type="number" min="0" step=".01" value=".4"></label>
+<label>Residual rate / year<input id="after" type="number" min="0" step=".01" value=".15"></label>
+<label>Loss / event (USD)<input id="loss" type="number" min="0" value="50000"></label>
+<label>Annualized treatment cost (USD)<input id="cost" type="number" min="0" value="8000"></label></div>
+<output id="risk" aria-live="polite"></output><small>Modeled values, not observed savings or purchasing advice.</small></section>
+<section><h2>2. Control evidence</h2><div class="fields">
+<label>Passed<input id="pass" type="number" min="0" step="1" value="3"></label>
+<label>Failed<input id="fail" type="number" min="0" step="1" value="1"></label>
+<label>Untested<input id="pending" type="number" min="0" step="1" value="2"></label>
+<label>Excluded<input id="excluded" type="number" min="0" step="1" value="1"></label>
+</div><output id="controls" aria-live="polite"></output><small>Excluded cases are not counted in authorized coverage. Undefined ratios show N/A.</small></section>
+<section><h2>3. Continuity objectives</h2><div class="fields">
+<label>RTO target (minutes)<input id="rto" type="number" min="0" value="240"></label>
+<label>Estimated recovery duration (minutes)<input id="duration" type="number" min="0" value="180"></label>
+<label>RPO target (minutes)<input id="rpo" type="number" min="0" value="60"></label>
+<label>Estimated data gap (minutes)<input id="gap" type="number" min="0" value="80"></label></div><output id="recovery" aria-live="polite"></output><small>Tabletop estimates are not measured restoration evidence.</small></section></main>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const val=id=>el(id).value.trim()===""?NaN:Number(el(id).value);
+const valid=values=>values.every(n=>Number.isFinite(n)&&n>=0);
+const usd=n=>n.toLocaleString("en-US",{style:"currency",currency:"USD"});
+const pct=(n,d)=>d?(100*n/d).toFixed(2)+"%":"N/A";
+function update(){
+ const a=["before","after","loss","cost"].map(val);
+ if(valid(a)&&[a[0]*a[2],a[1]*a[2],(a[0]-a[1])*a[2]-a[3]].every(Number.isFinite)){
+   const [b,r,l,c]=a;
+   el("risk").textContent="Baseline ALE: "+usd(b*l)+"\nResidual ALE: "+usd(r*l)+"\nModeled annual net benefit: "+usd((b-r)*l-c);
+ }else el("risk").textContent="Enter finite non-negative inputs.";
+ const k=["pass","fail","pending","excluded"].map(val);
+ if(valid(k)&&k.every(Number.isSafeInteger)&&Number.isSafeInteger(k.reduce((a,b)=>a+b,0))){
+   const [p,f,u,x]=k,o=p+f,t=o+u;
+   el("controls").textContent="Planned: "+(t+x)+"; authorized: "+t+"; observed: "+o+"\nCoverage: "+pct(o,t)+"\nObserved pass rate: "+pct(p,o);
+ }else el("controls").textContent="Enter non-negative whole counts.";
+ const t=["rto","duration","rpo","gap"].map(val);
+ if(valid(t))el("recovery").textContent="RTO comparison: "+(t[1]<=t[0]?"within target":"exceeds target")+"\nRPO comparison: "+(t[3]<=t[2]?"within target":"exceeds target");
+ else el("recovery").textContent="Enter finite non-negative times.";
+}
+document.querySelectorAll("input").forEach(input=>input.addEventListener("input",update));update();
+</script></body></html>

@@ -1,0 +1,8 @@
+id,objective,status
+C01,Prevent forbidden record access,pass
+C02,Route alert,fail
+C03,Preserve event logs,pass
+C04,Confirm permitted access,pass
+C05,Verify recovery,untested
+C06,Retest segmentation,untested
+C07,Third party integration,excluded
