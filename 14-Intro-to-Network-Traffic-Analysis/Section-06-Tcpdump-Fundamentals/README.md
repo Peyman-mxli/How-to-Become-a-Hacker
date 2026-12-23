@@ -25,3 +25,11 @@ Original, English-only optional learning resources; no real network traffic or a
 ## Optional independent lab
 
 Download the generator to a new private folder. Run `python3 generate_training_pcap.py training.pcap` in WSL. Python standard library only, no packet transmission. Then run `tcpdump -nn -r training.pcap`, `tcpdump -nnS -r training.pcap`, `tcpdump -nnvXX -r training.pcap`, and `tcpdump -nn -c 2 -r training.pcap`. Expected five Ethernet/IPv4/TCP frames: client SYN, server SYN-ACK, client ACK, five bytes HELLO, server ACK. Addresses are documentation-only. Absolute numbers 100000/900000; final ACK 100006. Fixture has no ongoing connection teardown or UDP. Compare expected vs observed on your installation. `sha256sum training.pcap` records file digest; delete only the generated file when finished. The generator refuses overwrite.
+
+## Additional worked practice and assessment
+
+- [Worked examples, in separate topic folders](Extra-Examples/README.md)
+- [Original practice exam](Review-and-Exam/Exam.md)
+- [Explained model answers and reasoning](Review-and-Exam/Answer-Key.md)
+
+Optional, original material; no HTB XP or platform completion is implied.
