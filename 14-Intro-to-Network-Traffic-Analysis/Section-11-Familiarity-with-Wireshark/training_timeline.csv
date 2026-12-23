@@ -1,0 +1,7 @@
+case,dns_start_ms,dns_end_ms,syn_ms,ack_ms,tls_start_ms,tls_end_ms,request_ms,first_response_ms
+baseline,0,20,25,55,60,100,110,170
+dns_delay,0,900,905,935,940,980,990,1060
+connect_delay,0,20,25,1025,1030,1070,1080,1140
+response_delay,0,20,25,55,60,100,110,1310
+local_http,0,0,3,5,,,6,10
+incomplete_connection,0,20,25,,,,,
