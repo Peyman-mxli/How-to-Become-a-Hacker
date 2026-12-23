@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Penetration test lifecycle classroom</title>
+<style>body{margin:0;background:#edf4f7;color:#182f44;font:16px system-ui}main{max-width:960px;margin:auto;padding:24px}h1{font-size:1.8rem}h2{font-size:1.25rem}section{background:white;border:1px solid #c5d5de;padding:20px;border-radius:12px;margin:18px 0}label{display:block;margin:10px 0}select,input{font:inherit;padding:6px;border:1px solid #8fa3b2;border-radius:5px;background:white;max-width:100%}input[type=checkbox]{margin-right:8px}output{display:block;white-space:pre-wrap;padding:14px;border-left:5px solid #28766a;background:#e4f1ee}small{color:#526778}.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:4px 16px}</style></head>
+<body><main><h1>Lifecycle classroom</h1><p>Three independent offline views for an invented engagement. No network operations or real permission.</p>
+<section><h2>1. Authorization and safety gate</h2><label><input type="checkbox" id="owner">Written appropriate owner approval</label><label><input type="checkbox" id="scope">Asset, activity, account and time within scope</label><label><input type="checkbox" id="guard">Evidence limits, safety and contact confirmed</label><label><input type="checkbox" id="impact">Unexpected impact or protected data observed</label><output id="gate" aria-live="polite"></output></section>
+<section><h2>2. Phase evidence readiness</h2><p>Choose fictional documentation status, not real engagement completion.</p><div class="phases"><label>Pre-engagement <select id="phase0"><option value="ready" selected>Evidence ready</option><option value="pending">Pending</option><option value="excluded">Excluded</option></select></label><label>Information gathering <select id="phase1"><option value="ready" selected>Evidence ready</option><option value="pending">Pending</option><option value="excluded">Excluded</option></select></label><label>Vulnerability assessment <select id="phase2"><option value="ready" selected>Evidence ready</option><option value="pending">Pending</option><option value="excluded">Excluded</option></select></label><label>Controlled validation <select id="phase3"><option value="ready" selected>Evidence ready</option><option value="pending">Pending</option><option value="excluded">Excluded</option></select></label><label>Post-exploitation <select id="phase4"><option value="ready">Evidence ready</option><option value="pending">Pending</option><option value="excluded" selected>Excluded</option></select></label><label>Lateral movement <select id="phase5"><option value="ready">Evidence ready</option><option value="pending">Pending</option><option value="excluded" selected>Excluded</option></select></label><label>Proof of concept <select id="phase6"><option value="ready" selected>Evidence ready</option><option value="pending">Pending</option><option value="excluded">Excluded</option></select></label><label>Post-engagement <select id="phase7"><option value="ready">Evidence ready</option><option value="pending" selected>Pending</option><option value="excluded">Excluded</option></select></label><label>Remediation and retesting <select id="phase8"><option value="ready">Evidence ready</option><option value="pending" selected>Pending</option><option value="excluded">Excluded</option></select></label></div><output id="progress" aria-live="polite"></output></section>
+<section><h2>3. Role-policy retest</h2><p>Fictional accounts A and B may each read their own dummy record only.</p><label>A reads A: expected allowed<select id="case0"><option value="pending">Not observed</option><option value="allowed">Allowed</option><option value="denied">Denied</option></select></label><label>A reads B: expected denied<select id="case1"><option value="pending">Not observed</option><option value="allowed">Allowed</option><option value="denied">Denied</option></select></label><label>B reads B: expected allowed<select id="case2"><option value="pending">Not observed</option><option value="allowed">Allowed</option><option value="denied">Denied</option></select></label><label>B reads A: expected denied<select id="case3"><option value="pending">Not observed</option><option value="allowed">Allowed</option><option value="denied">Denied</option></select></label><output id="retest" aria-live="polite"></output><small>Pass supports only the specified context; it does not guarantee no new problems.</small></section>
+</main><script>
+"use strict";const $=id=>document.getElementById(id);
+function gate(owner,scope,guard,impact){
+ if(impact)return "STOP — note facts and contact the approved owner.";
+ if(!owner||!scope||!guard)return "PAUSE — verify written authorization, scope and safeguards.";
+ return "FICTIONAL GATE SATISFIED — remain within all approved bounds; not real permission.";
+}
+function phases(states){
+ const ready=states.filter(x=>x==="ready").length,pending=states.filter(x=>x==="pending").length,excluded=states.filter(x=>x==="excluded").length;
+ const required=ready+pending;
+ return "Required: "+required+"; evidence-ready: "+ready+"; pending: "+pending+"; excluded: "+excluded+"\nRequired evidence readiness: "+(required?(100*ready/required).toFixed(2)+"%":"N/A");
+}
+function retest(states){
+ const expected=["allowed","denied","allowed","denied"];
+ let pass=0,fail=0,pending=0;states.forEach((x,i)=>{if(x==="pending")pending++;else if(x===expected[i])pass++;else fail++});
+ return "Pass: "+pass+"; fail: "+fail+"; pending: "+pending+"\n"+(fail?"OPEN — mismatch remains.":pending?"PENDING — incomplete observations.":"PASS for all four specific fictional cases; no real closure is implied.");
+}
+function update(){
+ $("gate").textContent=gate(...["owner","scope","guard","impact"].map(x=>$(x).checked));
+ $("progress").textContent=phases(Array.from({length:9},(_,i)=>$("phase"+i).value));
+ $("retest").textContent=retest(Array.from({length:4},(_,i)=>$("case"+i).value));
+}
+document.querySelectorAll("input,select").forEach(e=>e.addEventListener("change",update));update();
+</script></body></html>

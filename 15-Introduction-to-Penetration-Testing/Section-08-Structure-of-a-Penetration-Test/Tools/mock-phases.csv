@@ -1,0 +1,10 @@
+phase,required,status,evidence
+pre-engagement,yes,ready,MOCK-SCOPE
+information-gathering,yes,ready,MOCK-INVENTORY
+vulnerability-assessment,yes,ready,MOCK-TRIAGE
+controlled-validation,yes,ready,MOCK-POLICY
+post-exploitation,no,excluded,NA
+lateral-movement,no,excluded,NA
+proof-of-concept,yes,ready,MOCK-EVIDENCE
+post-engagement,yes,pending,NA
+remediation-retesting,yes,pending,NA
