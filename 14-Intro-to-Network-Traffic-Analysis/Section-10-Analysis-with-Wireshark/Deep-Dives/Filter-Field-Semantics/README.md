@@ -1,0 +1,5 @@
+# Field comparisons and logical intent
+
+[Deep dives](../README.md)
+
+BPF evaluates packet primitives at capture time (or through tcpdump's offline selection); Wireshark display filters evaluate decoded fields and protocol context. For a TCP frame with source 51001 and destination 80, the display field tcp.port has both values. `tcp.port == 80` matches either occurrence; `tcp.port != 80` in modern Wireshark requires all existing occurrences differ, with historical semantics varying. A UDP frame has no tcp.port field, hence a direct comparison doesn't necessarily express the analyst's intent to retain it. `not (tcp.port == 80)` excludes all matches and includes packets with no TCP port; `tcp and not (tcp.port == 80)` restricts to other TCP. Similarly IP address membership and IPv4 versus IPv6 fields must be explicit. Use parentheses, current manuals and known fixtures; green validation only confirms syntax. A field presence filter such as `http` is different from a raw port filter; decrypted/reassembled data and application preferences affect dissection.
