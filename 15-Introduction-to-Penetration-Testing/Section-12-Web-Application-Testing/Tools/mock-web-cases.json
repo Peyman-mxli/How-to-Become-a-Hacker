@@ -1,0 +1,72 @@
+[
+  {
+    "id": "SQL-01",
+    "kind": "sql",
+    "name": "O'Reilly",
+    "expected": "Python Basics"
+  },
+  {
+    "id": "SQL-02",
+    "kind": "sql",
+    "name": "Research & Review",
+    "expected": "Research Topics"
+  },
+  {
+    "id": "SQL-03",
+    "kind": "sql",
+    "name": "Not a course",
+    "expected": null
+  },
+  {
+    "id": "TXT-01",
+    "kind": "text",
+    "value": "Research <draft> & review",
+    "expected": "Research &lt;draft&gt; &amp; review"
+  },
+  {
+    "id": "TXT-02",
+    "kind": "text",
+    "value": "\"A\" and 'B'",
+    "expected": "&quot;A&quot; and &#x27;B&#x27;"
+  },
+  {
+    "id": "AUTH-01",
+    "kind": "policy",
+    "authenticated": false,
+    "role": "anonymous",
+    "relation": "own",
+    "expected": false
+  },
+  {
+    "id": "AUTH-02",
+    "kind": "policy",
+    "authenticated": true,
+    "role": "learner",
+    "relation": "own",
+    "expected": true
+  },
+  {
+    "id": "AUTH-03",
+    "kind": "policy",
+    "authenticated": true,
+    "role": "learner",
+    "relation": "other",
+    "expected": false
+  },
+  {
+    "id": "AUTH-04",
+    "kind": "policy",
+    "authenticated": true,
+    "role": "instructor",
+    "relation": "assigned",
+    "expected": true
+  },
+  {
+    "id": "AUTH-05",
+    "kind": "policy",
+    "authenticated": true,
+    "role": "instructor",
+    "relation": "other",
+    "expected": false
+  }
+]
